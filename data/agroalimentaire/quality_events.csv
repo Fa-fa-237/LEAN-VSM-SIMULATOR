@@ -1,0 +1,926 @@
+event_id,step_id,order_id,event_type,defect_category,qty_affected,cost_impact_eur,detection_stage,root_cause_code,corrective_action,event_date
+QEV-AGR-0000001,STEP-AGR-0000001,ORD-AGR-000001,defect,Poids non-conforme,67,2884.55,Client,Chaîne du froid,Retouche,2023-08-16
+QEV-AGR-0000002,STEP-AGR-0000004,ORD-AGR-000001,defect,Corps étranger,37,1650.22,En-ligne,Procédé,Mise_au_rebut,2023-06-30
+QEV-AGR-0000003,STEP-AGR-0000012,ORD-AGR-000002,scrap,Microbiologie NOK,6,457.22,Post-process,Chaîne du froid,Mise_au_rebut,2023-11-11
+QEV-AGR-0000004,STEP-AGR-0000017,ORD-AGR-000003,scrap,Microbiologie NOK,17,556.84,En-ligne,Procédé,Mise_au_rebut,2023-01-08
+QEV-AGR-0000005,STEP-AGR-0000035,ORD-AGR-000005,scrap,Microbiologie NOK,4,355.81,QC_Final,Procédé,Mise_au_rebut,2023-09-03
+QEV-AGR-0000006,STEP-AGR-0000065,ORD-AGR-000009,defect,Poids non-conforme,12,124.04,Post-process,Chaîne du froid,Réanalyse,2023-09-07
+QEV-AGR-0000007,STEP-AGR-0000081,ORD-AGR-000011,scrap,Température rupture,16,1175.95,Post-process,Procédé,Mise_au_rebut,2023-08-09
+QEV-AGR-0000008,STEP-AGR-0000090,ORD-AGR-000012,scrap,Corps étranger,7,99.23,En-ligne,Procédé,Mise_au_rebut,2023-05-06
+QEV-AGR-0000009,STEP-AGR-0000110,ORD-AGR-000014,defect,DLC dépassée,77,698.88,Client,Opérateur,Réanalyse,2023-10-09
+QEV-AGR-0000010,STEP-AGR-0000116,ORD-AGR-000015,defect,DLC dépassée,41,1539.59,Client,Fournisseur,Dérogation,2023-04-06
+QEV-AGR-0000011,STEP-AGR-0000121,ORD-AGR-000016,scrap,Microbiologie NOK,5,101.79,Client,Opérateur,Mise_au_rebut,2023-12-21
+QEV-AGR-0000012,STEP-AGR-0000139,ORD-AGR-000018,scrap,Température rupture,5,48.18,En-ligne,Chaîne du froid,Mise_au_rebut,2023-09-13
+QEV-AGR-0000013,STEP-AGR-0000155,ORD-AGR-000020,defect,Température rupture,23,637.1,QC_Final,Chaîne du froid,Dérogation,2023-06-08
+QEV-AGR-0000014,STEP-AGR-0000173,ORD-AGR-000022,scrap,Température rupture,4,454.18,En-ligne,Fournisseur,Mise_au_rebut,2023-05-11
+QEV-AGR-0000015,STEP-AGR-0000182,ORD-AGR-000023,scrap,DLC dépassée,6,291.21,Post-process,Procédé,Mise_au_rebut,2023-02-14
+QEV-AGR-0000016,STEP-AGR-0000191,ORD-AGR-000024,defect,Corps étranger,8,120.86,Post-process,Opérateur,Retouche,2023-09-05
+QEV-AGR-0000017,STEP-AGR-0000192,ORD-AGR-000024,scrap,DLC dépassée,1,53.84,Client,Fournisseur,Mise_au_rebut,2023-03-01
+QEV-AGR-0000018,STEP-AGR-0000216,ORD-AGR-000027,scrap,Poids non-conforme,22,2021.74,Client,Nettoyage insuffisant,Mise_au_rebut,2023-03-13
+QEV-AGR-0000019,STEP-AGR-0000226,ORD-AGR-000029,defect,DLC dépassée,29,839.83,En-ligne,Fournisseur,Retouche,2023-05-16
+QEV-AGR-0000020,STEP-AGR-0000228,ORD-AGR-000029,defect,Température rupture,25,455.82,Post-process,Opérateur,Mise_au_rebut,2023-11-20
+QEV-AGR-0000021,STEP-AGR-0000230,ORD-AGR-000029,scrap,Poids non-conforme,17,895.82,QC_Final,Fournisseur,Mise_au_rebut,2023-06-07
+QEV-AGR-0000022,STEP-AGR-0000257,ORD-AGR-000033,defect,Température rupture,20,140.96,Client,Fournisseur,Réanalyse,2023-02-05
+QEV-AGR-0000023,STEP-AGR-0000276,ORD-AGR-000035,defect,Température rupture,17,83.52,Post-process,Fournisseur,Réanalyse,2023-12-08
+QEV-AGR-0000024,STEP-AGR-0000281,ORD-AGR-000036,defect,DLC dépassée,2,14.1,Post-process,Chaîne du froid,Réanalyse,2023-01-18
+QEV-AGR-0000025,STEP-AGR-0000282,ORD-AGR-000036,defect,Microbiologie NOK,23,846.02,En-ligne,Procédé,Retouche,2023-01-03
+QEV-AGR-0000026,STEP-AGR-0000284,ORD-AGR-000036,scrap,Corps étranger,10,596.18,QC_Final,Chaîne du froid,Mise_au_rebut,2023-10-19
+QEV-AGR-0000027,STEP-AGR-0000286,ORD-AGR-000036,scrap,DLC dépassée,39,421.71,En-ligne,Chaîne du froid,Mise_au_rebut,2023-09-29
+QEV-AGR-0000028,STEP-AGR-0000300,ORD-AGR-000038,defect,DLC dépassée,14,260.06,QC_Final,Opérateur,Réanalyse,2023-12-10
+QEV-AGR-0000029,STEP-AGR-0000317,ORD-AGR-000040,scrap,Corps étranger,11,169.9,En-ligne,Opérateur,Mise_au_rebut,2023-11-09
+QEV-AGR-0000030,STEP-AGR-0000332,ORD-AGR-000042,scrap,Température rupture,29,458.88,QC_Final,Chaîne du froid,Mise_au_rebut,2023-05-25
+QEV-AGR-0000031,STEP-AGR-0000345,ORD-AGR-000044,scrap,Corps étranger,5,64.24,QC_Final,Opérateur,Mise_au_rebut,2023-09-30
+QEV-AGR-0000032,STEP-AGR-0000352,ORD-AGR-000044,scrap,Corps étranger,23,1224.83,Post-process,Fournisseur,Mise_au_rebut,2023-02-03
+QEV-AGR-0000033,STEP-AGR-0000394,ORD-AGR-000050,defect,DLC dépassée,24,971.93,Client,Opérateur,Réanalyse,2023-09-07
+QEV-AGR-0000034,STEP-AGR-0000402,ORD-AGR-000051,defect,Température rupture,22,340.56,Client,Fournisseur,Réanalyse,2023-03-22
+QEV-AGR-0000035,STEP-AGR-0000403,ORD-AGR-000051,defect,DLC dépassée,19,643.29,Client,Opérateur,Retouche,2023-06-01
+QEV-AGR-0000036,STEP-AGR-0000409,ORD-AGR-000052,defect,Température rupture,7,127.27,Post-process,Chaîne du froid,Dérogation,2023-10-15
+QEV-AGR-0000037,STEP-AGR-0000419,ORD-AGR-000053,defect,Température rupture,4,81.35,Post-process,Chaîne du froid,Mise_au_rebut,2023-09-29
+QEV-AGR-0000038,STEP-AGR-0000431,ORD-AGR-000054,scrap,Poids non-conforme,10,343.62,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-08-07
+QEV-AGR-0000039,STEP-AGR-0000435,ORD-AGR-000055,defect,Corps étranger,17,386.35,Post-process,Opérateur,Dérogation,2023-11-02
+QEV-AGR-0000040,STEP-AGR-0000451,ORD-AGR-000057,scrap,Microbiologie NOK,18,2142.93,En-ligne,Opérateur,Mise_au_rebut,2023-09-19
+QEV-AGR-0000041,STEP-AGR-0000459,ORD-AGR-000058,defect,Poids non-conforme,32,1309.08,En-ligne,Chaîne du froid,Dérogation,2023-07-26
+QEV-AGR-0000042,STEP-AGR-0000495,ORD-AGR-000062,defect,DLC dépassée,48,137.95,Client,Fournisseur,Réanalyse,2023-04-15
+QEV-AGR-0000043,STEP-AGR-0000510,ORD-AGR-000064,scrap,Corps étranger,3,218.05,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-04-14
+QEV-AGR-0000044,STEP-AGR-0000532,ORD-AGR-000067,defect,Microbiologie NOK,32,391.99,QC_Final,Procédé,Dérogation,2023-05-18
+QEV-AGR-0000045,STEP-AGR-0000534,ORD-AGR-000067,scrap,DLC dépassée,4,368.33,Client,Fournisseur,Mise_au_rebut,2023-01-26
+QEV-AGR-0000046,STEP-AGR-0000535,ORD-AGR-000067,defect,Température rupture,17,254.01,QC_Final,Nettoyage insuffisant,Retouche,2023-12-24
+QEV-AGR-0000047,STEP-AGR-0000543,ORD-AGR-000068,defect,Température rupture,4,16.13,QC_Final,Procédé,Dérogation,2023-03-04
+QEV-AGR-0000048,STEP-AGR-0000545,ORD-AGR-000069,defect,Microbiologie NOK,25,517.49,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-06-11
+QEV-AGR-0000049,STEP-AGR-0000553,ORD-AGR-000070,defect,Microbiologie NOK,1,20.52,QC_Final,Fournisseur,Réanalyse,2023-06-09
+QEV-AGR-0000050,STEP-AGR-0000560,ORD-AGR-000070,defect,Température rupture,17,552.82,QC_Final,Procédé,Retouche,2023-03-31
+QEV-AGR-0000051,STEP-AGR-0000566,ORD-AGR-000071,defect,Poids non-conforme,19,158.66,QC_Final,Opérateur,Réanalyse,2023-10-09
+QEV-AGR-0000052,STEP-AGR-0000567,ORD-AGR-000071,defect,Poids non-conforme,2,7.74,Client,Nettoyage insuffisant,Dérogation,2023-04-10
+QEV-AGR-0000053,STEP-AGR-0000579,ORD-AGR-000073,defect,Température rupture,16,62.68,En-ligne,Procédé,Réanalyse,2023-04-13
+QEV-AGR-0000054,STEP-AGR-0000586,ORD-AGR-000074,defect,Poids non-conforme,17,188.68,QC_Final,Opérateur,Mise_au_rebut,2023-08-16
+QEV-AGR-0000055,STEP-AGR-0000590,ORD-AGR-000074,defect,DLC dépassée,7,250.75,Client,Procédé,Mise_au_rebut,2023-03-31
+QEV-AGR-0000056,STEP-AGR-0000607,ORD-AGR-000076,defect,Microbiologie NOK,17,671.4,En-ligne,Procédé,Dérogation,2023-09-01
+QEV-AGR-0000057,STEP-AGR-0000616,ORD-AGR-000077,defect,Température rupture,29,1207.92,En-ligne,Opérateur,Dérogation,2023-05-13
+QEV-AGR-0000058,STEP-AGR-0000618,ORD-AGR-000078,defect,DLC dépassée,19,82.34,Post-process,Chaîne du froid,Retouche,2023-08-16
+QEV-AGR-0000059,STEP-AGR-0000621,ORD-AGR-000078,scrap,DLC dépassée,6,368.1,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-01-12
+QEV-AGR-0000060,STEP-AGR-0000629,ORD-AGR-000079,scrap,DLC dépassée,1,118.65,En-ligne,Chaîne du froid,Mise_au_rebut,2023-04-24
+QEV-AGR-0000061,STEP-AGR-0000645,ORD-AGR-000081,scrap,Microbiologie NOK,21,2510.42,En-ligne,Chaîne du froid,Mise_au_rebut,2023-03-27
+QEV-AGR-0000062,STEP-AGR-0000647,ORD-AGR-000081,scrap,Microbiologie NOK,10,356.67,Client,Nettoyage insuffisant,Mise_au_rebut,2023-10-27
+QEV-AGR-0000063,STEP-AGR-0000649,ORD-AGR-000082,defect,Poids non-conforme,27,237.96,QC_Final,Nettoyage insuffisant,Retouche,2023-09-13
+QEV-AGR-0000064,STEP-AGR-0000651,ORD-AGR-000082,scrap,DLC dépassée,8,767.17,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-07-04
+QEV-AGR-0000065,STEP-AGR-0000654,ORD-AGR-000082,defect,DLC dépassée,22,403.64,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-02-11
+QEV-AGR-0000066,STEP-AGR-0000684,ORD-AGR-000086,scrap,DLC dépassée,18,1181.02,Post-process,Fournisseur,Mise_au_rebut,2023-03-09
+QEV-AGR-0000067,STEP-AGR-0000689,ORD-AGR-000087,defect,Poids non-conforme,50,1755.75,Post-process,Procédé,Retouche,2023-08-07
+QEV-AGR-0000068,STEP-AGR-0000691,ORD-AGR-000087,defect,Corps étranger,37,257.7,Post-process,Chaîne du froid,Mise_au_rebut,2023-03-01
+QEV-AGR-0000069,STEP-AGR-0000738,ORD-AGR-000093,scrap,Poids non-conforme,2,77.14,En-ligne,Procédé,Mise_au_rebut,2023-02-04
+QEV-AGR-0000070,STEP-AGR-0000739,ORD-AGR-000093,scrap,Corps étranger,1,101.9,Client,Opérateur,Mise_au_rebut,2023-10-09
+QEV-AGR-0000071,STEP-AGR-0000745,ORD-AGR-000094,scrap,Corps étranger,7,474.83,En-ligne,Chaîne du froid,Mise_au_rebut,2023-03-18
+QEV-AGR-0000072,STEP-AGR-0000747,ORD-AGR-000094,scrap,Poids non-conforme,32,2477.53,Client,Chaîne du froid,Mise_au_rebut,2023-03-25
+QEV-AGR-0000073,STEP-AGR-0000748,ORD-AGR-000094,scrap,Corps étranger,9,160.04,Post-process,Procédé,Mise_au_rebut,2023-12-23
+QEV-AGR-0000074,STEP-AGR-0000749,ORD-AGR-000094,scrap,Température rupture,17,1912.29,Client,Nettoyage insuffisant,Mise_au_rebut,2023-07-04
+QEV-AGR-0000075,STEP-AGR-0000751,ORD-AGR-000094,defect,Corps étranger,2,5.36,Client,Opérateur,Réanalyse,2023-08-21
+QEV-AGR-0000076,STEP-AGR-0000755,ORD-AGR-000095,defect,Microbiologie NOK,10,58.17,En-ligne,Nettoyage insuffisant,Retouche,2023-09-11
+QEV-AGR-0000077,STEP-AGR-0000758,ORD-AGR-000095,scrap,DLC dépassée,14,1574.62,Client,Procédé,Mise_au_rebut,2023-03-15
+QEV-AGR-0000078,STEP-AGR-0000793,ORD-AGR-000100,defect,Microbiologie NOK,15,38.81,En-ligne,Fournisseur,Retouche,2023-06-20
+QEV-AGR-0000079,STEP-AGR-0000798,ORD-AGR-000100,defect,DLC dépassée,4,141.39,En-ligne,Chaîne du froid,Mise_au_rebut,2023-09-23
+QEV-AGR-0000080,STEP-AGR-0000807,ORD-AGR-000101,defect,DLC dépassée,41,1602.27,QC_Final,Fournisseur,Dérogation,2023-11-09
+QEV-AGR-0000081,STEP-AGR-0000813,ORD-AGR-000102,defect,DLC dépassée,25,114.29,En-ligne,Nettoyage insuffisant,Retouche,2023-01-31
+QEV-AGR-0000082,STEP-AGR-0000816,ORD-AGR-000102,scrap,Microbiologie NOK,11,833.26,Client,Chaîne du froid,Mise_au_rebut,2023-06-29
+QEV-AGR-0000083,STEP-AGR-0000869,ORD-AGR-000109,defect,Corps étranger,16,653.16,Client,Opérateur,Mise_au_rebut,2023-11-25
+QEV-AGR-0000084,STEP-AGR-0000879,ORD-AGR-000110,scrap,Poids non-conforme,19,297.39,En-ligne,Procédé,Mise_au_rebut,2023-05-04
+QEV-AGR-0000085,STEP-AGR-0000893,ORD-AGR-000112,scrap,Température rupture,20,1172.6,En-ligne,Opérateur,Mise_au_rebut,2023-09-30
+QEV-AGR-0000086,STEP-AGR-0000894,ORD-AGR-000112,scrap,Microbiologie NOK,2,138.21,QC_Final,Fournisseur,Mise_au_rebut,2023-06-01
+QEV-AGR-0000087,STEP-AGR-0000922,ORD-AGR-000116,defect,Corps étranger,43,936.21,En-ligne,Fournisseur,Mise_au_rebut,2023-07-25
+QEV-AGR-0000088,STEP-AGR-0000927,ORD-AGR-000116,defect,Poids non-conforme,3,26.72,Client,Fournisseur,Dérogation,2023-11-18
+QEV-AGR-0000089,STEP-AGR-0000933,ORD-AGR-000117,defect,Poids non-conforme,20,166.14,En-ligne,Fournisseur,Dérogation,2023-11-04
+QEV-AGR-0000090,STEP-AGR-0000944,ORD-AGR-000118,defect,Température rupture,3,44.47,QC_Final,Chaîne du froid,Mise_au_rebut,2023-09-06
+QEV-AGR-0000091,STEP-AGR-0000959,ORD-AGR-000120,defect,Corps étranger,33,546.37,Client,Chaîne du froid,Mise_au_rebut,2023-07-14
+QEV-AGR-0000092,STEP-AGR-0000965,ORD-AGR-000121,defect,Microbiologie NOK,20,636.42,QC_Final,Procédé,Réanalyse,2023-09-14
+QEV-AGR-0000093,STEP-AGR-0000965,ORD-AGR-000121,scrap,Poids non-conforme,26,1453.65,Post-process,Procédé,Mise_au_rebut,2023-09-14
+QEV-AGR-0000094,STEP-AGR-0000984,ORD-AGR-000123,scrap,DLC dépassée,9,188.47,QC_Final,Opérateur,Mise_au_rebut,2023-11-04
+QEV-AGR-0000095,STEP-AGR-0001002,ORD-AGR-000126,scrap,Poids non-conforme,1,42.57,Post-process,Opérateur,Mise_au_rebut,2023-04-27
+QEV-AGR-0000096,STEP-AGR-0001015,ORD-AGR-000127,defect,DLC dépassée,33,411.23,Client,Nettoyage insuffisant,Réanalyse,2023-12-06
+QEV-AGR-0000097,STEP-AGR-0001017,ORD-AGR-000128,defect,Microbiologie NOK,30,980.02,Client,Fournisseur,Retouche,2023-04-02
+QEV-AGR-0000098,STEP-AGR-0001017,ORD-AGR-000128,scrap,Température rupture,5,477.58,Client,Nettoyage insuffisant,Mise_au_rebut,2023-04-02
+QEV-AGR-0000099,STEP-AGR-0001029,ORD-AGR-000129,defect,Corps étranger,22,228.3,Client,Procédé,Dérogation,2023-04-22
+QEV-AGR-0000100,STEP-AGR-0001038,ORD-AGR-000130,defect,DLC dépassée,20,160.98,Client,Fournisseur,Retouche,2023-01-19
+QEV-AGR-0000101,STEP-AGR-0001056,ORD-AGR-000132,defect,Température rupture,12,453.61,QC_Final,Procédé,Réanalyse,2023-04-23
+QEV-AGR-0000102,STEP-AGR-0001075,ORD-AGR-000135,defect,Température rupture,14,117.35,Post-process,Procédé,Dérogation,2023-09-06
+QEV-AGR-0000103,STEP-AGR-0001102,ORD-AGR-000138,defect,Corps étranger,17,404.52,Client,Chaîne du froid,Réanalyse,2023-09-19
+QEV-AGR-0000104,STEP-AGR-0001107,ORD-AGR-000139,defect,Corps étranger,45,161.88,QC_Final,Fournisseur,Dérogation,2023-08-21
+QEV-AGR-0000105,STEP-AGR-0001112,ORD-AGR-000139,scrap,Poids non-conforme,5,295.2,Client,Opérateur,Mise_au_rebut,2023-02-10
+QEV-AGR-0000106,STEP-AGR-0001138,ORD-AGR-000143,defect,Microbiologie NOK,4,19.17,En-ligne,Nettoyage insuffisant,Réanalyse,2023-08-14
+QEV-AGR-0000107,STEP-AGR-0001143,ORD-AGR-000143,defect,Température rupture,12,60.16,Client,Nettoyage insuffisant,Dérogation,2023-07-19
+QEV-AGR-0000108,STEP-AGR-0001162,ORD-AGR-000146,defect,Corps étranger,14,89.33,QC_Final,Procédé,Mise_au_rebut,2023-04-05
+QEV-AGR-0000109,STEP-AGR-0001163,ORD-AGR-000146,defect,DLC dépassée,2,51.23,Post-process,Opérateur,Réanalyse,2023-07-15
+QEV-AGR-0000110,STEP-AGR-0001170,ORD-AGR-000147,defect,Poids non-conforme,40,931.84,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-12-09
+QEV-AGR-0000111,STEP-AGR-0001170,ORD-AGR-000147,scrap,Corps étranger,4,151.1,En-ligne,Chaîne du froid,Mise_au_rebut,2023-12-09
+QEV-AGR-0000112,STEP-AGR-0001175,ORD-AGR-000147,defect,Température rupture,15,160.33,Post-process,Chaîne du froid,Réanalyse,2023-02-10
+QEV-AGR-0000113,STEP-AGR-0001184,ORD-AGR-000148,defect,Poids non-conforme,26,128.53,En-ligne,Fournisseur,Dérogation,2023-06-04
+QEV-AGR-0000114,STEP-AGR-0001192,ORD-AGR-000149,defect,Corps étranger,11,309.67,Post-process,Nettoyage insuffisant,Retouche,2023-01-21
+QEV-AGR-0000115,STEP-AGR-0001196,ORD-AGR-000150,defect,DLC dépassée,27,1182.79,En-ligne,Chaîne du froid,Réanalyse,2023-01-28
+QEV-AGR-0000116,STEP-AGR-0001210,ORD-AGR-000152,defect,DLC dépassée,35,803.11,Client,Fournisseur,Dérogation,2023-07-01
+QEV-AGR-0000117,STEP-AGR-0001214,ORD-AGR-000152,scrap,Microbiologie NOK,2,76.61,Client,Chaîne du froid,Mise_au_rebut,2023-04-18
+QEV-AGR-0000118,STEP-AGR-0001215,ORD-AGR-000152,defect,Corps étranger,1,33.03,QC_Final,Fournisseur,Réanalyse,2023-09-03
+QEV-AGR-0000119,STEP-AGR-0001217,ORD-AGR-000153,defect,Poids non-conforme,27,1026.86,En-ligne,Procédé,Retouche,2023-05-25
+QEV-AGR-0000120,STEP-AGR-0001245,ORD-AGR-000156,defect,Poids non-conforme,27,1123.13,QC_Final,Opérateur,Réanalyse,2023-09-27
+QEV-AGR-0000121,STEP-AGR-0001266,ORD-AGR-000159,defect,Microbiologie NOK,9,170.1,En-ligne,Procédé,Retouche,2023-04-23
+QEV-AGR-0000122,STEP-AGR-0001269,ORD-AGR-000159,defect,Température rupture,40,1714.28,Client,Chaîne du froid,Mise_au_rebut,2023-10-18
+QEV-AGR-0000123,STEP-AGR-0001278,ORD-AGR-000160,scrap,Température rupture,3,182.95,QC_Final,Chaîne du froid,Mise_au_rebut,2023-01-19
+QEV-AGR-0000124,STEP-AGR-0001288,ORD-AGR-000161,scrap,Corps étranger,8,192.35,En-ligne,Chaîne du froid,Mise_au_rebut,2023-07-12
+QEV-AGR-0000125,STEP-AGR-0001306,ORD-AGR-000164,scrap,Corps étranger,9,584.49,Client,Nettoyage insuffisant,Mise_au_rebut,2023-11-15
+QEV-AGR-0000126,STEP-AGR-0001317,ORD-AGR-000165,defect,Température rupture,3,8.18,Post-process,Fournisseur,Retouche,2023-10-28
+QEV-AGR-0000127,STEP-AGR-0001318,ORD-AGR-000165,defect,Corps étranger,33,1316.46,En-ligne,Chaîne du froid,Réanalyse,2023-04-17
+QEV-AGR-0000128,STEP-AGR-0001320,ORD-AGR-000165,scrap,Poids non-conforme,6,186.65,QC_Final,Fournisseur,Mise_au_rebut,2023-11-26
+QEV-AGR-0000129,STEP-AGR-0001333,ORD-AGR-000167,defect,Température rupture,59,1617.04,Post-process,Fournisseur,Mise_au_rebut,2023-12-13
+QEV-AGR-0000130,STEP-AGR-0001353,ORD-AGR-000170,defect,Poids non-conforme,6,168.1,En-ligne,Nettoyage insuffisant,Dérogation,2023-08-22
+QEV-AGR-0000131,STEP-AGR-0001359,ORD-AGR-000170,defect,Microbiologie NOK,5,90.28,QC_Final,Procédé,Retouche,2023-08-17
+QEV-AGR-0000132,STEP-AGR-0001364,ORD-AGR-000171,scrap,Température rupture,8,129.97,Client,Opérateur,Mise_au_rebut,2023-03-17
+QEV-AGR-0000133,STEP-AGR-0001442,ORD-AGR-000181,scrap,Corps étranger,16,744.92,Post-process,Chaîne du froid,Mise_au_rebut,2023-08-08
+QEV-AGR-0000134,STEP-AGR-0001452,ORD-AGR-000182,defect,Température rupture,27,238.88,Post-process,Opérateur,Dérogation,2023-09-09
+QEV-AGR-0000135,STEP-AGR-0001492,ORD-AGR-000187,scrap,Température rupture,20,1693.7,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-04-30
+QEV-AGR-0000136,STEP-AGR-0001496,ORD-AGR-000187,scrap,Microbiologie NOK,6,587.46,Post-process,Chaîne du froid,Mise_au_rebut,2023-03-22
+QEV-AGR-0000137,STEP-AGR-0001497,ORD-AGR-000188,defect,Poids non-conforme,57,660.8,Post-process,Fournisseur,Mise_au_rebut,2023-04-14
+QEV-AGR-0000138,STEP-AGR-0001505,ORD-AGR-000189,defect,Corps étranger,8,261.69,Client,Chaîne du froid,Dérogation,2023-07-10
+QEV-AGR-0000139,STEP-AGR-0001516,ORD-AGR-000190,scrap,Température rupture,1,106.44,QC_Final,Opérateur,Mise_au_rebut,2023-06-23
+QEV-AGR-0000140,STEP-AGR-0001535,ORD-AGR-000192,defect,Corps étranger,57,2008.99,Post-process,Procédé,Mise_au_rebut,2023-09-28
+QEV-AGR-0000141,STEP-AGR-0001538,ORD-AGR-000193,defect,Microbiologie NOK,68,1023.5,Client,Chaîne du froid,Dérogation,2023-07-08
+QEV-AGR-0000142,STEP-AGR-0001551,ORD-AGR-000194,defect,Microbiologie NOK,7,186.83,Client,Fournisseur,Retouche,2023-04-17
+QEV-AGR-0000143,STEP-AGR-0001563,ORD-AGR-000196,defect,Température rupture,8,130.45,Client,Chaîne du froid,Mise_au_rebut,2023-09-25
+QEV-AGR-0000144,STEP-AGR-0001574,ORD-AGR-000197,scrap,Corps étranger,4,70.13,En-ligne,Procédé,Mise_au_rebut,2023-06-24
+QEV-AGR-0000145,STEP-AGR-0001578,ORD-AGR-000198,scrap,Corps étranger,18,1956.23,En-ligne,Chaîne du froid,Mise_au_rebut,2023-12-14
+QEV-AGR-0000146,STEP-AGR-0001590,ORD-AGR-000199,defect,DLC dépassée,26,821.75,Post-process,Chaîne du froid,Retouche,2023-09-09
+QEV-AGR-0000147,STEP-AGR-0001601,ORD-AGR-000201,defect,DLC dépassée,22,186.0,Client,Fournisseur,Mise_au_rebut,2023-10-06
+QEV-AGR-0000148,STEP-AGR-0001602,ORD-AGR-000201,defect,Température rupture,21,604.31,Post-process,Nettoyage insuffisant,Retouche,2023-05-23
+QEV-AGR-0000149,STEP-AGR-0001604,ORD-AGR-000201,defect,DLC dépassée,7,233.21,En-ligne,Opérateur,Dérogation,2023-10-28
+QEV-AGR-0000150,STEP-AGR-0001622,ORD-AGR-000203,defect,Poids non-conforme,25,804.53,Client,Fournisseur,Dérogation,2023-01-04
+QEV-AGR-0000151,STEP-AGR-0001630,ORD-AGR-000204,scrap,Température rupture,3,328.96,QC_Final,Fournisseur,Mise_au_rebut,2023-07-28
+QEV-AGR-0000152,STEP-AGR-0001634,ORD-AGR-000205,defect,DLC dépassée,36,947.82,Post-process,Opérateur,Réanalyse,2023-12-21
+QEV-AGR-0000153,STEP-AGR-0001644,ORD-AGR-000206,scrap,DLC dépassée,6,177.36,Client,Fournisseur,Mise_au_rebut,2023-11-22
+QEV-AGR-0000154,STEP-AGR-0001651,ORD-AGR-000207,defect,DLC dépassée,13,72.7,Client,Fournisseur,Mise_au_rebut,2023-11-15
+QEV-AGR-0000155,STEP-AGR-0001654,ORD-AGR-000207,defect,Température rupture,28,869.94,Client,Chaîne du froid,Retouche,2023-04-18
+QEV-AGR-0000156,STEP-AGR-0001659,ORD-AGR-000208,defect,Corps étranger,24,647.96,QC_Final,Opérateur,Dérogation,2023-01-27
+QEV-AGR-0000157,STEP-AGR-0001665,ORD-AGR-000209,defect,Microbiologie NOK,21,913.95,Client,Procédé,Dérogation,2023-07-05
+QEV-AGR-0000158,STEP-AGR-0001668,ORD-AGR-000209,scrap,DLC dépassée,2,118.97,En-ligne,Opérateur,Mise_au_rebut,2023-04-01
+QEV-AGR-0000159,STEP-AGR-0001676,ORD-AGR-000210,defect,Microbiologie NOK,11,395.06,Client,Nettoyage insuffisant,Retouche,2023-09-23
+QEV-AGR-0000160,STEP-AGR-0001690,ORD-AGR-000212,scrap,Poids non-conforme,7,229.26,En-ligne,Opérateur,Mise_au_rebut,2023-03-08
+QEV-AGR-0000161,STEP-AGR-0001710,ORD-AGR-000214,defect,Poids non-conforme,12,335.72,QC_Final,Fournisseur,Mise_au_rebut,2023-04-18
+QEV-AGR-0000162,STEP-AGR-0001721,ORD-AGR-000216,defect,Poids non-conforme,19,277.65,Client,Procédé,Dérogation,2023-02-28
+QEV-AGR-0000163,STEP-AGR-0001730,ORD-AGR-000217,defect,Poids non-conforme,16,384.32,Post-process,Procédé,Réanalyse,2023-07-03
+QEV-AGR-0000164,STEP-AGR-0001766,ORD-AGR-000221,defect,Microbiologie NOK,18,730.01,En-ligne,Opérateur,Dérogation,2023-12-05
+QEV-AGR-0000165,STEP-AGR-0001772,ORD-AGR-000222,defect,Microbiologie NOK,3,84.19,En-ligne,Nettoyage insuffisant,Retouche,2023-08-26
+QEV-AGR-0000166,STEP-AGR-0001779,ORD-AGR-000223,defect,DLC dépassée,103,3971.64,Client,Chaîne du froid,Retouche,2023-09-25
+QEV-AGR-0000167,STEP-AGR-0001789,ORD-AGR-000224,defect,Microbiologie NOK,57,1058.39,Client,Chaîne du froid,Mise_au_rebut,2023-04-28
+QEV-AGR-0000168,STEP-AGR-0001792,ORD-AGR-000224,defect,Poids non-conforme,24,75.98,QC_Final,Procédé,Mise_au_rebut,2023-09-13
+QEV-AGR-0000169,STEP-AGR-0001800,ORD-AGR-000225,scrap,DLC dépassée,2,166.77,En-ligne,Fournisseur,Mise_au_rebut,2023-09-12
+QEV-AGR-0000170,STEP-AGR-0001818,ORD-AGR-000228,defect,Température rupture,17,226.3,Client,Fournisseur,Réanalyse,2023-06-20
+QEV-AGR-0000171,STEP-AGR-0001825,ORD-AGR-000229,scrap,Corps étranger,1,66.06,Client,Fournisseur,Mise_au_rebut,2023-04-15
+QEV-AGR-0000172,STEP-AGR-0001845,ORD-AGR-000231,defect,Corps étranger,67,322.51,Post-process,Fournisseur,Réanalyse,2023-02-19
+QEV-AGR-0000173,STEP-AGR-0001849,ORD-AGR-000232,defect,DLC dépassée,32,748.39,Post-process,Opérateur,Mise_au_rebut,2023-07-18
+QEV-AGR-0000174,STEP-AGR-0001859,ORD-AGR-000233,defect,Poids non-conforme,2,79.29,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-04-27
+QEV-AGR-0000175,STEP-AGR-0001869,ORD-AGR-000234,defect,Microbiologie NOK,18,186.49,En-ligne,Nettoyage insuffisant,Réanalyse,2023-03-16
+QEV-AGR-0000176,STEP-AGR-0001878,ORD-AGR-000235,defect,Poids non-conforme,51,2088.81,En-ligne,Opérateur,Réanalyse,2023-10-17
+QEV-AGR-0000177,STEP-AGR-0001894,ORD-AGR-000237,defect,Poids non-conforme,10,322.2,En-ligne,Procédé,Mise_au_rebut,2023-10-22
+QEV-AGR-0000178,STEP-AGR-0001899,ORD-AGR-000238,defect,Poids non-conforme,6,118.08,Post-process,Procédé,Réanalyse,2023-05-17
+QEV-AGR-0000179,STEP-AGR-0001919,ORD-AGR-000240,scrap,DLC dépassée,21,757.07,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-10-16
+QEV-AGR-0000180,STEP-AGR-0001928,ORD-AGR-000241,defect,DLC dépassée,15,221.6,En-ligne,Fournisseur,Réanalyse,2023-04-19
+QEV-AGR-0000181,STEP-AGR-0001978,ORD-AGR-000248,scrap,Température rupture,8,242.89,QC_Final,Chaîne du froid,Mise_au_rebut,2023-11-18
+QEV-AGR-0000182,STEP-AGR-0001988,ORD-AGR-000249,scrap,Corps étranger,25,2050.62,QC_Final,Opérateur,Mise_au_rebut,2023-05-09
+QEV-AGR-0000183,STEP-AGR-0001995,ORD-AGR-000250,defect,DLC dépassée,14,91.51,Post-process,Nettoyage insuffisant,Dérogation,2023-04-03
+QEV-AGR-0000184,STEP-AGR-0002004,ORD-AGR-000251,scrap,DLC dépassée,4,108.36,En-ligne,Chaîne du froid,Mise_au_rebut,2023-07-20
+QEV-AGR-0000185,STEP-AGR-0002025,ORD-AGR-000254,scrap,Température rupture,13,972.58,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-11-06
+QEV-AGR-0000186,STEP-AGR-0002031,ORD-AGR-000254,defect,Corps étranger,56,2272.09,QC_Final,Opérateur,Mise_au_rebut,2023-12-04
+QEV-AGR-0000187,STEP-AGR-0002033,ORD-AGR-000255,defect,Corps étranger,6,220.99,Client,Chaîne du froid,Retouche,2023-01-06
+QEV-AGR-0000188,STEP-AGR-0002056,ORD-AGR-000257,defect,Corps étranger,40,776.96,En-ligne,Nettoyage insuffisant,Réanalyse,2023-01-09
+QEV-AGR-0000189,STEP-AGR-0002057,ORD-AGR-000258,scrap,Poids non-conforme,8,166.26,QC_Final,Procédé,Mise_au_rebut,2023-01-07
+QEV-AGR-0000190,STEP-AGR-0002060,ORD-AGR-000258,scrap,Poids non-conforme,20,1506.99,QC_Final,Opérateur,Mise_au_rebut,2023-10-10
+QEV-AGR-0000191,STEP-AGR-0002064,ORD-AGR-000258,scrap,Poids non-conforme,10,576.17,Client,Procédé,Mise_au_rebut,2023-01-20
+QEV-AGR-0000192,STEP-AGR-0002070,ORD-AGR-000259,scrap,Microbiologie NOK,10,1038.97,QC_Final,Fournisseur,Mise_au_rebut,2023-10-05
+QEV-AGR-0000193,STEP-AGR-0002076,ORD-AGR-000260,scrap,Poids non-conforme,5,436.8,Post-process,Chaîne du froid,Mise_au_rebut,2023-02-03
+QEV-AGR-0000194,STEP-AGR-0002078,ORD-AGR-000260,scrap,Poids non-conforme,9,942.37,En-ligne,Opérateur,Mise_au_rebut,2023-05-31
+QEV-AGR-0000195,STEP-AGR-0002089,ORD-AGR-000262,defect,Poids non-conforme,49,2196.3,En-ligne,Fournisseur,Dérogation,2023-06-13
+QEV-AGR-0000196,STEP-AGR-0002111,ORD-AGR-000264,defect,Température rupture,25,791.63,Client,Fournisseur,Mise_au_rebut,2023-06-16
+QEV-AGR-0000197,STEP-AGR-0002123,ORD-AGR-000266,defect,Poids non-conforme,54,1882.69,Client,Procédé,Dérogation,2023-09-12
+QEV-AGR-0000198,STEP-AGR-0002131,ORD-AGR-000267,defect,Corps étranger,11,251.9,Post-process,Fournisseur,Retouche,2023-04-26
+QEV-AGR-0000199,STEP-AGR-0002135,ORD-AGR-000267,defect,Température rupture,19,156.13,QC_Final,Procédé,Réanalyse,2023-06-06
+QEV-AGR-0000200,STEP-AGR-0002136,ORD-AGR-000267,defect,Température rupture,12,212.21,QC_Final,Chaîne du froid,Réanalyse,2023-01-14
+QEV-AGR-0000201,STEP-AGR-0002166,ORD-AGR-000271,scrap,Microbiologie NOK,37,818.91,Client,Nettoyage insuffisant,Mise_au_rebut,2023-10-02
+QEV-AGR-0000202,STEP-AGR-0002169,ORD-AGR-000272,scrap,Corps étranger,25,1043.42,Post-process,Fournisseur,Mise_au_rebut,2023-02-10
+QEV-AGR-0000203,STEP-AGR-0002179,ORD-AGR-000273,scrap,Poids non-conforme,2,70.99,Post-process,Procédé,Mise_au_rebut,2023-10-10
+QEV-AGR-0000204,STEP-AGR-0002186,ORD-AGR-000274,defect,Température rupture,6,168.53,Client,Opérateur,Retouche,2023-08-14
+QEV-AGR-0000205,STEP-AGR-0002187,ORD-AGR-000274,defect,Corps étranger,19,836.32,En-ligne,Procédé,Mise_au_rebut,2023-07-11
+QEV-AGR-0000206,STEP-AGR-0002193,ORD-AGR-000275,defect,DLC dépassée,16,140.54,Client,Fournisseur,Réanalyse,2023-06-19
+QEV-AGR-0000207,STEP-AGR-0002203,ORD-AGR-000276,defect,DLC dépassée,21,840.42,QC_Final,Opérateur,Retouche,2023-09-01
+QEV-AGR-0000208,STEP-AGR-0002211,ORD-AGR-000277,defect,Corps étranger,35,362.87,Post-process,Procédé,Dérogation,2023-12-08
+QEV-AGR-0000209,STEP-AGR-0002219,ORD-AGR-000278,scrap,DLC dépassée,13,1288.41,Post-process,Opérateur,Mise_au_rebut,2023-04-03
+QEV-AGR-0000210,STEP-AGR-0002233,ORD-AGR-000280,scrap,Microbiologie NOK,33,3710.77,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-01-12
+QEV-AGR-0000211,STEP-AGR-0002239,ORD-AGR-000280,scrap,Microbiologie NOK,15,491.48,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-09-19
+QEV-AGR-0000212,STEP-AGR-0002250,ORD-AGR-000282,defect,Microbiologie NOK,26,276.75,Post-process,Nettoyage insuffisant,Dérogation,2023-01-28
+QEV-AGR-0000213,STEP-AGR-0002258,ORD-AGR-000283,defect,Corps étranger,34,1230.7,QC_Final,Procédé,Réanalyse,2023-12-01
+QEV-AGR-0000214,STEP-AGR-0002275,ORD-AGR-000285,scrap,Microbiologie NOK,10,731.62,Client,Fournisseur,Mise_au_rebut,2023-05-10
+QEV-AGR-0000215,STEP-AGR-0002279,ORD-AGR-000285,scrap,Corps étranger,2,230.13,Post-process,Opérateur,Mise_au_rebut,2023-10-18
+QEV-AGR-0000216,STEP-AGR-0002284,ORD-AGR-000286,defect,Microbiologie NOK,2,48.83,En-ligne,Fournisseur,Dérogation,2023-11-07
+QEV-AGR-0000217,STEP-AGR-0002293,ORD-AGR-000287,scrap,Poids non-conforme,22,1119.59,Post-process,Chaîne du froid,Mise_au_rebut,2023-04-04
+QEV-AGR-0000218,STEP-AGR-0002299,ORD-AGR-000288,defect,Poids non-conforme,44,866.56,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-06-28
+QEV-AGR-0000219,STEP-AGR-0002299,ORD-AGR-000288,scrap,DLC dépassée,10,594.72,Client,Fournisseur,Mise_au_rebut,2023-06-28
+QEV-AGR-0000220,STEP-AGR-0002308,ORD-AGR-000289,defect,DLC dépassée,31,685.98,QC_Final,Nettoyage insuffisant,Réanalyse,2023-07-12
+QEV-AGR-0000221,STEP-AGR-0002321,ORD-AGR-000291,defect,DLC dépassée,12,507.89,Post-process,Nettoyage insuffisant,Retouche,2023-07-20
+QEV-AGR-0000222,STEP-AGR-0002322,ORD-AGR-000291,defect,Température rupture,76,1882.06,Client,Fournisseur,Réanalyse,2023-11-03
+QEV-AGR-0000223,STEP-AGR-0002338,ORD-AGR-000293,defect,Microbiologie NOK,8,354.59,En-ligne,Nettoyage insuffisant,Dérogation,2023-07-17
+QEV-AGR-0000224,STEP-AGR-0002355,ORD-AGR-000295,defect,Microbiologie NOK,3,23.53,Client,Nettoyage insuffisant,Retouche,2023-12-16
+QEV-AGR-0000225,STEP-AGR-0002359,ORD-AGR-000295,scrap,DLC dépassée,9,754.24,Post-process,Procédé,Mise_au_rebut,2023-03-09
+QEV-AGR-0000226,STEP-AGR-0002367,ORD-AGR-000296,defect,Poids non-conforme,27,576.24,En-ligne,Opérateur,Réanalyse,2023-12-16
+QEV-AGR-0000227,STEP-AGR-0002413,ORD-AGR-000302,defect,DLC dépassée,15,585.12,Post-process,Nettoyage insuffisant,Dérogation,2023-10-14
+QEV-AGR-0000228,STEP-AGR-0002470,ORD-AGR-000309,defect,Corps étranger,8,215.04,Client,Nettoyage insuffisant,Mise_au_rebut,2023-04-22
+QEV-AGR-0000229,STEP-AGR-0002472,ORD-AGR-000309,defect,DLC dépassée,9,199.25,Post-process,Nettoyage insuffisant,Dérogation,2023-08-30
+QEV-AGR-0000230,STEP-AGR-0002486,ORD-AGR-000311,defect,Poids non-conforme,6,85.29,QC_Final,Chaîne du froid,Réanalyse,2023-12-21
+QEV-AGR-0000231,STEP-AGR-0002502,ORD-AGR-000313,scrap,Poids non-conforme,12,1335.17,Client,Opérateur,Mise_au_rebut,2023-04-26
+QEV-AGR-0000232,STEP-AGR-0002514,ORD-AGR-000315,defect,Poids non-conforme,10,375.82,Post-process,Nettoyage insuffisant,Dérogation,2023-02-04
+QEV-AGR-0000233,STEP-AGR-0002530,ORD-AGR-000317,defect,Température rupture,19,255.68,Post-process,Procédé,Dérogation,2023-01-04
+QEV-AGR-0000234,STEP-AGR-0002565,ORD-AGR-000321,defect,Microbiologie NOK,36,1301.01,En-ligne,Procédé,Retouche,2023-12-24
+QEV-AGR-0000235,STEP-AGR-0002581,ORD-AGR-000323,defect,Poids non-conforme,24,720.6,QC_Final,Chaîne du froid,Retouche,2023-01-15
+QEV-AGR-0000236,STEP-AGR-0002586,ORD-AGR-000324,defect,Microbiologie NOK,25,950.57,En-ligne,Fournisseur,Réanalyse,2023-02-11
+QEV-AGR-0000237,STEP-AGR-0002640,ORD-AGR-000330,scrap,Corps étranger,1,53.22,Client,Nettoyage insuffisant,Mise_au_rebut,2023-10-29
+QEV-AGR-0000238,STEP-AGR-0002671,ORD-AGR-000334,defect,Microbiologie NOK,9,354.77,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-12-02
+QEV-AGR-0000239,STEP-AGR-0002679,ORD-AGR-000335,defect,Microbiologie NOK,26,212.66,Client,Nettoyage insuffisant,Retouche,2023-04-09
+QEV-AGR-0000240,STEP-AGR-0002690,ORD-AGR-000337,defect,Poids non-conforme,32,121.35,QC_Final,Opérateur,Mise_au_rebut,2023-11-05
+QEV-AGR-0000241,STEP-AGR-0002699,ORD-AGR-000338,defect,Corps étranger,23,469.24,Client,Opérateur,Retouche,2023-05-04
+QEV-AGR-0000242,STEP-AGR-0002704,ORD-AGR-000338,defect,Corps étranger,5,24.62,En-ligne,Procédé,Mise_au_rebut,2023-05-01
+QEV-AGR-0000243,STEP-AGR-0002716,ORD-AGR-000340,defect,DLC dépassée,4,74.07,QC_Final,Nettoyage insuffisant,Retouche,2023-05-28
+QEV-AGR-0000244,STEP-AGR-0002770,ORD-AGR-000347,defect,Corps étranger,37,227.98,Client,Procédé,Réanalyse,2023-08-03
+QEV-AGR-0000245,STEP-AGR-0002788,ORD-AGR-000349,defect,Poids non-conforme,24,502.86,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-06-06
+QEV-AGR-0000246,STEP-AGR-0002795,ORD-AGR-000350,defect,Microbiologie NOK,43,808.95,Post-process,Opérateur,Retouche,2023-10-24
+QEV-AGR-0000247,STEP-AGR-0002801,ORD-AGR-000351,scrap,Température rupture,2,55.51,Client,Nettoyage insuffisant,Mise_au_rebut,2023-08-09
+QEV-AGR-0000248,STEP-AGR-0002806,ORD-AGR-000351,scrap,Température rupture,11,783.95,Client,Procédé,Mise_au_rebut,2023-08-31
+QEV-AGR-0000249,STEP-AGR-0002814,ORD-AGR-000352,defect,Corps étranger,31,858.15,Client,Procédé,Dérogation,2023-02-19
+QEV-AGR-0000250,STEP-AGR-0002838,ORD-AGR-000355,defect,Poids non-conforme,19,437.34,Post-process,Chaîne du froid,Dérogation,2023-11-23
+QEV-AGR-0000251,STEP-AGR-0002850,ORD-AGR-000357,scrap,Température rupture,21,1836.45,En-ligne,Procédé,Mise_au_rebut,2023-10-05
+QEV-AGR-0000252,STEP-AGR-0002867,ORD-AGR-000359,defect,DLC dépassée,11,467.61,Client,Chaîne du froid,Réanalyse,2023-06-06
+QEV-AGR-0000253,STEP-AGR-0002882,ORD-AGR-000361,defect,DLC dépassée,23,315.36,QC_Final,Procédé,Retouche,2023-04-06
+QEV-AGR-0000254,STEP-AGR-0002921,ORD-AGR-000366,scrap,Poids non-conforme,10,668.55,Client,Procédé,Mise_au_rebut,2023-03-18
+QEV-AGR-0000255,STEP-AGR-0002927,ORD-AGR-000366,defect,Corps étranger,20,532.76,Client,Opérateur,Mise_au_rebut,2023-12-08
+QEV-AGR-0000256,STEP-AGR-0002930,ORD-AGR-000367,defect,DLC dépassée,26,631.41,Post-process,Fournisseur,Retouche,2023-07-19
+QEV-AGR-0000257,STEP-AGR-0002952,ORD-AGR-000369,defect,Température rupture,24,405.59,Post-process,Opérateur,Retouche,2023-09-25
+QEV-AGR-0000258,STEP-AGR-0002954,ORD-AGR-000370,scrap,Corps étranger,19,1990.7,Post-process,Opérateur,Mise_au_rebut,2023-01-20
+QEV-AGR-0000259,STEP-AGR-0002958,ORD-AGR-000370,defect,DLC dépassée,12,138.08,QC_Final,Opérateur,Retouche,2023-03-03
+QEV-AGR-0000260,STEP-AGR-0002967,ORD-AGR-000371,defect,Microbiologie NOK,18,766.95,En-ligne,Opérateur,Mise_au_rebut,2023-05-03
+QEV-AGR-0000261,STEP-AGR-0002983,ORD-AGR-000373,defect,Microbiologie NOK,6,234.68,Post-process,Procédé,Dérogation,2023-08-29
+QEV-AGR-0000262,STEP-AGR-0002987,ORD-AGR-000374,scrap,DLC dépassée,18,1362.0,Post-process,Chaîne du froid,Mise_au_rebut,2023-01-06
+QEV-AGR-0000263,STEP-AGR-0002991,ORD-AGR-000374,scrap,Température rupture,12,505.71,Post-process,Procédé,Mise_au_rebut,2023-10-25
+QEV-AGR-0000264,STEP-AGR-0003002,ORD-AGR-000376,scrap,Poids non-conforme,4,47.04,QC_Final,Procédé,Mise_au_rebut,2023-05-19
+QEV-AGR-0000265,STEP-AGR-0003010,ORD-AGR-000377,defect,Corps étranger,10,196.83,Client,Chaîne du froid,Mise_au_rebut,2023-04-13
+QEV-AGR-0000266,STEP-AGR-0003015,ORD-AGR-000377,scrap,Température rupture,3,49.27,Client,Opérateur,Mise_au_rebut,2023-03-07
+QEV-AGR-0000267,STEP-AGR-0003038,ORD-AGR-000380,defect,Poids non-conforme,41,308.82,Client,Opérateur,Dérogation,2023-08-14
+QEV-AGR-0000268,STEP-AGR-0003039,ORD-AGR-000380,scrap,Poids non-conforme,20,1966.16,Client,Chaîne du froid,Mise_au_rebut,2023-06-28
+QEV-AGR-0000269,STEP-AGR-0003042,ORD-AGR-000381,defect,Température rupture,53,1196.58,Client,Chaîne du froid,Dérogation,2023-07-01
+QEV-AGR-0000270,STEP-AGR-0003058,ORD-AGR-000383,defect,Corps étranger,30,215.65,En-ligne,Opérateur,Réanalyse,2023-01-01
+QEV-AGR-0000271,STEP-AGR-0003068,ORD-AGR-000384,defect,DLC dépassée,3,39.07,Client,Nettoyage insuffisant,Retouche,2023-12-26
+QEV-AGR-0000272,STEP-AGR-0003087,ORD-AGR-000386,defect,DLC dépassée,30,887.18,En-ligne,Procédé,Dérogation,2023-04-06
+QEV-AGR-0000273,STEP-AGR-0003090,ORD-AGR-000387,defect,DLC dépassée,63,1500.82,QC_Final,Chaîne du froid,Réanalyse,2023-06-02
+QEV-AGR-0000274,STEP-AGR-0003092,ORD-AGR-000387,defect,Microbiologie NOK,4,17.33,QC_Final,Opérateur,Retouche,2023-03-07
+QEV-AGR-0000275,STEP-AGR-0003094,ORD-AGR-000387,defect,Poids non-conforme,33,892.41,Client,Opérateur,Dérogation,2023-03-31
+QEV-AGR-0000276,STEP-AGR-0003106,ORD-AGR-000389,scrap,Température rupture,12,252.05,En-ligne,Procédé,Mise_au_rebut,2023-05-16
+QEV-AGR-0000277,STEP-AGR-0003114,ORD-AGR-000390,scrap,Poids non-conforme,15,1133.31,QC_Final,Fournisseur,Mise_au_rebut,2023-05-20
+QEV-AGR-0000278,STEP-AGR-0003120,ORD-AGR-000390,defect,DLC dépassée,15,243.06,QC_Final,Nettoyage insuffisant,Dérogation,2023-11-23
+QEV-AGR-0000279,STEP-AGR-0003124,ORD-AGR-000391,defect,Microbiologie NOK,21,391.26,QC_Final,Opérateur,Réanalyse,2023-04-15
+QEV-AGR-0000280,STEP-AGR-0003134,ORD-AGR-000392,scrap,Corps étranger,9,974.94,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-05-08
+QEV-AGR-0000281,STEP-AGR-0003161,ORD-AGR-000396,defect,Poids non-conforme,12,374.78,QC_Final,Opérateur,Réanalyse,2023-05-19
+QEV-AGR-0000282,STEP-AGR-0003174,ORD-AGR-000397,defect,Corps étranger,36,203.02,Post-process,Procédé,Retouche,2023-11-19
+QEV-AGR-0000283,STEP-AGR-0003179,ORD-AGR-000398,scrap,Corps étranger,10,117.69,Post-process,Fournisseur,Mise_au_rebut,2023-10-11
+QEV-AGR-0000284,STEP-AGR-0003184,ORD-AGR-000398,scrap,Microbiologie NOK,14,793.46,Client,Opérateur,Mise_au_rebut,2023-02-14
+QEV-AGR-0000285,STEP-AGR-0003185,ORD-AGR-000399,defect,Corps étranger,17,578.63,Client,Opérateur,Mise_au_rebut,2023-04-26
+QEV-AGR-0000286,STEP-AGR-0003197,ORD-AGR-000400,defect,DLC dépassée,18,315.29,Post-process,Procédé,Réanalyse,2023-12-20
+QEV-AGR-0000287,STEP-AGR-0003207,ORD-AGR-000401,defect,Température rupture,16,68.89,Client,Fournisseur,Mise_au_rebut,2023-12-23
+QEV-AGR-0000288,STEP-AGR-0003212,ORD-AGR-000402,defect,Corps étranger,37,599.71,QC_Final,Chaîne du froid,Retouche,2023-12-01
+QEV-AGR-0000289,STEP-AGR-0003217,ORD-AGR-000403,defect,Poids non-conforme,38,1683.89,En-ligne,Fournisseur,Dérogation,2023-11-08
+QEV-AGR-0000290,STEP-AGR-0003218,ORD-AGR-000403,defect,Corps étranger,2,35.51,En-ligne,Opérateur,Réanalyse,2023-03-06
+QEV-AGR-0000291,STEP-AGR-0003230,ORD-AGR-000404,defect,Poids non-conforme,16,262.8,QC_Final,Chaîne du froid,Dérogation,2023-06-13
+QEV-AGR-0000292,STEP-AGR-0003244,ORD-AGR-000406,defect,Poids non-conforme,15,161.84,Post-process,Nettoyage insuffisant,Réanalyse,2023-09-23
+QEV-AGR-0000293,STEP-AGR-0003246,ORD-AGR-000406,scrap,Corps étranger,3,165.69,Post-process,Procédé,Mise_au_rebut,2023-09-30
+QEV-AGR-0000294,STEP-AGR-0003247,ORD-AGR-000406,defect,Température rupture,25,731.81,QC_Final,Procédé,Mise_au_rebut,2023-01-26
+QEV-AGR-0000295,STEP-AGR-0003250,ORD-AGR-000407,defect,DLC dépassée,10,253.2,Post-process,Fournisseur,Réanalyse,2023-01-23
+QEV-AGR-0000296,STEP-AGR-0003278,ORD-AGR-000410,scrap,DLC dépassée,1,54.72,Post-process,Chaîne du froid,Mise_au_rebut,2023-08-24
+QEV-AGR-0000297,STEP-AGR-0003283,ORD-AGR-000411,defect,Microbiologie NOK,21,783.7,En-ligne,Procédé,Mise_au_rebut,2023-01-03
+QEV-AGR-0000298,STEP-AGR-0003287,ORD-AGR-000411,scrap,DLC dépassée,3,68.02,Client,Fournisseur,Mise_au_rebut,2023-05-04
+QEV-AGR-0000299,STEP-AGR-0003312,ORD-AGR-000414,scrap,Température rupture,13,1321.51,Post-process,Fournisseur,Mise_au_rebut,2023-11-29
+QEV-AGR-0000300,STEP-AGR-0003315,ORD-AGR-000415,defect,Microbiologie NOK,6,142.05,En-ligne,Nettoyage insuffisant,Retouche,2023-05-05
+QEV-AGR-0000301,STEP-AGR-0003317,ORD-AGR-000415,defect,DLC dépassée,14,392.59,En-ligne,Chaîne du froid,Dérogation,2023-03-26
+QEV-AGR-0000302,STEP-AGR-0003325,ORD-AGR-000416,scrap,DLC dépassée,9,986.76,Client,Opérateur,Mise_au_rebut,2023-07-09
+QEV-AGR-0000303,STEP-AGR-0003341,ORD-AGR-000418,scrap,Température rupture,12,1268.32,Client,Procédé,Mise_au_rebut,2023-06-30
+QEV-AGR-0000304,STEP-AGR-0003380,ORD-AGR-000423,defect,Corps étranger,7,241.23,Post-process,Chaîne du froid,Réanalyse,2023-03-06
+QEV-AGR-0000305,STEP-AGR-0003393,ORD-AGR-000425,defect,Température rupture,2,19.47,Post-process,Fournisseur,Mise_au_rebut,2023-10-26
+QEV-AGR-0000306,STEP-AGR-0003400,ORD-AGR-000425,scrap,Microbiologie NOK,9,932.38,En-ligne,Fournisseur,Mise_au_rebut,2023-09-19
+QEV-AGR-0000307,STEP-AGR-0003404,ORD-AGR-000426,defect,DLC dépassée,15,212.73,Post-process,Chaîne du froid,Retouche,2023-08-15
+QEV-AGR-0000308,STEP-AGR-0003418,ORD-AGR-000428,defect,Corps étranger,15,561.06,Post-process,Fournisseur,Réanalyse,2023-12-03
+QEV-AGR-0000309,STEP-AGR-0003441,ORD-AGR-000431,defect,Poids non-conforme,6,240.49,Client,Fournisseur,Retouche,2023-01-03
+QEV-AGR-0000310,STEP-AGR-0003454,ORD-AGR-000432,defect,Microbiologie NOK,10,29.67,QC_Final,Opérateur,Mise_au_rebut,2023-02-26
+QEV-AGR-0000311,STEP-AGR-0003470,ORD-AGR-000434,scrap,Corps étranger,8,234.93,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-10-03
+QEV-AGR-0000312,STEP-AGR-0003475,ORD-AGR-000435,defect,Température rupture,26,221.8,Client,Fournisseur,Dérogation,2023-08-06
+QEV-AGR-0000313,STEP-AGR-0003480,ORD-AGR-000435,scrap,Température rupture,24,1704.99,Post-process,Chaîne du froid,Mise_au_rebut,2023-02-28
+QEV-AGR-0000314,STEP-AGR-0003482,ORD-AGR-000436,defect,Poids non-conforme,46,147.24,Post-process,Fournisseur,Réanalyse,2023-10-16
+QEV-AGR-0000315,STEP-AGR-0003483,ORD-AGR-000436,scrap,Poids non-conforme,18,1957.98,En-ligne,Opérateur,Mise_au_rebut,2023-04-25
+QEV-AGR-0000316,STEP-AGR-0003510,ORD-AGR-000439,defect,DLC dépassée,32,734.88,En-ligne,Procédé,Réanalyse,2023-04-01
+QEV-AGR-0000317,STEP-AGR-0003538,ORD-AGR-000443,scrap,DLC dépassée,9,1059.16,QC_Final,Fournisseur,Mise_au_rebut,2023-09-03
+QEV-AGR-0000318,STEP-AGR-0003576,ORD-AGR-000447,scrap,Microbiologie NOK,16,1347.4,QC_Final,Opérateur,Mise_au_rebut,2023-01-31
+QEV-AGR-0000319,STEP-AGR-0003589,ORD-AGR-000449,scrap,Microbiologie NOK,4,279.74,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-06-16
+QEV-AGR-0000320,STEP-AGR-0003592,ORD-AGR-000449,scrap,DLC dépassée,16,576.49,Post-process,Procédé,Mise_au_rebut,2023-01-14
+QEV-AGR-0000321,STEP-AGR-0003593,ORD-AGR-000450,defect,Corps étranger,11,97.97,En-ligne,Fournisseur,Dérogation,2023-04-11
+QEV-AGR-0000322,STEP-AGR-0003596,ORD-AGR-000450,scrap,DLC dépassée,3,59.11,Client,Nettoyage insuffisant,Mise_au_rebut,2023-07-23
+QEV-AGR-0000323,STEP-AGR-0003604,ORD-AGR-000451,scrap,DLC dépassée,18,612.95,QC_Final,Chaîne du froid,Mise_au_rebut,2023-12-18
+QEV-AGR-0000324,STEP-AGR-0003628,ORD-AGR-000454,scrap,Température rupture,5,523.43,Client,Opérateur,Mise_au_rebut,2023-12-22
+QEV-AGR-0000325,STEP-AGR-0003640,ORD-AGR-000455,defect,DLC dépassée,15,218.76,Post-process,Opérateur,Retouche,2023-08-13
+QEV-AGR-0000326,STEP-AGR-0003641,ORD-AGR-000456,defect,Corps étranger,28,821.98,QC_Final,Chaîne du froid,Retouche,2023-01-05
+QEV-AGR-0000327,STEP-AGR-0003645,ORD-AGR-000456,defect,Microbiologie NOK,7,22.21,En-ligne,Procédé,Dérogation,2023-05-30
+QEV-AGR-0000328,STEP-AGR-0003646,ORD-AGR-000456,scrap,Corps étranger,15,1166.3,Client,Opérateur,Mise_au_rebut,2023-04-24
+QEV-AGR-0000329,STEP-AGR-0003654,ORD-AGR-000457,defect,Microbiologie NOK,6,23.29,Client,Opérateur,Dérogation,2023-10-06
+QEV-AGR-0000330,STEP-AGR-0003656,ORD-AGR-000457,defect,Température rupture,34,970.06,Client,Procédé,Mise_au_rebut,2023-04-26
+QEV-AGR-0000331,STEP-AGR-0003668,ORD-AGR-000459,defect,Température rupture,24,1012.06,En-ligne,Nettoyage insuffisant,Réanalyse,2023-08-25
+QEV-AGR-0000332,STEP-AGR-0003674,ORD-AGR-000460,defect,Corps étranger,18,798.94,En-ligne,Nettoyage insuffisant,Retouche,2023-03-24
+QEV-AGR-0000333,STEP-AGR-0003687,ORD-AGR-000461,defect,Corps étranger,30,1161.72,Client,Opérateur,Retouche,2023-02-28
+QEV-AGR-0000334,STEP-AGR-0003688,ORD-AGR-000461,scrap,Microbiologie NOK,5,371.83,Post-process,Chaîne du froid,Mise_au_rebut,2023-06-04
+QEV-AGR-0000335,STEP-AGR-0003700,ORD-AGR-000463,scrap,DLC dépassée,8,236.61,En-ligne,Fournisseur,Mise_au_rebut,2023-04-19
+QEV-AGR-0000336,STEP-AGR-0003702,ORD-AGR-000463,scrap,Corps étranger,14,1561.62,QC_Final,Opérateur,Mise_au_rebut,2023-03-20
+QEV-AGR-0000337,STEP-AGR-0003740,ORD-AGR-000468,scrap,DLC dépassée,16,1132.97,QC_Final,Fournisseur,Mise_au_rebut,2023-01-24
+QEV-AGR-0000338,STEP-AGR-0003744,ORD-AGR-000468,defect,Microbiologie NOK,107,825.82,Client,Fournisseur,Dérogation,2023-01-18
+QEV-AGR-0000339,STEP-AGR-0003754,ORD-AGR-000470,defect,Température rupture,19,291.21,QC_Final,Fournisseur,Réanalyse,2023-03-31
+QEV-AGR-0000340,STEP-AGR-0003754,ORD-AGR-000470,scrap,DLC dépassée,17,1191.7,Post-process,Fournisseur,Mise_au_rebut,2023-03-31
+QEV-AGR-0000341,STEP-AGR-0003774,ORD-AGR-000472,defect,Microbiologie NOK,18,525.69,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-06-02
+QEV-AGR-0000342,STEP-AGR-0003775,ORD-AGR-000472,defect,Poids non-conforme,7,22.62,QC_Final,Chaîne du froid,Retouche,2023-07-29
+QEV-AGR-0000343,STEP-AGR-0003779,ORD-AGR-000473,defect,Corps étranger,14,615.27,Post-process,Nettoyage insuffisant,Dérogation,2023-08-16
+QEV-AGR-0000344,STEP-AGR-0003782,ORD-AGR-000473,scrap,Température rupture,25,2920.44,Client,Chaîne du froid,Mise_au_rebut,2023-08-24
+QEV-AGR-0000345,STEP-AGR-0003789,ORD-AGR-000474,defect,Corps étranger,9,81.34,En-ligne,Chaîne du froid,Réanalyse,2023-04-09
+QEV-AGR-0000346,STEP-AGR-0003793,ORD-AGR-000475,scrap,Poids non-conforme,13,927.28,Client,Chaîne du froid,Mise_au_rebut,2023-05-07
+QEV-AGR-0000347,STEP-AGR-0003806,ORD-AGR-000476,defect,Température rupture,1,13.63,En-ligne,Nettoyage insuffisant,Réanalyse,2023-03-14
+QEV-AGR-0000348,STEP-AGR-0003832,ORD-AGR-000479,scrap,DLC dépassée,18,2047.95,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-10-11
+QEV-AGR-0000349,STEP-AGR-0003845,ORD-AGR-000481,defect,Microbiologie NOK,11,385.72,Client,Opérateur,Mise_au_rebut,2023-01-07
+QEV-AGR-0000350,STEP-AGR-0003846,ORD-AGR-000481,defect,Poids non-conforme,1,38.33,QC_Final,Fournisseur,Retouche,2023-01-13
+QEV-AGR-0000351,STEP-AGR-0003860,ORD-AGR-000483,defect,Microbiologie NOK,2,7.84,Client,Opérateur,Retouche,2023-09-17
+QEV-AGR-0000352,STEP-AGR-0003866,ORD-AGR-000484,scrap,Température rupture,10,378.22,Post-process,Procédé,Mise_au_rebut,2023-05-14
+QEV-AGR-0000353,STEP-AGR-0003869,ORD-AGR-000484,defect,Corps étranger,26,893.14,Client,Chaîne du froid,Dérogation,2023-08-19
+QEV-AGR-0000354,STEP-AGR-0003896,ORD-AGR-000487,defect,Microbiologie NOK,4,147.99,En-ligne,Nettoyage insuffisant,Dérogation,2023-04-28
+QEV-AGR-0000355,STEP-AGR-0003901,ORD-AGR-000488,defect,Microbiologie NOK,2,79.34,Client,Procédé,Retouche,2023-01-31
+QEV-AGR-0000356,STEP-AGR-0003910,ORD-AGR-000489,defect,Corps étranger,35,379.41,En-ligne,Chaîne du froid,Réanalyse,2023-03-05
+QEV-AGR-0000357,STEP-AGR-0003911,ORD-AGR-000489,defect,Température rupture,30,909.24,QC_Final,Opérateur,Réanalyse,2023-06-20
+QEV-AGR-0000358,STEP-AGR-0003913,ORD-AGR-000490,scrap,Poids non-conforme,1,16.55,Client,Nettoyage insuffisant,Mise_au_rebut,2023-04-11
+QEV-AGR-0000359,STEP-AGR-0003930,ORD-AGR-000492,scrap,Microbiologie NOK,30,556.67,En-ligne,Opérateur,Mise_au_rebut,2023-11-17
+QEV-AGR-0000360,STEP-AGR-0003955,ORD-AGR-000495,defect,Température rupture,45,1148.84,En-ligne,Procédé,Réanalyse,2023-10-10
+QEV-AGR-0000361,STEP-AGR-0003969,ORD-AGR-000497,scrap,DLC dépassée,16,781.58,Client,Chaîne du froid,Mise_au_rebut,2023-05-12
+QEV-AGR-0000362,STEP-AGR-0003972,ORD-AGR-000497,defect,Température rupture,33,800.69,En-ligne,Opérateur,Mise_au_rebut,2023-01-21
+QEV-AGR-0000363,STEP-AGR-0003977,ORD-AGR-000498,scrap,Poids non-conforme,27,1081.6,Post-process,Chaîne du froid,Mise_au_rebut,2023-03-15
+QEV-AGR-0000364,STEP-AGR-0003989,ORD-AGR-000499,scrap,Corps étranger,9,483.35,QC_Final,Opérateur,Mise_au_rebut,2023-12-16
+QEV-AGR-0000365,STEP-AGR-0004012,ORD-AGR-000502,scrap,Corps étranger,3,154.31,En-ligne,Opérateur,Mise_au_rebut,2023-02-01
+QEV-AGR-0000366,STEP-AGR-0004016,ORD-AGR-000502,defect,Température rupture,21,146.2,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-05-07
+QEV-AGR-0000367,STEP-AGR-0004036,ORD-AGR-000505,defect,DLC dépassée,27,478.08,QC_Final,Procédé,Réanalyse,2023-07-14
+QEV-AGR-0000368,STEP-AGR-0004048,ORD-AGR-000506,defect,DLC dépassée,20,778.82,Client,Fournisseur,Réanalyse,2023-06-16
+QEV-AGR-0000369,STEP-AGR-0004049,ORD-AGR-000507,defect,Poids non-conforme,15,464.81,Post-process,Fournisseur,Mise_au_rebut,2023-06-26
+QEV-AGR-0000370,STEP-AGR-0004080,ORD-AGR-000510,defect,Poids non-conforme,11,306.01,En-ligne,Nettoyage insuffisant,Retouche,2023-11-28
+QEV-AGR-0000371,STEP-AGR-0004083,ORD-AGR-000511,scrap,Corps étranger,7,546.27,QC_Final,Fournisseur,Mise_au_rebut,2023-08-04
+QEV-AGR-0000372,STEP-AGR-0004088,ORD-AGR-000511,defect,Microbiologie NOK,14,163.4,En-ligne,Procédé,Réanalyse,2023-03-29
+QEV-AGR-0000373,STEP-AGR-0004095,ORD-AGR-000512,defect,Corps étranger,59,1394.32,Post-process,Procédé,Mise_au_rebut,2023-06-01
+QEV-AGR-0000374,STEP-AGR-0004110,ORD-AGR-000514,defect,Corps étranger,44,933.72,En-ligne,Chaîne du froid,Retouche,2023-11-17
+QEV-AGR-0000375,STEP-AGR-0004112,ORD-AGR-000514,scrap,DLC dépassée,5,339.52,QC_Final,Opérateur,Mise_au_rebut,2023-08-21
+QEV-AGR-0000376,STEP-AGR-0004114,ORD-AGR-000515,defect,Microbiologie NOK,19,376.11,En-ligne,Opérateur,Dérogation,2023-04-02
+QEV-AGR-0000377,STEP-AGR-0004115,ORD-AGR-000515,defect,Température rupture,9,360.99,Client,Procédé,Mise_au_rebut,2023-05-07
+QEV-AGR-0000378,STEP-AGR-0004123,ORD-AGR-000516,defect,Température rupture,60,541.38,Client,Nettoyage insuffisant,Mise_au_rebut,2023-03-18
+QEV-AGR-0000379,STEP-AGR-0004125,ORD-AGR-000516,defect,DLC dépassée,55,2418.91,Post-process,Nettoyage insuffisant,Retouche,2023-08-21
+QEV-AGR-0000380,STEP-AGR-0004126,ORD-AGR-000516,defect,Poids non-conforme,11,278.66,QC_Final,Fournisseur,Dérogation,2023-06-13
+QEV-AGR-0000381,STEP-AGR-0004155,ORD-AGR-000520,scrap,Corps étranger,12,1039.61,Client,Nettoyage insuffisant,Mise_au_rebut,2023-06-13
+QEV-AGR-0000382,STEP-AGR-0004172,ORD-AGR-000522,defect,Poids non-conforme,27,114.33,Post-process,Opérateur,Mise_au_rebut,2023-08-24
+QEV-AGR-0000383,STEP-AGR-0004173,ORD-AGR-000522,defect,Température rupture,11,61.76,QC_Final,Procédé,Retouche,2023-05-10
+QEV-AGR-0000384,STEP-AGR-0004174,ORD-AGR-000522,defect,Poids non-conforme,23,634.27,Client,Chaîne du froid,Mise_au_rebut,2023-11-19
+QEV-AGR-0000385,STEP-AGR-0004187,ORD-AGR-000524,defect,Corps étranger,21,892.93,Client,Fournisseur,Retouche,2023-07-21
+QEV-AGR-0000386,STEP-AGR-0004195,ORD-AGR-000525,defect,Corps étranger,44,1515.48,QC_Final,Fournisseur,Mise_au_rebut,2023-11-25
+QEV-AGR-0000387,STEP-AGR-0004197,ORD-AGR-000525,defect,Microbiologie NOK,16,506.73,En-ligne,Nettoyage insuffisant,Dérogation,2023-01-05
+QEV-AGR-0000388,STEP-AGR-0004202,ORD-AGR-000526,defect,Microbiologie NOK,38,1184.4,En-ligne,Fournisseur,Réanalyse,2023-04-12
+QEV-AGR-0000389,STEP-AGR-0004221,ORD-AGR-000528,scrap,Corps étranger,22,2177.03,En-ligne,Procédé,Mise_au_rebut,2023-01-06
+QEV-AGR-0000390,STEP-AGR-0004229,ORD-AGR-000529,defect,Microbiologie NOK,26,984.82,Client,Chaîne du froid,Dérogation,2023-06-11
+QEV-AGR-0000391,STEP-AGR-0004234,ORD-AGR-000530,scrap,Température rupture,4,119.89,En-ligne,Chaîne du froid,Mise_au_rebut,2023-06-04
+QEV-AGR-0000392,STEP-AGR-0004248,ORD-AGR-000531,scrap,Poids non-conforme,14,700.79,QC_Final,Chaîne du froid,Mise_au_rebut,2023-07-12
+QEV-AGR-0000393,STEP-AGR-0004262,ORD-AGR-000533,scrap,Poids non-conforme,30,1079.96,Post-process,Chaîne du froid,Mise_au_rebut,2023-04-23
+QEV-AGR-0000394,STEP-AGR-0004276,ORD-AGR-000535,scrap,DLC dépassée,20,1304.22,Post-process,Procédé,Mise_au_rebut,2023-01-17
+QEV-AGR-0000395,STEP-AGR-0004280,ORD-AGR-000535,defect,Température rupture,5,161.91,QC_Final,Opérateur,Dérogation,2023-03-07
+QEV-AGR-0000396,STEP-AGR-0004281,ORD-AGR-000536,defect,Poids non-conforme,9,283.39,Post-process,Fournisseur,Dérogation,2023-05-19
+QEV-AGR-0000397,STEP-AGR-0004287,ORD-AGR-000536,defect,Température rupture,14,486.13,Client,Procédé,Dérogation,2023-04-14
+QEV-AGR-0000398,STEP-AGR-0004288,ORD-AGR-000536,defect,Poids non-conforme,20,633.42,Post-process,Procédé,Mise_au_rebut,2023-07-17
+QEV-AGR-0000399,STEP-AGR-0004290,ORD-AGR-000537,defect,Poids non-conforme,22,85.42,En-ligne,Procédé,Dérogation,2023-05-01
+QEV-AGR-0000400,STEP-AGR-0004294,ORD-AGR-000537,defect,Microbiologie NOK,6,78.94,Post-process,Chaîne du froid,Mise_au_rebut,2023-09-12
+QEV-AGR-0000401,STEP-AGR-0004327,ORD-AGR-000541,defect,Température rupture,29,883.45,En-ligne,Fournisseur,Mise_au_rebut,2023-06-02
+QEV-AGR-0000402,STEP-AGR-0004340,ORD-AGR-000543,defect,DLC dépassée,43,1094.36,Client,Procédé,Réanalyse,2023-05-14
+QEV-AGR-0000403,STEP-AGR-0004341,ORD-AGR-000543,defect,Température rupture,2,58.44,Post-process,Chaîne du froid,Réanalyse,2023-07-29
+QEV-AGR-0000404,STEP-AGR-0004350,ORD-AGR-000544,scrap,Corps étranger,11,606.48,En-ligne,Procédé,Mise_au_rebut,2023-06-04
+QEV-AGR-0000405,STEP-AGR-0004366,ORD-AGR-000546,scrap,Microbiologie NOK,1,81.66,Client,Fournisseur,Mise_au_rebut,2023-01-01
+QEV-AGR-0000406,STEP-AGR-0004375,ORD-AGR-000547,scrap,Microbiologie NOK,10,164.63,En-ligne,Opérateur,Mise_au_rebut,2023-12-14
+QEV-AGR-0000407,STEP-AGR-0004379,ORD-AGR-000548,scrap,DLC dépassée,1,71.74,Post-process,Fournisseur,Mise_au_rebut,2023-12-23
+QEV-AGR-0000408,STEP-AGR-0004392,ORD-AGR-000549,scrap,Poids non-conforme,7,728.64,Client,Procédé,Mise_au_rebut,2023-03-27
+QEV-AGR-0000409,STEP-AGR-0004399,ORD-AGR-000550,defect,Température rupture,28,328.81,QC_Final,Opérateur,Mise_au_rebut,2023-04-30
+QEV-AGR-0000410,STEP-AGR-0004400,ORD-AGR-000550,defect,Température rupture,5,49.66,Post-process,Opérateur,Dérogation,2023-10-20
+QEV-AGR-0000411,STEP-AGR-0004426,ORD-AGR-000554,defect,DLC dépassée,27,117.73,En-ligne,Nettoyage insuffisant,Dérogation,2023-08-18
+QEV-AGR-0000412,STEP-AGR-0004436,ORD-AGR-000555,defect,Température rupture,12,89.8,QC_Final,Procédé,Retouche,2023-03-31
+QEV-AGR-0000413,STEP-AGR-0004448,ORD-AGR-000556,scrap,Microbiologie NOK,25,665.96,Client,Procédé,Mise_au_rebut,2023-11-29
+QEV-AGR-0000414,STEP-AGR-0004451,ORD-AGR-000557,scrap,Poids non-conforme,7,790.15,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-06-05
+QEV-AGR-0000415,STEP-AGR-0004454,ORD-AGR-000557,defect,Poids non-conforme,29,812.75,Post-process,Nettoyage insuffisant,Réanalyse,2023-11-22
+QEV-AGR-0000416,STEP-AGR-0004456,ORD-AGR-000557,defect,DLC dépassée,27,913.02,Client,Nettoyage insuffisant,Retouche,2023-12-05
+QEV-AGR-0000417,STEP-AGR-0004470,ORD-AGR-000559,scrap,Microbiologie NOK,16,1258.8,QC_Final,Fournisseur,Mise_au_rebut,2023-11-24
+QEV-AGR-0000418,STEP-AGR-0004473,ORD-AGR-000560,scrap,Température rupture,1,75.37,En-ligne,Procédé,Mise_au_rebut,2023-09-28
+QEV-AGR-0000419,STEP-AGR-0004492,ORD-AGR-000562,scrap,Poids non-conforme,21,1839.39,En-ligne,Opérateur,Mise_au_rebut,2023-11-27
+QEV-AGR-0000420,STEP-AGR-0004496,ORD-AGR-000562,defect,Poids non-conforme,9,60.24,Client,Chaîne du froid,Retouche,2023-03-20
+QEV-AGR-0000421,STEP-AGR-0004497,ORD-AGR-000563,defect,Microbiologie NOK,34,847.93,Post-process,Procédé,Dérogation,2023-04-19
+QEV-AGR-0000422,STEP-AGR-0004515,ORD-AGR-000565,defect,Température rupture,7,133.74,Client,Chaîne du froid,Retouche,2023-07-15
+QEV-AGR-0000423,STEP-AGR-0004527,ORD-AGR-000566,defect,Poids non-conforme,5,164.87,Client,Chaîne du froid,Dérogation,2023-12-04
+QEV-AGR-0000424,STEP-AGR-0004533,ORD-AGR-000567,scrap,Poids non-conforme,8,95.51,QC_Final,Opérateur,Mise_au_rebut,2023-08-14
+QEV-AGR-0000425,STEP-AGR-0004538,ORD-AGR-000568,scrap,Poids non-conforme,5,563.32,Post-process,Chaîne du froid,Mise_au_rebut,2023-10-02
+QEV-AGR-0000426,STEP-AGR-0004539,ORD-AGR-000568,defect,DLC dépassée,28,122.42,QC_Final,Opérateur,Réanalyse,2023-05-30
+QEV-AGR-0000427,STEP-AGR-0004555,ORD-AGR-000570,scrap,Corps étranger,2,194.99,Client,Chaîne du froid,Mise_au_rebut,2023-01-01
+QEV-AGR-0000428,STEP-AGR-0004558,ORD-AGR-000570,scrap,Microbiologie NOK,16,563.24,En-ligne,Fournisseur,Mise_au_rebut,2023-12-19
+QEV-AGR-0000429,STEP-AGR-0004592,ORD-AGR-000574,scrap,DLC dépassée,3,98.96,Client,Chaîne du froid,Mise_au_rebut,2023-03-04
+QEV-AGR-0000430,STEP-AGR-0004595,ORD-AGR-000575,defect,Température rupture,12,512.14,Post-process,Opérateur,Retouche,2023-10-08
+QEV-AGR-0000431,STEP-AGR-0004600,ORD-AGR-000575,defect,DLC dépassée,36,582.87,En-ligne,Nettoyage insuffisant,Dérogation,2023-02-28
+QEV-AGR-0000432,STEP-AGR-0004615,ORD-AGR-000577,defect,DLC dépassée,36,1524.81,En-ligne,Opérateur,Mise_au_rebut,2023-06-05
+QEV-AGR-0000433,STEP-AGR-0004638,ORD-AGR-000580,defect,Température rupture,1,40.4,QC_Final,Procédé,Mise_au_rebut,2023-12-02
+QEV-AGR-0000434,STEP-AGR-0004642,ORD-AGR-000581,scrap,DLC dépassée,26,1551.79,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-07-22
+QEV-AGR-0000435,STEP-AGR-0004655,ORD-AGR-000582,defect,Corps étranger,3,67.69,En-ligne,Procédé,Dérogation,2023-10-30
+QEV-AGR-0000436,STEP-AGR-0004675,ORD-AGR-000585,defect,Poids non-conforme,55,2349.63,En-ligne,Procédé,Dérogation,2023-05-28
+QEV-AGR-0000437,STEP-AGR-0004677,ORD-AGR-000585,scrap,Température rupture,13,902.81,En-ligne,Opérateur,Mise_au_rebut,2023-03-24
+QEV-AGR-0000438,STEP-AGR-0004712,ORD-AGR-000589,scrap,Poids non-conforme,11,1306.34,Post-process,Opérateur,Mise_au_rebut,2023-08-10
+QEV-AGR-0000439,STEP-AGR-0004720,ORD-AGR-000590,defect,Température rupture,4,178.24,Client,Opérateur,Dérogation,2023-06-16
+QEV-AGR-0000440,STEP-AGR-0004722,ORD-AGR-000591,scrap,Température rupture,10,1028.18,Post-process,Fournisseur,Mise_au_rebut,2023-01-08
+QEV-AGR-0000441,STEP-AGR-0004754,ORD-AGR-000595,scrap,Corps étranger,7,688.57,QC_Final,Opérateur,Mise_au_rebut,2023-01-01
+QEV-AGR-0000442,STEP-AGR-0004757,ORD-AGR-000595,scrap,Microbiologie NOK,4,429.77,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-11-01
+QEV-AGR-0000443,STEP-AGR-0004775,ORD-AGR-000597,defect,Microbiologie NOK,15,672.8,Client,Chaîne du froid,Réanalyse,2023-08-03
+QEV-AGR-0000444,STEP-AGR-0004790,ORD-AGR-000599,defect,Poids non-conforme,40,976.45,En-ligne,Fournisseur,Dérogation,2023-05-31
+QEV-AGR-0000445,STEP-AGR-0004791,ORD-AGR-000599,defect,DLC dépassée,31,446.86,QC_Final,Opérateur,Réanalyse,2023-04-11
+QEV-AGR-0000446,STEP-AGR-0004795,ORD-AGR-000600,defect,Poids non-conforme,15,275.5,Client,Nettoyage insuffisant,Mise_au_rebut,2023-08-16
+QEV-AGR-0000447,STEP-AGR-0004797,ORD-AGR-000600,scrap,Corps étranger,7,130.58,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-09-14
+QEV-AGR-0000448,STEP-AGR-0004798,ORD-AGR-000600,defect,Microbiologie NOK,29,505.84,QC_Final,Opérateur,Retouche,2023-01-26
+QEV-AGR-0000449,STEP-AGR-0004805,ORD-AGR-000601,scrap,Température rupture,25,2234.91,En-ligne,Fournisseur,Mise_au_rebut,2023-01-05
+QEV-AGR-0000450,STEP-AGR-0004817,ORD-AGR-000603,scrap,DLC dépassée,11,439.31,En-ligne,Fournisseur,Mise_au_rebut,2023-08-21
+QEV-AGR-0000451,STEP-AGR-0004822,ORD-AGR-000603,defect,DLC dépassée,21,328.47,QC_Final,Opérateur,Réanalyse,2023-09-27
+QEV-AGR-0000452,STEP-AGR-0004829,ORD-AGR-000604,defect,Poids non-conforme,54,1776.35,Client,Nettoyage insuffisant,Réanalyse,2023-04-16
+QEV-AGR-0000453,STEP-AGR-0004833,ORD-AGR-000605,scrap,Microbiologie NOK,4,36.85,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-01-04
+QEV-AGR-0000454,STEP-AGR-0004836,ORD-AGR-000605,scrap,Microbiologie NOK,16,1793.71,En-ligne,Chaîne du froid,Mise_au_rebut,2023-04-21
+QEV-AGR-0000455,STEP-AGR-0004857,ORD-AGR-000608,scrap,Température rupture,10,940.64,Client,Opérateur,Mise_au_rebut,2023-11-07
+QEV-AGR-0000456,STEP-AGR-0004858,ORD-AGR-000608,defect,Corps étranger,26,76.29,Client,Procédé,Dérogation,2023-09-05
+QEV-AGR-0000457,STEP-AGR-0004862,ORD-AGR-000608,defect,Corps étranger,18,86.08,QC_Final,Opérateur,Retouche,2023-02-25
+QEV-AGR-0000458,STEP-AGR-0004868,ORD-AGR-000609,scrap,DLC dépassée,18,2022.94,En-ligne,Chaîne du froid,Mise_au_rebut,2023-06-04
+QEV-AGR-0000459,STEP-AGR-0004871,ORD-AGR-000609,scrap,Corps étranger,11,585.42,Client,Nettoyage insuffisant,Mise_au_rebut,2023-04-19
+QEV-AGR-0000460,STEP-AGR-0004879,ORD-AGR-000610,defect,DLC dépassée,33,271.29,Post-process,Nettoyage insuffisant,Retouche,2023-03-19
+QEV-AGR-0000461,STEP-AGR-0004884,ORD-AGR-000611,defect,Poids non-conforme,22,956.05,Post-process,Chaîne du froid,Mise_au_rebut,2023-10-14
+QEV-AGR-0000462,STEP-AGR-0004885,ORD-AGR-000611,defect,DLC dépassée,34,1063.54,Client,Opérateur,Retouche,2023-08-16
+QEV-AGR-0000463,STEP-AGR-0004893,ORD-AGR-000612,defect,Température rupture,45,1600.18,Post-process,Opérateur,Réanalyse,2023-02-09
+QEV-AGR-0000464,STEP-AGR-0004914,ORD-AGR-000615,scrap,Microbiologie NOK,25,1388.24,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-11-03
+QEV-AGR-0000465,STEP-AGR-0004922,ORD-AGR-000616,scrap,Microbiologie NOK,4,337.22,Post-process,Fournisseur,Mise_au_rebut,2023-08-10
+QEV-AGR-0000466,STEP-AGR-0004936,ORD-AGR-000617,defect,Corps étranger,29,435.22,En-ligne,Procédé,Dérogation,2023-11-14
+QEV-AGR-0000467,STEP-AGR-0004942,ORD-AGR-000618,defect,Température rupture,32,691.68,Client,Fournisseur,Mise_au_rebut,2023-05-21
+QEV-AGR-0000468,STEP-AGR-0004945,ORD-AGR-000619,scrap,Microbiologie NOK,28,3069.01,Client,Chaîne du froid,Mise_au_rebut,2023-02-04
+QEV-AGR-0000469,STEP-AGR-0004950,ORD-AGR-000619,defect,Température rupture,52,1576.51,QC_Final,Procédé,Mise_au_rebut,2023-10-06
+QEV-AGR-0000470,STEP-AGR-0004952,ORD-AGR-000619,scrap,Corps étranger,25,495.85,Post-process,Chaîne du froid,Mise_au_rebut,2023-09-28
+QEV-AGR-0000471,STEP-AGR-0004962,ORD-AGR-000621,defect,Poids non-conforme,19,423.63,En-ligne,Opérateur,Réanalyse,2023-02-27
+QEV-AGR-0000472,STEP-AGR-0004970,ORD-AGR-000622,defect,Microbiologie NOK,61,490.98,En-ligne,Opérateur,Réanalyse,2023-02-01
+QEV-AGR-0000473,STEP-AGR-0004978,ORD-AGR-000623,scrap,Corps étranger,4,227.73,Post-process,Chaîne du froid,Mise_au_rebut,2023-05-06
+QEV-AGR-0000474,STEP-AGR-0004983,ORD-AGR-000623,defect,Température rupture,29,142.33,Post-process,Nettoyage insuffisant,Réanalyse,2023-09-01
+QEV-AGR-0000475,STEP-AGR-0004987,ORD-AGR-000624,scrap,DLC dépassée,7,604.88,Client,Opérateur,Mise_au_rebut,2023-07-11
+QEV-AGR-0000476,STEP-AGR-0005007,ORD-AGR-000626,defect,Poids non-conforme,10,429.83,Post-process,Procédé,Mise_au_rebut,2023-03-23
+QEV-AGR-0000477,STEP-AGR-0005023,ORD-AGR-000628,defect,Microbiologie NOK,39,1340.65,Client,Procédé,Dérogation,2023-03-02
+QEV-AGR-0000478,STEP-AGR-0005031,ORD-AGR-000629,defect,Corps étranger,14,57.66,QC_Final,Opérateur,Réanalyse,2023-11-23
+QEV-AGR-0000479,STEP-AGR-0005072,ORD-AGR-000634,scrap,Corps étranger,8,191.3,Post-process,Chaîne du froid,Mise_au_rebut,2023-08-16
+QEV-AGR-0000480,STEP-AGR-0005074,ORD-AGR-000635,defect,Microbiologie NOK,3,53.39,En-ligne,Procédé,Dérogation,2023-12-09
+QEV-AGR-0000481,STEP-AGR-0005088,ORD-AGR-000636,defect,Température rupture,30,314.85,Client,Opérateur,Retouche,2023-07-08
+QEV-AGR-0000482,STEP-AGR-0005121,ORD-AGR-000641,defect,Poids non-conforme,27,530.85,Post-process,Nettoyage insuffisant,Réanalyse,2023-03-25
+QEV-AGR-0000483,STEP-AGR-0005122,ORD-AGR-000641,scrap,Corps étranger,4,415.26,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-03-19
+QEV-AGR-0000484,STEP-AGR-0005129,ORD-AGR-000642,defect,Température rupture,8,37.54,En-ligne,Procédé,Dérogation,2023-03-28
+QEV-AGR-0000485,STEP-AGR-0005133,ORD-AGR-000642,scrap,DLC dépassée,13,688.35,QC_Final,Opérateur,Mise_au_rebut,2023-09-11
+QEV-AGR-0000486,STEP-AGR-0005135,ORD-AGR-000642,defect,Corps étranger,14,360.7,En-ligne,Fournisseur,Réanalyse,2023-10-31
+QEV-AGR-0000487,STEP-AGR-0005155,ORD-AGR-000645,scrap,Température rupture,3,222.15,QC_Final,Chaîne du froid,Mise_au_rebut,2023-03-20
+QEV-AGR-0000488,STEP-AGR-0005156,ORD-AGR-000645,scrap,Poids non-conforme,5,104.95,QC_Final,Procédé,Mise_au_rebut,2023-08-26
+QEV-AGR-0000489,STEP-AGR-0005192,ORD-AGR-000649,defect,Microbiologie NOK,40,303.46,Post-process,Fournisseur,Retouche,2023-07-29
+QEV-AGR-0000490,STEP-AGR-0005198,ORD-AGR-000650,scrap,DLC dépassée,37,634.1,Client,Nettoyage insuffisant,Mise_au_rebut,2023-05-30
+QEV-AGR-0000491,STEP-AGR-0005224,ORD-AGR-000653,defect,Poids non-conforme,41,446.57,Client,Procédé,Dérogation,2023-03-15
+QEV-AGR-0000492,STEP-AGR-0005227,ORD-AGR-000654,defect,Corps étranger,32,379.22,Post-process,Procédé,Retouche,2023-12-12
+QEV-AGR-0000493,STEP-AGR-0005250,ORD-AGR-000657,scrap,Microbiologie NOK,9,113.36,QC_Final,Procédé,Mise_au_rebut,2023-07-28
+QEV-AGR-0000494,STEP-AGR-0005253,ORD-AGR-000657,scrap,Corps étranger,17,310.21,QC_Final,Opérateur,Mise_au_rebut,2023-10-19
+QEV-AGR-0000495,STEP-AGR-0005266,ORD-AGR-000659,defect,Poids non-conforme,6,21.09,En-ligne,Fournisseur,Mise_au_rebut,2023-10-08
+QEV-AGR-0000496,STEP-AGR-0005281,ORD-AGR-000661,defect,Corps étranger,56,1867.72,Client,Fournisseur,Mise_au_rebut,2023-01-20
+QEV-AGR-0000497,STEP-AGR-0005286,ORD-AGR-000661,scrap,Température rupture,13,1074.66,En-ligne,Chaîne du froid,Mise_au_rebut,2023-12-12
+QEV-AGR-0000498,STEP-AGR-0005298,ORD-AGR-000663,defect,DLC dépassée,20,764.89,Post-process,Nettoyage insuffisant,Dérogation,2023-10-16
+QEV-AGR-0000499,STEP-AGR-0005309,ORD-AGR-000664,defect,Température rupture,7,237.01,En-ligne,Procédé,Réanalyse,2023-07-24
+QEV-AGR-0000500,STEP-AGR-0005324,ORD-AGR-000666,defect,Température rupture,18,239.42,En-ligne,Nettoyage insuffisant,Réanalyse,2023-01-18
+QEV-AGR-0000501,STEP-AGR-0005324,ORD-AGR-000666,scrap,DLC dépassée,20,1307.86,QC_Final,Procédé,Mise_au_rebut,2023-01-18
+QEV-AGR-0000502,STEP-AGR-0005361,ORD-AGR-000671,scrap,DLC dépassée,5,78.97,Post-process,Chaîne du froid,Mise_au_rebut,2023-12-20
+QEV-AGR-0000503,STEP-AGR-0005367,ORD-AGR-000671,defect,Poids non-conforme,18,261.37,QC_Final,Fournisseur,Retouche,2023-03-22
+QEV-AGR-0000504,STEP-AGR-0005392,ORD-AGR-000674,defect,Corps étranger,15,312.61,En-ligne,Nettoyage insuffisant,Dérogation,2023-04-24
+QEV-AGR-0000505,STEP-AGR-0005392,ORD-AGR-000674,scrap,Microbiologie NOK,12,391.91,Client,Chaîne du froid,Mise_au_rebut,2023-04-24
+QEV-AGR-0000506,STEP-AGR-0005396,ORD-AGR-000675,defect,Température rupture,8,257.96,Post-process,Chaîne du froid,Mise_au_rebut,2023-11-13
+QEV-AGR-0000507,STEP-AGR-0005400,ORD-AGR-000675,defect,Poids non-conforme,6,112.79,Post-process,Chaîne du froid,Retouche,2023-05-28
+QEV-AGR-0000508,STEP-AGR-0005439,ORD-AGR-000680,defect,Poids non-conforme,19,216.21,QC_Final,Fournisseur,Réanalyse,2023-06-02
+QEV-AGR-0000509,STEP-AGR-0005456,ORD-AGR-000682,scrap,Microbiologie NOK,14,995.0,Client,Procédé,Mise_au_rebut,2023-08-21
+QEV-AGR-0000510,STEP-AGR-0005458,ORD-AGR-000683,defect,Corps étranger,7,174.66,Client,Nettoyage insuffisant,Retouche,2023-04-13
+QEV-AGR-0000511,STEP-AGR-0005460,ORD-AGR-000683,defect,Microbiologie NOK,45,534.41,Post-process,Nettoyage insuffisant,Retouche,2023-04-15
+QEV-AGR-0000512,STEP-AGR-0005463,ORD-AGR-000683,defect,Poids non-conforme,12,126.97,Client,Opérateur,Dérogation,2023-05-09
+QEV-AGR-0000513,STEP-AGR-0005469,ORD-AGR-000684,scrap,Température rupture,2,143.43,En-ligne,Procédé,Mise_au_rebut,2023-01-28
+QEV-AGR-0000514,STEP-AGR-0005492,ORD-AGR-000687,scrap,Microbiologie NOK,1,75.2,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-10-18
+QEV-AGR-0000515,STEP-AGR-0005493,ORD-AGR-000687,scrap,Corps étranger,8,691.84,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-05-18
+QEV-AGR-0000516,STEP-AGR-0005495,ORD-AGR-000687,defect,DLC dépassée,17,57.39,QC_Final,Procédé,Retouche,2023-08-01
+QEV-AGR-0000517,STEP-AGR-0005502,ORD-AGR-000688,scrap,Microbiologie NOK,15,1333.29,En-ligne,Fournisseur,Mise_au_rebut,2023-01-13
+QEV-AGR-0000518,STEP-AGR-0005520,ORD-AGR-000690,defect,Microbiologie NOK,7,44.07,En-ligne,Procédé,Réanalyse,2023-01-24
+QEV-AGR-0000519,STEP-AGR-0005526,ORD-AGR-000691,defect,Microbiologie NOK,15,407.4,QC_Final,Opérateur,Dérogation,2023-05-23
+QEV-AGR-0000520,STEP-AGR-0005531,ORD-AGR-000692,scrap,Température rupture,29,1167.9,En-ligne,Chaîne du froid,Mise_au_rebut,2023-03-20
+QEV-AGR-0000521,STEP-AGR-0005537,ORD-AGR-000693,defect,Température rupture,23,719.41,Post-process,Fournisseur,Dérogation,2023-02-04
+QEV-AGR-0000522,STEP-AGR-0005540,ORD-AGR-000693,defect,DLC dépassée,15,293.6,Client,Procédé,Réanalyse,2023-07-03
+QEV-AGR-0000523,STEP-AGR-0005549,ORD-AGR-000694,defect,DLC dépassée,2,44.38,Client,Procédé,Dérogation,2023-12-07
+QEV-AGR-0000524,STEP-AGR-0005562,ORD-AGR-000696,defect,Température rupture,10,436.65,Post-process,Chaîne du froid,Mise_au_rebut,2023-02-22
+QEV-AGR-0000525,STEP-AGR-0005563,ORD-AGR-000696,scrap,Température rupture,21,1193.57,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-06-12
+QEV-AGR-0000526,STEP-AGR-0005571,ORD-AGR-000697,scrap,DLC dépassée,9,835.56,Post-process,Chaîne du froid,Mise_au_rebut,2023-10-01
+QEV-AGR-0000527,STEP-AGR-0005589,ORD-AGR-000699,scrap,Poids non-conforme,8,221.39,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-05-26
+QEV-AGR-0000528,STEP-AGR-0005595,ORD-AGR-000700,scrap,Température rupture,10,734.64,Client,Fournisseur,Mise_au_rebut,2023-09-07
+QEV-AGR-0000529,STEP-AGR-0005602,ORD-AGR-000701,defect,Température rupture,7,167.61,Post-process,Chaîne du froid,Mise_au_rebut,2023-12-14
+QEV-AGR-0000530,STEP-AGR-0005643,ORD-AGR-000706,scrap,Corps étranger,14,1513.36,Post-process,Fournisseur,Mise_au_rebut,2023-03-08
+QEV-AGR-0000531,STEP-AGR-0005658,ORD-AGR-000708,scrap,DLC dépassée,7,807.42,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-01-06
+QEV-AGR-0000532,STEP-AGR-0005660,ORD-AGR-000708,defect,Microbiologie NOK,6,127.32,Post-process,Opérateur,Mise_au_rebut,2023-10-21
+QEV-AGR-0000533,STEP-AGR-0005674,ORD-AGR-000710,defect,Poids non-conforme,20,278.77,QC_Final,Nettoyage insuffisant,Retouche,2023-03-14
+QEV-AGR-0000534,STEP-AGR-0005680,ORD-AGR-000710,defect,Température rupture,4,115.06,Post-process,Nettoyage insuffisant,Réanalyse,2023-05-10
+QEV-AGR-0000535,STEP-AGR-0005695,ORD-AGR-000712,scrap,Corps étranger,14,271.81,Client,Nettoyage insuffisant,Mise_au_rebut,2023-11-02
+QEV-AGR-0000536,STEP-AGR-0005721,ORD-AGR-000716,defect,Poids non-conforme,27,1096.21,QC_Final,Fournisseur,Retouche,2023-01-24
+QEV-AGR-0000537,STEP-AGR-0005743,ORD-AGR-000718,defect,DLC dépassée,30,481.82,Post-process,Fournisseur,Retouche,2023-03-13
+QEV-AGR-0000538,STEP-AGR-0005764,ORD-AGR-000721,defect,Température rupture,15,133.78,Client,Procédé,Dérogation,2023-10-13
+QEV-AGR-0000539,STEP-AGR-0005792,ORD-AGR-000724,defect,Microbiologie NOK,35,560.57,En-ligne,Opérateur,Dérogation,2023-11-23
+QEV-AGR-0000540,STEP-AGR-0005792,ORD-AGR-000724,scrap,Température rupture,20,422.26,Post-process,Opérateur,Mise_au_rebut,2023-11-23
+QEV-AGR-0000541,STEP-AGR-0005796,ORD-AGR-000725,scrap,Microbiologie NOK,1,47.21,En-ligne,Opérateur,Mise_au_rebut,2023-08-02
+QEV-AGR-0000542,STEP-AGR-0005805,ORD-AGR-000726,scrap,DLC dépassée,3,64.58,En-ligne,Opérateur,Mise_au_rebut,2023-11-21
+QEV-AGR-0000543,STEP-AGR-0005806,ORD-AGR-000726,defect,Microbiologie NOK,19,164.43,Post-process,Procédé,Dérogation,2023-07-31
+QEV-AGR-0000544,STEP-AGR-0005813,ORD-AGR-000727,scrap,Température rupture,12,1262.31,QC_Final,Procédé,Mise_au_rebut,2023-07-05
+QEV-AGR-0000545,STEP-AGR-0005825,ORD-AGR-000729,scrap,Température rupture,22,2625.15,En-ligne,Opérateur,Mise_au_rebut,2023-10-06
+QEV-AGR-0000546,STEP-AGR-0005863,ORD-AGR-000733,defect,Corps étranger,13,295.41,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-01-07
+QEV-AGR-0000547,STEP-AGR-0005870,ORD-AGR-000734,scrap,Température rupture,14,388.91,Client,Chaîne du froid,Mise_au_rebut,2023-02-25
+QEV-AGR-0000548,STEP-AGR-0005879,ORD-AGR-000735,defect,DLC dépassée,23,357.5,En-ligne,Chaîne du froid,Retouche,2023-05-03
+QEV-AGR-0000549,STEP-AGR-0005884,ORD-AGR-000736,scrap,Température rupture,10,855.66,Client,Nettoyage insuffisant,Mise_au_rebut,2023-07-02
+QEV-AGR-0000550,STEP-AGR-0005914,ORD-AGR-000740,defect,Corps étranger,43,314.26,En-ligne,Opérateur,Dérogation,2023-03-28
+QEV-AGR-0000551,STEP-AGR-0005935,ORD-AGR-000742,defect,Température rupture,5,124.76,En-ligne,Opérateur,Dérogation,2023-10-28
+QEV-AGR-0000552,STEP-AGR-0005950,ORD-AGR-000744,defect,DLC dépassée,8,280.66,Client,Opérateur,Réanalyse,2023-07-26
+QEV-AGR-0000553,STEP-AGR-0005951,ORD-AGR-000744,defect,Poids non-conforme,19,350.09,En-ligne,Procédé,Réanalyse,2023-10-28
+QEV-AGR-0000554,STEP-AGR-0005978,ORD-AGR-000748,scrap,Corps étranger,7,730.27,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-01-12
+QEV-AGR-0000555,STEP-AGR-0005981,ORD-AGR-000748,scrap,Poids non-conforme,22,1726.0,Post-process,Chaîne du froid,Mise_au_rebut,2023-06-14
+QEV-AGR-0000556,STEP-AGR-0005988,ORD-AGR-000749,defect,Température rupture,25,381.94,Post-process,Procédé,Réanalyse,2023-05-16
+QEV-AGR-0000557,STEP-AGR-0005991,ORD-AGR-000749,defect,DLC dépassée,2,78.61,QC_Final,Nettoyage insuffisant,Réanalyse,2023-03-08
+QEV-AGR-0000558,STEP-AGR-0005999,ORD-AGR-000750,defect,Microbiologie NOK,5,108.45,QC_Final,Nettoyage insuffisant,Réanalyse,2023-12-22
+QEV-AGR-0000559,STEP-AGR-0006028,ORD-AGR-000754,scrap,Température rupture,9,642.04,Client,Procédé,Mise_au_rebut,2023-02-06
+QEV-AGR-0000560,STEP-AGR-0006035,ORD-AGR-000755,defect,Température rupture,13,57.45,En-ligne,Procédé,Dérogation,2023-09-11
+QEV-AGR-0000561,STEP-AGR-0006040,ORD-AGR-000755,defect,Poids non-conforme,12,192.16,Post-process,Chaîne du froid,Mise_au_rebut,2023-04-26
+QEV-AGR-0000562,STEP-AGR-0006040,ORD-AGR-000755,scrap,Corps étranger,13,929.52,QC_Final,Fournisseur,Mise_au_rebut,2023-04-26
+QEV-AGR-0000563,STEP-AGR-0006048,ORD-AGR-000756,scrap,Microbiologie NOK,17,1524.96,Client,Procédé,Mise_au_rebut,2023-11-08
+QEV-AGR-0000564,STEP-AGR-0006074,ORD-AGR-000760,scrap,Poids non-conforme,16,562.1,QC_Final,Procédé,Mise_au_rebut,2023-02-08
+QEV-AGR-0000565,STEP-AGR-0006086,ORD-AGR-000761,defect,Corps étranger,1,14.91,Client,Procédé,Retouche,2023-06-20
+QEV-AGR-0000566,STEP-AGR-0006089,ORD-AGR-000762,defect,Température rupture,56,446.7,Post-process,Procédé,Réanalyse,2023-04-29
+QEV-AGR-0000567,STEP-AGR-0006095,ORD-AGR-000762,scrap,DLC dépassée,6,697.93,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-06-13
+QEV-AGR-0000568,STEP-AGR-0006103,ORD-AGR-000763,defect,Corps étranger,38,1471.09,QC_Final,Opérateur,Réanalyse,2023-06-10
+QEV-AGR-0000569,STEP-AGR-0006116,ORD-AGR-000765,defect,Température rupture,11,49.03,Post-process,Procédé,Dérogation,2023-02-28
+QEV-AGR-0000570,STEP-AGR-0006132,ORD-AGR-000767,scrap,Température rupture,9,559.86,En-ligne,Chaîne du froid,Mise_au_rebut,2023-10-24
+QEV-AGR-0000571,STEP-AGR-0006182,ORD-AGR-000773,defect,Microbiologie NOK,50,1974.93,En-ligne,Opérateur,Dérogation,2023-03-24
+QEV-AGR-0000572,STEP-AGR-0006184,ORD-AGR-000773,scrap,Poids non-conforme,8,732.9,QC_Final,Procédé,Mise_au_rebut,2023-07-09
+QEV-AGR-0000573,STEP-AGR-0006189,ORD-AGR-000774,scrap,Température rupture,11,281.23,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-01-30
+QEV-AGR-0000574,STEP-AGR-0006191,ORD-AGR-000774,defect,Température rupture,36,341.71,QC_Final,Procédé,Retouche,2023-10-23
+QEV-AGR-0000575,STEP-AGR-0006196,ORD-AGR-000775,defect,Poids non-conforme,32,1060.14,QC_Final,Nettoyage insuffisant,Réanalyse,2023-10-06
+QEV-AGR-0000576,STEP-AGR-0006213,ORD-AGR-000777,defect,Température rupture,19,236.35,Post-process,Procédé,Réanalyse,2023-06-18
+QEV-AGR-0000577,STEP-AGR-0006214,ORD-AGR-000777,defect,Température rupture,11,255.28,Post-process,Fournisseur,Mise_au_rebut,2023-12-22
+QEV-AGR-0000578,STEP-AGR-0006220,ORD-AGR-000778,defect,Température rupture,7,278.24,En-ligne,Procédé,Dérogation,2023-07-23
+QEV-AGR-0000579,STEP-AGR-0006250,ORD-AGR-000782,scrap,DLC dépassée,37,332.51,Client,Fournisseur,Mise_au_rebut,2023-12-13
+QEV-AGR-0000580,STEP-AGR-0006251,ORD-AGR-000782,defect,Poids non-conforme,26,737.32,Client,Opérateur,Mise_au_rebut,2023-07-03
+QEV-AGR-0000581,STEP-AGR-0006261,ORD-AGR-000783,defect,DLC dépassée,26,343.82,Post-process,Fournisseur,Dérogation,2023-01-13
+QEV-AGR-0000582,STEP-AGR-0006263,ORD-AGR-000783,defect,Poids non-conforme,5,59.68,Post-process,Nettoyage insuffisant,Dérogation,2023-02-08
+QEV-AGR-0000583,STEP-AGR-0006314,ORD-AGR-000790,defect,Corps étranger,17,537.91,En-ligne,Fournisseur,Mise_au_rebut,2023-10-26
+QEV-AGR-0000584,STEP-AGR-0006321,ORD-AGR-000791,defect,Température rupture,29,196.47,En-ligne,Procédé,Dérogation,2023-01-18
+QEV-AGR-0000585,STEP-AGR-0006325,ORD-AGR-000791,defect,Température rupture,14,354.19,En-ligne,Procédé,Dérogation,2023-09-30
+QEV-AGR-0000586,STEP-AGR-0006337,ORD-AGR-000793,defect,Poids non-conforme,23,938.96,Post-process,Fournisseur,Réanalyse,2023-07-11
+QEV-AGR-0000587,STEP-AGR-0006345,ORD-AGR-000794,scrap,Corps étranger,7,785.35,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-10-20
+QEV-AGR-0000588,STEP-AGR-0006347,ORD-AGR-000794,scrap,Température rupture,21,238.21,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-07-09
+QEV-AGR-0000589,STEP-AGR-0006375,ORD-AGR-000797,defect,DLC dépassée,14,444.76,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-05-22
+QEV-AGR-0000590,STEP-AGR-0006391,ORD-AGR-000799,scrap,DLC dépassée,7,639.7,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-08-22
+QEV-AGR-0000591,STEP-AGR-0006406,ORD-AGR-000801,defect,Température rupture,3,130.72,En-ligne,Chaîne du froid,Mise_au_rebut,2023-05-27
+QEV-AGR-0000592,STEP-AGR-0006418,ORD-AGR-000803,defect,Température rupture,10,134.16,QC_Final,Nettoyage insuffisant,Retouche,2023-12-01
+QEV-AGR-0000593,STEP-AGR-0006433,ORD-AGR-000805,scrap,Poids non-conforme,34,1396.54,Post-process,Fournisseur,Mise_au_rebut,2023-02-04
+QEV-AGR-0000594,STEP-AGR-0006443,ORD-AGR-000806,scrap,DLC dépassée,16,1910.78,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-04-29
+QEV-AGR-0000595,STEP-AGR-0006449,ORD-AGR-000807,defect,Microbiologie NOK,2,79.52,Client,Opérateur,Réanalyse,2023-08-21
+QEV-AGR-0000596,STEP-AGR-0006478,ORD-AGR-000810,defect,DLC dépassée,23,915.4,En-ligne,Chaîne du froid,Dérogation,2023-09-18
+QEV-AGR-0000597,STEP-AGR-0006479,ORD-AGR-000810,defect,Température rupture,48,1267.05,Post-process,Chaîne du froid,Mise_au_rebut,2023-02-05
+QEV-AGR-0000598,STEP-AGR-0006500,ORD-AGR-000813,defect,DLC dépassée,38,1296.82,En-ligne,Nettoyage insuffisant,Dérogation,2023-11-12
+QEV-AGR-0000599,STEP-AGR-0006502,ORD-AGR-000813,scrap,Température rupture,10,1077.59,Client,Procédé,Mise_au_rebut,2023-04-04
+QEV-AGR-0000600,STEP-AGR-0006508,ORD-AGR-000814,defect,Corps étranger,17,304.92,Post-process,Chaîne du froid,Mise_au_rebut,2023-04-25
+QEV-AGR-0000601,STEP-AGR-0006509,ORD-AGR-000814,defect,Poids non-conforme,27,392.89,En-ligne,Nettoyage insuffisant,Retouche,2023-03-04
+QEV-AGR-0000602,STEP-AGR-0006552,ORD-AGR-000819,defect,DLC dépassée,12,111.29,Post-process,Chaîne du froid,Réanalyse,2023-11-02
+QEV-AGR-0000603,STEP-AGR-0006582,ORD-AGR-000823,defect,Corps étranger,35,760.54,Post-process,Opérateur,Réanalyse,2023-05-29
+QEV-AGR-0000604,STEP-AGR-0006604,ORD-AGR-000826,scrap,Corps étranger,8,456.23,En-ligne,Procédé,Mise_au_rebut,2023-12-11
+QEV-AGR-0000605,STEP-AGR-0006622,ORD-AGR-000828,defect,Corps étranger,30,426.03,Post-process,Fournisseur,Dérogation,2023-11-23
+QEV-AGR-0000606,STEP-AGR-0006624,ORD-AGR-000828,scrap,Corps étranger,3,266.93,Client,Nettoyage insuffisant,Mise_au_rebut,2023-11-05
+QEV-AGR-0000607,STEP-AGR-0006630,ORD-AGR-000829,scrap,Poids non-conforme,8,366.71,En-ligne,Chaîne du froid,Mise_au_rebut,2023-10-16
+QEV-AGR-0000608,STEP-AGR-0006633,ORD-AGR-000830,defect,Température rupture,7,139.8,Client,Opérateur,Mise_au_rebut,2023-03-03
+QEV-AGR-0000609,STEP-AGR-0006634,ORD-AGR-000830,scrap,Microbiologie NOK,1,66.83,QC_Final,Fournisseur,Mise_au_rebut,2023-06-01
+QEV-AGR-0000610,STEP-AGR-0006640,ORD-AGR-000830,defect,Température rupture,23,222.35,Client,Opérateur,Mise_au_rebut,2023-01-03
+QEV-AGR-0000611,STEP-AGR-0006644,ORD-AGR-000831,defect,Microbiologie NOK,1,22.02,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-05-05
+QEV-AGR-0000612,STEP-AGR-0006651,ORD-AGR-000832,scrap,Microbiologie NOK,3,222.91,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-04-08
+QEV-AGR-0000613,STEP-AGR-0006664,ORD-AGR-000833,defect,DLC dépassée,30,291.68,QC_Final,Fournisseur,Dérogation,2023-03-19
+QEV-AGR-0000614,STEP-AGR-0006693,ORD-AGR-000837,scrap,Corps étranger,9,250.18,QC_Final,Procédé,Mise_au_rebut,2023-04-30
+QEV-AGR-0000615,STEP-AGR-0006705,ORD-AGR-000839,scrap,Microbiologie NOK,22,2448.89,Post-process,Fournisseur,Mise_au_rebut,2023-04-01
+QEV-AGR-0000616,STEP-AGR-0006718,ORD-AGR-000840,defect,Poids non-conforme,53,781.07,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-02-15
+QEV-AGR-0000617,STEP-AGR-0006726,ORD-AGR-000841,defect,Corps étranger,61,2220.58,QC_Final,Chaîne du froid,Réanalyse,2023-05-28
+QEV-AGR-0000618,STEP-AGR-0006728,ORD-AGR-000841,defect,Microbiologie NOK,6,240.5,En-ligne,Fournisseur,Retouche,2023-11-29
+QEV-AGR-0000619,STEP-AGR-0006739,ORD-AGR-000843,defect,Corps étranger,54,1027.0,QC_Final,Nettoyage insuffisant,Retouche,2023-06-09
+QEV-AGR-0000620,STEP-AGR-0006774,ORD-AGR-000847,scrap,Température rupture,9,837.28,En-ligne,Chaîne du froid,Mise_au_rebut,2023-07-11
+QEV-AGR-0000621,STEP-AGR-0006777,ORD-AGR-000848,scrap,Poids non-conforme,5,514.34,QC_Final,Chaîne du froid,Mise_au_rebut,2023-08-14
+QEV-AGR-0000622,STEP-AGR-0006779,ORD-AGR-000848,defect,Microbiologie NOK,9,311.9,En-ligne,Nettoyage insuffisant,Dérogation,2023-06-01
+QEV-AGR-0000623,STEP-AGR-0006780,ORD-AGR-000848,scrap,Corps étranger,9,106.99,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-06-12
+QEV-AGR-0000624,STEP-AGR-0006784,ORD-AGR-000848,scrap,Corps étranger,3,192.41,Client,Procédé,Mise_au_rebut,2023-11-04
+QEV-AGR-0000625,STEP-AGR-0006793,ORD-AGR-000850,scrap,Corps étranger,8,952.78,QC_Final,Fournisseur,Mise_au_rebut,2023-02-12
+QEV-AGR-0000626,STEP-AGR-0006811,ORD-AGR-000852,scrap,Poids non-conforme,39,3339.4,Client,Nettoyage insuffisant,Mise_au_rebut,2023-06-01
+QEV-AGR-0000627,STEP-AGR-0006823,ORD-AGR-000853,defect,Poids non-conforme,34,740.61,Client,Chaîne du froid,Dérogation,2023-02-27
+QEV-AGR-0000628,STEP-AGR-0006827,ORD-AGR-000854,defect,Température rupture,12,132.98,En-ligne,Procédé,Retouche,2023-08-02
+QEV-AGR-0000629,STEP-AGR-0006837,ORD-AGR-000855,scrap,Poids non-conforme,28,2911.68,En-ligne,Procédé,Mise_au_rebut,2023-12-13
+QEV-AGR-0000630,STEP-AGR-0006862,ORD-AGR-000858,scrap,Poids non-conforme,18,2159.9,Post-process,Procédé,Mise_au_rebut,2023-02-14
+QEV-AGR-0000631,STEP-AGR-0006874,ORD-AGR-000860,defect,Température rupture,15,477.52,Client,Opérateur,Dérogation,2023-01-12
+QEV-AGR-0000632,STEP-AGR-0006881,ORD-AGR-000861,scrap,DLC dépassée,30,696.93,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-01-09
+QEV-AGR-0000633,STEP-AGR-0006885,ORD-AGR-000861,scrap,Microbiologie NOK,11,1187.35,En-ligne,Procédé,Mise_au_rebut,2023-05-09
+QEV-AGR-0000634,STEP-AGR-0006890,ORD-AGR-000862,scrap,DLC dépassée,8,108.14,En-ligne,Fournisseur,Mise_au_rebut,2023-07-01
+QEV-AGR-0000635,STEP-AGR-0006894,ORD-AGR-000862,scrap,Microbiologie NOK,20,1019.99,Client,Opérateur,Mise_au_rebut,2023-05-19
+QEV-AGR-0000636,STEP-AGR-0006912,ORD-AGR-000864,defect,Corps étranger,14,149.79,En-ligne,Fournisseur,Réanalyse,2023-05-14
+QEV-AGR-0000637,STEP-AGR-0006914,ORD-AGR-000865,defect,Poids non-conforme,11,163.01,En-ligne,Chaîne du froid,Mise_au_rebut,2023-08-10
+QEV-AGR-0000638,STEP-AGR-0006915,ORD-AGR-000865,defect,Température rupture,35,1336.18,Post-process,Procédé,Réanalyse,2023-04-15
+QEV-AGR-0000639,STEP-AGR-0006925,ORD-AGR-000866,defect,Température rupture,35,713.08,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-09-29
+QEV-AGR-0000640,STEP-AGR-0006946,ORD-AGR-000869,defect,Corps étranger,35,1516.75,Client,Procédé,Retouche,2023-01-08
+QEV-AGR-0000641,STEP-AGR-0006947,ORD-AGR-000869,defect,Microbiologie NOK,20,549.09,En-ligne,Nettoyage insuffisant,Réanalyse,2023-05-05
+QEV-AGR-0000642,STEP-AGR-0006970,ORD-AGR-000872,scrap,Poids non-conforme,20,204.23,QC_Final,Procédé,Mise_au_rebut,2023-08-12
+QEV-AGR-0000643,STEP-AGR-0006993,ORD-AGR-000875,defect,Poids non-conforme,3,55.5,Client,Nettoyage insuffisant,Mise_au_rebut,2023-01-16
+QEV-AGR-0000644,STEP-AGR-0007016,ORD-AGR-000877,scrap,Corps étranger,9,687.75,Client,Fournisseur,Mise_au_rebut,2023-12-23
+QEV-AGR-0000645,STEP-AGR-0007023,ORD-AGR-000878,defect,Poids non-conforme,13,279.03,Post-process,Fournisseur,Mise_au_rebut,2023-07-12
+QEV-AGR-0000646,STEP-AGR-0007036,ORD-AGR-000880,defect,Corps étranger,17,752.66,En-ligne,Fournisseur,Réanalyse,2023-11-29
+QEV-AGR-0000647,STEP-AGR-0007036,ORD-AGR-000880,scrap,Température rupture,8,248.93,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-11-29
+QEV-AGR-0000648,STEP-AGR-0007050,ORD-AGR-000882,scrap,DLC dépassée,1,15.35,QC_Final,Chaîne du froid,Mise_au_rebut,2023-12-01
+QEV-AGR-0000649,STEP-AGR-0007067,ORD-AGR-000884,defect,Microbiologie NOK,5,178.92,Post-process,Opérateur,Dérogation,2023-04-20
+QEV-AGR-0000650,STEP-AGR-0007101,ORD-AGR-000888,defect,Corps étranger,34,1250.05,En-ligne,Chaîne du froid,Réanalyse,2023-07-11
+QEV-AGR-0000651,STEP-AGR-0007115,ORD-AGR-000890,defect,Température rupture,2,67.06,QC_Final,Chaîne du froid,Dérogation,2023-06-30
+QEV-AGR-0000652,STEP-AGR-0007132,ORD-AGR-000892,scrap,DLC dépassée,12,654.66,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-01-14
+QEV-AGR-0000653,STEP-AGR-0007136,ORD-AGR-000892,defect,DLC dépassée,23,894.95,QC_Final,Fournisseur,Réanalyse,2023-10-05
+QEV-AGR-0000654,STEP-AGR-0007138,ORD-AGR-000893,defect,Température rupture,35,344.33,Post-process,Fournisseur,Dérogation,2023-03-24
+QEV-AGR-0000655,STEP-AGR-0007141,ORD-AGR-000893,defect,Température rupture,62,1395.17,Client,Opérateur,Mise_au_rebut,2023-07-23
+QEV-AGR-0000656,STEP-AGR-0007141,ORD-AGR-000893,scrap,Température rupture,9,495.69,QC_Final,Opérateur,Mise_au_rebut,2023-07-23
+QEV-AGR-0000657,STEP-AGR-0007149,ORD-AGR-000894,defect,DLC dépassée,16,45.74,Client,Chaîne du froid,Réanalyse,2023-06-30
+QEV-AGR-0000658,STEP-AGR-0007151,ORD-AGR-000894,defect,Corps étranger,47,335.06,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-06-15
+QEV-AGR-0000659,STEP-AGR-0007202,ORD-AGR-000901,scrap,DLC dépassée,16,1103.13,Client,Fournisseur,Mise_au_rebut,2023-04-15
+QEV-AGR-0000660,STEP-AGR-0007205,ORD-AGR-000901,defect,Microbiologie NOK,13,410.7,Post-process,Procédé,Réanalyse,2023-02-01
+QEV-AGR-0000661,STEP-AGR-0007213,ORD-AGR-000902,scrap,Corps étranger,7,62.14,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-07-23
+QEV-AGR-0000662,STEP-AGR-0007218,ORD-AGR-000903,defect,Température rupture,25,395.35,Post-process,Chaîne du froid,Retouche,2023-10-24
+QEV-AGR-0000663,STEP-AGR-0007234,ORD-AGR-000905,scrap,Poids non-conforme,9,709.28,Client,Procédé,Mise_au_rebut,2023-03-05
+QEV-AGR-0000664,STEP-AGR-0007238,ORD-AGR-000905,defect,Microbiologie NOK,42,400.5,Client,Opérateur,Dérogation,2023-02-12
+QEV-AGR-0000665,STEP-AGR-0007246,ORD-AGR-000906,defect,Corps étranger,41,916.95,Client,Procédé,Mise_au_rebut,2023-03-13
+QEV-AGR-0000666,STEP-AGR-0007246,ORD-AGR-000906,scrap,Poids non-conforme,2,45.55,Client,Nettoyage insuffisant,Mise_au_rebut,2023-03-13
+QEV-AGR-0000667,STEP-AGR-0007252,ORD-AGR-000907,defect,Poids non-conforme,12,51.52,Post-process,Fournisseur,Mise_au_rebut,2023-02-06
+QEV-AGR-0000668,STEP-AGR-0007254,ORD-AGR-000907,defect,Microbiologie NOK,2,26.66,Client,Nettoyage insuffisant,Réanalyse,2023-11-19
+QEV-AGR-0000669,STEP-AGR-0007282,ORD-AGR-000911,defect,DLC dépassée,33,420.6,QC_Final,Nettoyage insuffisant,Retouche,2023-07-12
+QEV-AGR-0000670,STEP-AGR-0007287,ORD-AGR-000911,defect,Corps étranger,39,833.71,QC_Final,Fournisseur,Mise_au_rebut,2023-07-22
+QEV-AGR-0000671,STEP-AGR-0007292,ORD-AGR-000912,scrap,DLC dépassée,15,1170.73,Post-process,Opérateur,Mise_au_rebut,2023-05-23
+QEV-AGR-0000672,STEP-AGR-0007301,ORD-AGR-000913,scrap,DLC dépassée,7,332.66,En-ligne,Chaîne du froid,Mise_au_rebut,2023-05-06
+QEV-AGR-0000673,STEP-AGR-0007342,ORD-AGR-000918,scrap,Poids non-conforme,16,1407.91,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-10-01
+QEV-AGR-0000674,STEP-AGR-0007343,ORD-AGR-000918,defect,Température rupture,15,526.37,Client,Opérateur,Dérogation,2023-08-03
+QEV-AGR-0000675,STEP-AGR-0007366,ORD-AGR-000921,scrap,Corps étranger,14,408.73,Post-process,Procédé,Mise_au_rebut,2023-12-02
+QEV-AGR-0000676,STEP-AGR-0007370,ORD-AGR-000922,scrap,DLC dépassée,4,379.11,Post-process,Opérateur,Mise_au_rebut,2023-04-14
+QEV-AGR-0000677,STEP-AGR-0007380,ORD-AGR-000923,defect,DLC dépassée,5,211.75,QC_Final,Chaîne du froid,Réanalyse,2023-04-02
+QEV-AGR-0000678,STEP-AGR-0007388,ORD-AGR-000924,scrap,Corps étranger,3,350.04,Client,Fournisseur,Mise_au_rebut,2023-08-02
+QEV-AGR-0000679,STEP-AGR-0007397,ORD-AGR-000925,defect,DLC dépassée,6,250.35,QC_Final,Procédé,Mise_au_rebut,2023-07-29
+QEV-AGR-0000680,STEP-AGR-0007408,ORD-AGR-000926,defect,Poids non-conforme,16,143.74,Client,Procédé,Dérogation,2023-01-04
+QEV-AGR-0000681,STEP-AGR-0007410,ORD-AGR-000927,scrap,Poids non-conforme,3,176.96,Client,Opérateur,Mise_au_rebut,2023-03-17
+QEV-AGR-0000682,STEP-AGR-0007438,ORD-AGR-000930,scrap,Corps étranger,18,1330.94,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-06-22
+QEV-AGR-0000683,STEP-AGR-0007448,ORD-AGR-000931,defect,Poids non-conforme,39,754.77,QC_Final,Fournisseur,Dérogation,2023-03-10
+QEV-AGR-0000684,STEP-AGR-0007450,ORD-AGR-000932,scrap,DLC dépassée,4,318.23,QC_Final,Opérateur,Mise_au_rebut,2023-08-19
+QEV-AGR-0000685,STEP-AGR-0007454,ORD-AGR-000932,defect,Microbiologie NOK,26,628.09,Post-process,Fournisseur,Retouche,2023-04-14
+QEV-AGR-0000686,STEP-AGR-0007462,ORD-AGR-000933,defect,Corps étranger,6,163.21,QC_Final,Nettoyage insuffisant,Réanalyse,2023-07-14
+QEV-AGR-0000687,STEP-AGR-0007468,ORD-AGR-000934,defect,Microbiologie NOK,1,13.12,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-04-08
+QEV-AGR-0000688,STEP-AGR-0007494,ORD-AGR-000937,defect,Poids non-conforme,17,543.27,Client,Chaîne du froid,Réanalyse,2023-10-09
+QEV-AGR-0000689,STEP-AGR-0007497,ORD-AGR-000938,defect,Poids non-conforme,23,544.36,Client,Opérateur,Réanalyse,2023-10-25
+QEV-AGR-0000690,STEP-AGR-0007516,ORD-AGR-000940,defect,Température rupture,24,478.77,Client,Procédé,Retouche,2023-02-21
+QEV-AGR-0000691,STEP-AGR-0007519,ORD-AGR-000940,scrap,DLC dépassée,31,468.29,QC_Final,Chaîne du froid,Mise_au_rebut,2023-07-11
+QEV-AGR-0000692,STEP-AGR-0007525,ORD-AGR-000941,defect,Température rupture,43,1881.37,Client,Chaîne du froid,Mise_au_rebut,2023-10-06
+QEV-AGR-0000693,STEP-AGR-0007529,ORD-AGR-000942,scrap,Température rupture,22,194.87,Post-process,Procédé,Mise_au_rebut,2023-06-13
+QEV-AGR-0000694,STEP-AGR-0007533,ORD-AGR-000942,defect,Microbiologie NOK,23,257.08,Client,Opérateur,Retouche,2023-08-14
+QEV-AGR-0000695,STEP-AGR-0007545,ORD-AGR-000944,scrap,Corps étranger,16,372.38,Client,Procédé,Mise_au_rebut,2023-03-20
+QEV-AGR-0000696,STEP-AGR-0007550,ORD-AGR-000944,scrap,Microbiologie NOK,7,781.74,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-07-24
+QEV-AGR-0000697,STEP-AGR-0007573,ORD-AGR-000947,scrap,Corps étranger,8,576.7,Client,Procédé,Mise_au_rebut,2023-04-08
+QEV-AGR-0000698,STEP-AGR-0007574,ORD-AGR-000947,scrap,DLC dépassée,9,318.56,QC_Final,Opérateur,Mise_au_rebut,2023-01-31
+QEV-AGR-0000699,STEP-AGR-0007597,ORD-AGR-000950,scrap,Poids non-conforme,20,2165.3,QC_Final,Chaîne du froid,Mise_au_rebut,2023-05-30
+QEV-AGR-0000700,STEP-AGR-0007611,ORD-AGR-000952,defect,DLC dépassée,38,387.44,QC_Final,Procédé,Retouche,2023-05-11
+QEV-AGR-0000701,STEP-AGR-0007633,ORD-AGR-000955,scrap,Corps étranger,5,547.7,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-11-18
+QEV-AGR-0000702,STEP-AGR-0007645,ORD-AGR-000956,defect,Microbiologie NOK,45,1644.06,Client,Fournisseur,Dérogation,2023-06-27
+QEV-AGR-0000703,STEP-AGR-0007647,ORD-AGR-000956,defect,Poids non-conforme,61,351.12,Client,Fournisseur,Retouche,2023-11-14
+QEV-AGR-0000704,STEP-AGR-0007654,ORD-AGR-000957,scrap,DLC dépassée,9,604.36,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-03-11
+QEV-AGR-0000705,STEP-AGR-0007658,ORD-AGR-000958,defect,Poids non-conforme,41,501.13,En-ligne,Chaîne du froid,Réanalyse,2023-05-31
+QEV-AGR-0000706,STEP-AGR-0007671,ORD-AGR-000959,defect,DLC dépassée,14,148.46,Post-process,Opérateur,Mise_au_rebut,2023-05-27
+QEV-AGR-0000707,STEP-AGR-0007673,ORD-AGR-000960,scrap,Microbiologie NOK,15,586.52,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-09-05
+QEV-AGR-0000708,STEP-AGR-0007683,ORD-AGR-000961,scrap,DLC dépassée,11,577.43,En-ligne,Chaîne du froid,Mise_au_rebut,2023-12-24
+QEV-AGR-0000709,STEP-AGR-0007701,ORD-AGR-000963,defect,Poids non-conforme,23,155.26,QC_Final,Fournisseur,Retouche,2023-06-28
+QEV-AGR-0000710,STEP-AGR-0007712,ORD-AGR-000964,defect,Température rupture,39,557.33,Post-process,Procédé,Réanalyse,2023-11-09
+QEV-AGR-0000711,STEP-AGR-0007713,ORD-AGR-000965,scrap,Corps étranger,4,185.01,Client,Opérateur,Mise_au_rebut,2023-08-21
+QEV-AGR-0000712,STEP-AGR-0007716,ORD-AGR-000965,defect,Poids non-conforme,3,116.72,Client,Chaîne du froid,Réanalyse,2023-04-08
+QEV-AGR-0000713,STEP-AGR-0007729,ORD-AGR-000967,defect,DLC dépassée,26,229.37,QC_Final,Opérateur,Réanalyse,2023-04-05
+QEV-AGR-0000714,STEP-AGR-0007777,ORD-AGR-000973,scrap,DLC dépassée,2,145.36,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-06-11
+QEV-AGR-0000715,STEP-AGR-0007778,ORD-AGR-000973,scrap,Poids non-conforme,7,208.18,Post-process,Chaîne du froid,Mise_au_rebut,2023-07-26
+QEV-AGR-0000716,STEP-AGR-0007787,ORD-AGR-000974,defect,DLC dépassée,61,1607.76,Post-process,Fournisseur,Mise_au_rebut,2023-04-01
+QEV-AGR-0000717,STEP-AGR-0007788,ORD-AGR-000974,scrap,Microbiologie NOK,10,585.76,Client,Opérateur,Mise_au_rebut,2023-07-10
+QEV-AGR-0000718,STEP-AGR-0007796,ORD-AGR-000975,defect,Microbiologie NOK,19,668.89,Post-process,Fournisseur,Mise_au_rebut,2023-07-09
+QEV-AGR-0000719,STEP-AGR-0007810,ORD-AGR-000977,defect,Microbiologie NOK,6,91.13,Post-process,Procédé,Retouche,2023-04-28
+QEV-AGR-0000720,STEP-AGR-0007816,ORD-AGR-000977,scrap,DLC dépassée,11,893.43,Post-process,Procédé,Mise_au_rebut,2023-01-08
+QEV-AGR-0000721,STEP-AGR-0007850,ORD-AGR-000982,defect,Microbiologie NOK,37,1551.65,En-ligne,Opérateur,Mise_au_rebut,2023-08-19
+QEV-AGR-0000722,STEP-AGR-0007855,ORD-AGR-000982,defect,Température rupture,28,673.44,Post-process,Procédé,Retouche,2023-01-22
+QEV-AGR-0000723,STEP-AGR-0007856,ORD-AGR-000982,scrap,Température rupture,1,43.93,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-09-12
+QEV-AGR-0000724,STEP-AGR-0007867,ORD-AGR-000984,scrap,DLC dépassée,12,1298.57,Client,Opérateur,Mise_au_rebut,2023-04-25
+QEV-AGR-0000725,STEP-AGR-0007869,ORD-AGR-000984,defect,Poids non-conforme,15,255.01,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-07-14
+QEV-AGR-0000726,STEP-AGR-0007884,ORD-AGR-000986,defect,Poids non-conforme,29,642.77,Post-process,Nettoyage insuffisant,Réanalyse,2023-12-04
+QEV-AGR-0000727,STEP-AGR-0007899,ORD-AGR-000988,defect,Température rupture,6,37.93,QC_Final,Fournisseur,Retouche,2023-01-14
+QEV-AGR-0000728,STEP-AGR-0007899,ORD-AGR-000988,scrap,Corps étranger,6,688.53,Client,Fournisseur,Mise_au_rebut,2023-01-14
+QEV-AGR-0000729,STEP-AGR-0007906,ORD-AGR-000989,defect,Microbiologie NOK,28,1039.43,QC_Final,Procédé,Réanalyse,2023-01-14
+QEV-AGR-0000730,STEP-AGR-0007912,ORD-AGR-000989,defect,Température rupture,15,469.13,En-ligne,Procédé,Mise_au_rebut,2023-07-24
+QEV-AGR-0000731,STEP-AGR-0007921,ORD-AGR-000991,defect,Microbiologie NOK,28,1169.43,QC_Final,Fournisseur,Réanalyse,2023-09-05
+QEV-AGR-0000732,STEP-AGR-0007922,ORD-AGR-000991,scrap,Corps étranger,9,704.94,QC_Final,Fournisseur,Mise_au_rebut,2023-01-06
+QEV-AGR-0000733,STEP-AGR-0007925,ORD-AGR-000991,scrap,DLC dépassée,16,1679.54,Post-process,Procédé,Mise_au_rebut,2023-10-22
+QEV-AGR-0000734,STEP-AGR-0007930,ORD-AGR-000992,scrap,Poids non-conforme,8,101.56,En-ligne,Opérateur,Mise_au_rebut,2023-10-24
+QEV-AGR-0000735,STEP-AGR-0007952,ORD-AGR-000994,scrap,Poids non-conforme,3,331.07,QC_Final,Opérateur,Mise_au_rebut,2023-09-24
+QEV-AGR-0000736,STEP-AGR-0007973,ORD-AGR-000997,scrap,DLC dépassée,17,1069.82,Post-process,Opérateur,Mise_au_rebut,2023-10-05
+QEV-AGR-0000737,STEP-AGR-0007977,ORD-AGR-000998,defect,Corps étranger,17,269.92,Post-process,Procédé,Mise_au_rebut,2023-02-18
+QEV-AGR-0000738,STEP-AGR-0007998,ORD-AGR-001000,defect,Poids non-conforme,13,410.11,QC_Final,Opérateur,Dérogation,2023-12-12
+QEV-AGR-0000739,STEP-AGR-0008003,ORD-AGR-001001,defect,Microbiologie NOK,33,660.88,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-04-09
+QEV-AGR-0000740,STEP-AGR-0008015,ORD-AGR-001002,scrap,Microbiologie NOK,4,298.16,Client,Fournisseur,Mise_au_rebut,2023-07-20
+QEV-AGR-0000741,STEP-AGR-0008031,ORD-AGR-001004,defect,DLC dépassée,4,116.68,QC_Final,Nettoyage insuffisant,Retouche,2023-10-23
+QEV-AGR-0000742,STEP-AGR-0008039,ORD-AGR-001005,scrap,Température rupture,6,392.59,Post-process,Chaîne du froid,Mise_au_rebut,2023-05-31
+QEV-AGR-0000743,STEP-AGR-0008058,ORD-AGR-001008,defect,Microbiologie NOK,4,137.22,QC_Final,Procédé,Réanalyse,2023-04-20
+QEV-AGR-0000744,STEP-AGR-0008070,ORD-AGR-001009,defect,Microbiologie NOK,37,345.52,Post-process,Fournisseur,Mise_au_rebut,2023-10-01
+QEV-AGR-0000745,STEP-AGR-0008073,ORD-AGR-001010,defect,DLC dépassée,41,1298.78,QC_Final,Procédé,Mise_au_rebut,2023-08-13
+QEV-AGR-0000746,STEP-AGR-0008087,ORD-AGR-001011,scrap,Microbiologie NOK,19,452.23,Client,Nettoyage insuffisant,Mise_au_rebut,2023-09-09
+QEV-AGR-0000747,STEP-AGR-0008091,ORD-AGR-001012,scrap,Poids non-conforme,18,1054.33,Post-process,Chaîne du froid,Mise_au_rebut,2023-07-06
+QEV-AGR-0000748,STEP-AGR-0008109,ORD-AGR-001014,scrap,Poids non-conforme,13,430.93,Post-process,Opérateur,Mise_au_rebut,2023-03-05
+QEV-AGR-0000749,STEP-AGR-0008126,ORD-AGR-001016,defect,Corps étranger,15,429.13,Client,Chaîne du froid,Dérogation,2023-01-14
+QEV-AGR-0000750,STEP-AGR-0008129,ORD-AGR-001017,scrap,Température rupture,10,253.66,Client,Chaîne du froid,Mise_au_rebut,2023-07-20
+QEV-AGR-0000751,STEP-AGR-0008131,ORD-AGR-001017,defect,DLC dépassée,32,1259.91,Post-process,Nettoyage insuffisant,Dérogation,2023-08-08
+QEV-AGR-0000752,STEP-AGR-0008138,ORD-AGR-001018,scrap,Microbiologie NOK,21,1338.35,QC_Final,Opérateur,Mise_au_rebut,2023-10-16
+QEV-AGR-0000753,STEP-AGR-0008163,ORD-AGR-001021,defect,Corps étranger,3,82.22,Client,Procédé,Réanalyse,2023-08-12
+QEV-AGR-0000754,STEP-AGR-0008175,ORD-AGR-001022,defect,Corps étranger,1,35.06,Post-process,Chaîne du froid,Mise_au_rebut,2023-06-18
+QEV-AGR-0000755,STEP-AGR-0008236,ORD-AGR-001030,defect,Microbiologie NOK,36,559.67,Client,Chaîne du froid,Réanalyse,2023-02-20
+QEV-AGR-0000756,STEP-AGR-0008253,ORD-AGR-001032,defect,Température rupture,22,808.43,QC_Final,Procédé,Réanalyse,2023-04-21
+QEV-AGR-0000757,STEP-AGR-0008256,ORD-AGR-001032,defect,Corps étranger,29,124.43,En-ligne,Chaîne du froid,Dérogation,2023-06-04
+QEV-AGR-0000758,STEP-AGR-0008256,ORD-AGR-001032,scrap,Microbiologie NOK,1,100.58,QC_Final,Opérateur,Mise_au_rebut,2023-06-04
+QEV-AGR-0000759,STEP-AGR-0008259,ORD-AGR-001033,scrap,DLC dépassée,15,557.48,Client,Procédé,Mise_au_rebut,2023-01-07
+QEV-AGR-0000760,STEP-AGR-0008266,ORD-AGR-001034,defect,Poids non-conforme,8,162.8,En-ligne,Chaîne du froid,Mise_au_rebut,2023-08-29
+QEV-AGR-0000761,STEP-AGR-0008274,ORD-AGR-001035,defect,Microbiologie NOK,46,1491.74,Post-process,Procédé,Mise_au_rebut,2023-08-09
+QEV-AGR-0000762,STEP-AGR-0008280,ORD-AGR-001035,defect,Température rupture,21,798.57,QC_Final,Procédé,Retouche,2023-08-07
+QEV-AGR-0000763,STEP-AGR-0008285,ORD-AGR-001036,scrap,DLC dépassée,14,1221.62,Client,Fournisseur,Mise_au_rebut,2023-01-27
+QEV-AGR-0000764,STEP-AGR-0008292,ORD-AGR-001037,scrap,Poids non-conforme,3,280.48,Client,Nettoyage insuffisant,Mise_au_rebut,2023-10-16
+QEV-AGR-0000765,STEP-AGR-0008301,ORD-AGR-001038,defect,Température rupture,5,121.78,Client,Procédé,Retouche,2023-12-07
+QEV-AGR-0000766,STEP-AGR-0008317,ORD-AGR-001040,scrap,Poids non-conforme,4,429.47,Client,Chaîne du froid,Mise_au_rebut,2023-07-15
+QEV-AGR-0000767,STEP-AGR-0008323,ORD-AGR-001041,defect,DLC dépassée,25,758.89,Client,Procédé,Dérogation,2023-04-12
+QEV-AGR-0000768,STEP-AGR-0008333,ORD-AGR-001042,defect,DLC dépassée,17,242.01,Post-process,Nettoyage insuffisant,Réanalyse,2023-02-08
+QEV-AGR-0000769,STEP-AGR-0008347,ORD-AGR-001044,defect,Microbiologie NOK,81,3413.84,Post-process,Nettoyage insuffisant,Dérogation,2023-12-19
+QEV-AGR-0000770,STEP-AGR-0008357,ORD-AGR-001045,defect,Poids non-conforme,15,523.95,Post-process,Chaîne du froid,Mise_au_rebut,2023-01-30
+QEV-AGR-0000771,STEP-AGR-0008363,ORD-AGR-001046,defect,Poids non-conforme,29,233.02,Post-process,Chaîne du froid,Retouche,2023-10-28
+QEV-AGR-0000772,STEP-AGR-0008373,ORD-AGR-001047,scrap,Poids non-conforme,22,2066.05,En-ligne,Chaîne du froid,Mise_au_rebut,2023-12-23
+QEV-AGR-0000773,STEP-AGR-0008395,ORD-AGR-001050,defect,DLC dépassée,41,915.91,Client,Procédé,Mise_au_rebut,2023-07-08
+QEV-AGR-0000774,STEP-AGR-0008404,ORD-AGR-001051,scrap,DLC dépassée,8,385.9,Client,Chaîne du froid,Mise_au_rebut,2023-09-03
+QEV-AGR-0000775,STEP-AGR-0008419,ORD-AGR-001053,defect,DLC dépassée,21,562.61,QC_Final,Opérateur,Dérogation,2023-05-16
+QEV-AGR-0000776,STEP-AGR-0008424,ORD-AGR-001053,defect,Température rupture,15,569.54,Post-process,Fournisseur,Réanalyse,2023-07-11
+QEV-AGR-0000777,STEP-AGR-0008426,ORD-AGR-001054,scrap,Corps étranger,16,1471.05,Post-process,Fournisseur,Mise_au_rebut,2023-12-16
+QEV-AGR-0000778,STEP-AGR-0008434,ORD-AGR-001055,defect,DLC dépassée,58,479.6,En-ligne,Fournisseur,Dérogation,2023-11-21
+QEV-AGR-0000779,STEP-AGR-0008437,ORD-AGR-001055,defect,Poids non-conforme,32,1294.15,En-ligne,Opérateur,Dérogation,2023-05-01
+QEV-AGR-0000780,STEP-AGR-0008450,ORD-AGR-001057,defect,Corps étranger,28,530.96,Client,Procédé,Dérogation,2023-08-23
+QEV-AGR-0000781,STEP-AGR-0008450,ORD-AGR-001057,scrap,Microbiologie NOK,13,939.12,En-ligne,Chaîne du froid,Mise_au_rebut,2023-08-23
+QEV-AGR-0000782,STEP-AGR-0008453,ORD-AGR-001057,defect,Poids non-conforme,3,86.31,Post-process,Chaîne du froid,Réanalyse,2023-05-25
+QEV-AGR-0000783,STEP-AGR-0008473,ORD-AGR-001060,scrap,Microbiologie NOK,5,485.68,QC_Final,Chaîne du froid,Mise_au_rebut,2023-02-04
+QEV-AGR-0000784,STEP-AGR-0008484,ORD-AGR-001061,scrap,Microbiologie NOK,23,2202.42,Client,Chaîne du froid,Mise_au_rebut,2023-11-01
+QEV-AGR-0000785,STEP-AGR-0008505,ORD-AGR-001064,defect,Température rupture,14,603.0,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-02-08
+QEV-AGR-0000786,STEP-AGR-0008509,ORD-AGR-001064,defect,Température rupture,22,373.82,QC_Final,Fournisseur,Réanalyse,2023-08-05
+QEV-AGR-0000787,STEP-AGR-0008527,ORD-AGR-001066,defect,Poids non-conforme,67,1392.57,QC_Final,Chaîne du froid,Dérogation,2023-04-01
+QEV-AGR-0000788,STEP-AGR-0008583,ORD-AGR-001073,scrap,Poids non-conforme,3,283.99,QC_Final,Fournisseur,Mise_au_rebut,2023-04-01
+QEV-AGR-0000789,STEP-AGR-0008586,ORD-AGR-001074,scrap,DLC dépassée,19,1281.71,Client,Chaîne du froid,Mise_au_rebut,2023-05-18
+QEV-AGR-0000790,STEP-AGR-0008589,ORD-AGR-001074,defect,DLC dépassée,36,1018.01,QC_Final,Nettoyage insuffisant,Retouche,2023-05-19
+QEV-AGR-0000791,STEP-AGR-0008620,ORD-AGR-001078,defect,DLC dépassée,12,459.14,Client,Procédé,Réanalyse,2023-09-02
+QEV-AGR-0000792,STEP-AGR-0008627,ORD-AGR-001079,defect,DLC dépassée,4,31.42,Client,Opérateur,Mise_au_rebut,2023-02-15
+QEV-AGR-0000793,STEP-AGR-0008630,ORD-AGR-001079,defect,Poids non-conforme,2,25.3,Post-process,Opérateur,Réanalyse,2023-05-07
+QEV-AGR-0000794,STEP-AGR-0008632,ORD-AGR-001079,defect,Microbiologie NOK,36,1082.33,Post-process,Procédé,Dérogation,2023-11-19
+QEV-AGR-0000795,STEP-AGR-0008662,ORD-AGR-001083,defect,Température rupture,20,70.46,QC_Final,Procédé,Dérogation,2023-05-12
+QEV-AGR-0000796,STEP-AGR-0008665,ORD-AGR-001084,defect,Corps étranger,53,1302.51,Client,Chaîne du froid,Dérogation,2023-05-16
+QEV-AGR-0000797,STEP-AGR-0008669,ORD-AGR-001084,defect,Poids non-conforme,28,714.86,Client,Chaîne du froid,Mise_au_rebut,2023-06-04
+QEV-AGR-0000798,STEP-AGR-0008673,ORD-AGR-001085,defect,Microbiologie NOK,7,113.88,Client,Chaîne du froid,Réanalyse,2023-06-18
+QEV-AGR-0000799,STEP-AGR-0008675,ORD-AGR-001085,defect,Poids non-conforme,21,312.55,QC_Final,Procédé,Réanalyse,2023-11-19
+QEV-AGR-0000800,STEP-AGR-0008676,ORD-AGR-001085,defect,Microbiologie NOK,13,233.8,En-ligne,Procédé,Mise_au_rebut,2023-03-24
+QEV-AGR-0000801,STEP-AGR-0008684,ORD-AGR-001086,defect,Poids non-conforme,17,182.86,QC_Final,Opérateur,Mise_au_rebut,2023-08-02
+QEV-AGR-0000802,STEP-AGR-0008701,ORD-AGR-001088,defect,Microbiologie NOK,3,63.16,Client,Chaîne du froid,Retouche,2023-04-11
+QEV-AGR-0000803,STEP-AGR-0008707,ORD-AGR-001089,scrap,DLC dépassée,2,114.44,Client,Fournisseur,Mise_au_rebut,2023-09-10
+QEV-AGR-0000804,STEP-AGR-0008709,ORD-AGR-001089,scrap,Température rupture,32,2326.47,Client,Procédé,Mise_au_rebut,2023-03-26
+QEV-AGR-0000805,STEP-AGR-0008718,ORD-AGR-001090,scrap,Poids non-conforme,4,322.0,Client,Nettoyage insuffisant,Mise_au_rebut,2023-11-16
+QEV-AGR-0000806,STEP-AGR-0008734,ORD-AGR-001092,defect,Température rupture,35,759.46,Client,Opérateur,Dérogation,2023-01-26
+QEV-AGR-0000807,STEP-AGR-0008771,ORD-AGR-001097,defect,Microbiologie NOK,18,550.61,Post-process,Procédé,Retouche,2023-08-09
+QEV-AGR-0000808,STEP-AGR-0008782,ORD-AGR-001098,defect,Température rupture,20,339.74,Client,Procédé,Dérogation,2023-08-15
+QEV-AGR-0000809,STEP-AGR-0008811,ORD-AGR-001102,scrap,Microbiologie NOK,2,91.06,Client,Fournisseur,Mise_au_rebut,2023-03-25
+QEV-AGR-0000810,STEP-AGR-0008814,ORD-AGR-001102,defect,Microbiologie NOK,44,541.31,Client,Chaîne du froid,Retouche,2023-09-28
+QEV-AGR-0000811,STEP-AGR-0008817,ORD-AGR-001103,defect,Poids non-conforme,1,35.84,Post-process,Fournisseur,Retouche,2023-10-09
+QEV-AGR-0000812,STEP-AGR-0008819,ORD-AGR-001103,defect,DLC dépassée,2,13.25,QC_Final,Fournisseur,Réanalyse,2023-01-21
+QEV-AGR-0000813,STEP-AGR-0008821,ORD-AGR-001103,defect,Corps étranger,3,130.88,Client,Fournisseur,Réanalyse,2023-03-05
+QEV-AGR-0000814,STEP-AGR-0008822,ORD-AGR-001103,defect,Microbiologie NOK,18,98.6,Client,Fournisseur,Dérogation,2023-05-01
+QEV-AGR-0000815,STEP-AGR-0008825,ORD-AGR-001104,defect,Corps étranger,18,249.32,QC_Final,Opérateur,Retouche,2023-03-19
+QEV-AGR-0000816,STEP-AGR-0008837,ORD-AGR-001105,scrap,DLC dépassée,5,425.29,Post-process,Opérateur,Mise_au_rebut,2023-01-07
+QEV-AGR-0000817,STEP-AGR-0008842,ORD-AGR-001106,scrap,Corps étranger,21,1675.28,QC_Final,Fournisseur,Mise_au_rebut,2023-03-24
+QEV-AGR-0000818,STEP-AGR-0008844,ORD-AGR-001106,defect,Température rupture,11,307.28,Client,Fournisseur,Retouche,2023-07-01
+QEV-AGR-0000819,STEP-AGR-0008855,ORD-AGR-001107,scrap,Température rupture,5,285.47,En-ligne,Chaîne du froid,Mise_au_rebut,2023-08-07
+QEV-AGR-0000820,STEP-AGR-0008859,ORD-AGR-001108,defect,Poids non-conforme,20,480.96,En-ligne,Opérateur,Mise_au_rebut,2023-03-30
+QEV-AGR-0000821,STEP-AGR-0008863,ORD-AGR-001108,defect,Poids non-conforme,41,1123.34,Client,Chaîne du froid,Dérogation,2023-07-01
+QEV-AGR-0000822,STEP-AGR-0008864,ORD-AGR-001108,defect,Corps étranger,38,841.63,Post-process,Chaîne du froid,Mise_au_rebut,2023-04-22
+QEV-AGR-0000823,STEP-AGR-0008869,ORD-AGR-001109,defect,Microbiologie NOK,12,369.04,QC_Final,Nettoyage insuffisant,Réanalyse,2023-10-06
+QEV-AGR-0000824,STEP-AGR-0008870,ORD-AGR-001109,defect,Température rupture,27,800.53,Post-process,Fournisseur,Réanalyse,2023-09-11
+QEV-AGR-0000825,STEP-AGR-0008878,ORD-AGR-001110,defect,Température rupture,19,747.2,Post-process,Procédé,Retouche,2023-01-24
+QEV-AGR-0000826,STEP-AGR-0008886,ORD-AGR-001111,scrap,Poids non-conforme,7,185.2,QC_Final,Opérateur,Mise_au_rebut,2023-06-17
+QEV-AGR-0000827,STEP-AGR-0008892,ORD-AGR-001112,defect,DLC dépassée,17,527.08,QC_Final,Chaîne du froid,Dérogation,2023-11-20
+QEV-AGR-0000828,STEP-AGR-0008901,ORD-AGR-001113,defect,Microbiologie NOK,33,601.29,Post-process,Procédé,Mise_au_rebut,2023-05-17
+QEV-AGR-0000829,STEP-AGR-0008903,ORD-AGR-001113,defect,Microbiologie NOK,14,74.76,QC_Final,Opérateur,Mise_au_rebut,2023-04-02
+QEV-AGR-0000830,STEP-AGR-0008909,ORD-AGR-001114,defect,Corps étranger,14,396.57,Client,Opérateur,Mise_au_rebut,2023-08-19
+QEV-AGR-0000831,STEP-AGR-0008910,ORD-AGR-001114,defect,Corps étranger,42,1177.88,En-ligne,Procédé,Dérogation,2023-11-22
+QEV-AGR-0000832,STEP-AGR-0008927,ORD-AGR-001116,scrap,Température rupture,8,284.63,En-ligne,Fournisseur,Mise_au_rebut,2023-01-27
+QEV-AGR-0000833,STEP-AGR-0008963,ORD-AGR-001121,defect,Poids non-conforme,7,29.93,QC_Final,Chaîne du froid,Retouche,2023-10-04
+QEV-AGR-0000834,STEP-AGR-0008993,ORD-AGR-001125,defect,Poids non-conforme,24,694.81,Post-process,Procédé,Réanalyse,2023-09-21
+QEV-AGR-0000835,STEP-AGR-0008997,ORD-AGR-001125,scrap,Température rupture,11,401.6,Client,Opérateur,Mise_au_rebut,2023-02-09
+QEV-AGR-0000836,STEP-AGR-0008998,ORD-AGR-001125,defect,Poids non-conforme,9,281.55,Post-process,Procédé,Réanalyse,2023-05-25
+QEV-AGR-0000837,STEP-AGR-0009001,ORD-AGR-001126,defect,Poids non-conforme,2,37.78,Post-process,Procédé,Dérogation,2023-11-10
+QEV-AGR-0000838,STEP-AGR-0009008,ORD-AGR-001126,scrap,Microbiologie NOK,14,638.82,Client,Chaîne du froid,Mise_au_rebut,2023-02-26
+QEV-AGR-0000839,STEP-AGR-0009025,ORD-AGR-001129,scrap,DLC dépassée,6,289.52,Post-process,Chaîne du froid,Mise_au_rebut,2023-07-19
+QEV-AGR-0000840,STEP-AGR-0009031,ORD-AGR-001129,defect,Microbiologie NOK,25,68.84,Post-process,Fournisseur,Retouche,2023-08-11
+QEV-AGR-0000841,STEP-AGR-0009040,ORD-AGR-001130,defect,Température rupture,70,3034.98,QC_Final,Opérateur,Réanalyse,2023-12-11
+QEV-AGR-0000842,STEP-AGR-0009058,ORD-AGR-001133,scrap,Corps étranger,18,1585.51,En-ligne,Opérateur,Mise_au_rebut,2023-08-05
+QEV-AGR-0000843,STEP-AGR-0009060,ORD-AGR-001133,scrap,Corps étranger,18,778.72,Post-process,Fournisseur,Mise_au_rebut,2023-10-02
+QEV-AGR-0000844,STEP-AGR-0009066,ORD-AGR-001134,scrap,DLC dépassée,1,48.93,En-ligne,Fournisseur,Mise_au_rebut,2023-05-12
+QEV-AGR-0000845,STEP-AGR-0009067,ORD-AGR-001134,defect,Température rupture,14,383.0,Post-process,Procédé,Retouche,2023-06-28
+QEV-AGR-0000846,STEP-AGR-0009068,ORD-AGR-001134,defect,Corps étranger,1,27.7,En-ligne,Fournisseur,Dérogation,2023-05-25
+QEV-AGR-0000847,STEP-AGR-0009101,ORD-AGR-001138,defect,Température rupture,36,1339.5,Post-process,Nettoyage insuffisant,Dérogation,2023-11-26
+QEV-AGR-0000848,STEP-AGR-0009114,ORD-AGR-001140,defect,Température rupture,43,617.82,Client,Chaîne du froid,Dérogation,2023-09-20
+QEV-AGR-0000849,STEP-AGR-0009117,ORD-AGR-001140,defect,Microbiologie NOK,3,35.94,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-09-28
+QEV-AGR-0000850,STEP-AGR-0009124,ORD-AGR-001141,defect,Température rupture,9,324.34,Post-process,Nettoyage insuffisant,Dérogation,2023-05-17
+QEV-AGR-0000851,STEP-AGR-0009135,ORD-AGR-001142,defect,Température rupture,24,880.39,Client,Chaîne du froid,Réanalyse,2023-10-14
+QEV-AGR-0000852,STEP-AGR-0009150,ORD-AGR-001144,scrap,Corps étranger,9,118.63,QC_Final,Procédé,Mise_au_rebut,2023-04-08
+QEV-AGR-0000853,STEP-AGR-0009159,ORD-AGR-001145,scrap,Température rupture,7,740.21,Client,Chaîne du froid,Mise_au_rebut,2023-11-19
+QEV-AGR-0000854,STEP-AGR-0009201,ORD-AGR-001151,scrap,DLC dépassée,26,2068.37,QC_Final,Chaîne du froid,Mise_au_rebut,2023-01-12
+QEV-AGR-0000855,STEP-AGR-0009207,ORD-AGR-001151,defect,Poids non-conforme,26,1031.89,QC_Final,Nettoyage insuffisant,Retouche,2023-12-25
+QEV-AGR-0000856,STEP-AGR-0009218,ORD-AGR-001153,defect,Poids non-conforme,21,283.59,Post-process,Opérateur,Mise_au_rebut,2023-12-14
+QEV-AGR-0000857,STEP-AGR-0009223,ORD-AGR-001153,defect,Corps étranger,38,1310.64,Post-process,Nettoyage insuffisant,Dérogation,2023-03-26
+QEV-AGR-0000858,STEP-AGR-0009227,ORD-AGR-001154,defect,Température rupture,1,4.2,Client,Nettoyage insuffisant,Retouche,2023-05-21
+QEV-AGR-0000859,STEP-AGR-0009231,ORD-AGR-001154,defect,Température rupture,24,255.3,En-ligne,Fournisseur,Réanalyse,2023-07-23
+QEV-AGR-0000860,STEP-AGR-0009255,ORD-AGR-001157,defect,Température rupture,9,347.39,QC_Final,Fournisseur,Réanalyse,2023-02-08
+QEV-AGR-0000861,STEP-AGR-0009273,ORD-AGR-001160,defect,Poids non-conforme,45,614.44,QC_Final,Fournisseur,Retouche,2023-01-24
+QEV-AGR-0000862,STEP-AGR-0009283,ORD-AGR-001161,scrap,Corps étranger,10,153.67,Client,Nettoyage insuffisant,Mise_au_rebut,2023-09-11
+QEV-AGR-0000863,STEP-AGR-0009284,ORD-AGR-001161,scrap,DLC dépassée,21,1032.01,Post-process,Opérateur,Mise_au_rebut,2023-12-26
+QEV-AGR-0000864,STEP-AGR-0009288,ORD-AGR-001161,defect,Corps étranger,15,333.51,Client,Chaîne du froid,Retouche,2023-09-18
+QEV-AGR-0000865,STEP-AGR-0009297,ORD-AGR-001163,scrap,Poids non-conforme,15,623.48,QC_Final,Fournisseur,Mise_au_rebut,2023-09-04
+QEV-AGR-0000866,STEP-AGR-0009321,ORD-AGR-001166,scrap,Corps étranger,3,184.06,Client,Opérateur,Mise_au_rebut,2023-06-23
+QEV-AGR-0000867,STEP-AGR-0009351,ORD-AGR-001169,defect,Corps étranger,10,273.6,QC_Final,Fournisseur,Retouche,2023-10-06
+QEV-AGR-0000868,STEP-AGR-0009370,ORD-AGR-001172,defect,Température rupture,14,626.95,Client,Nettoyage insuffisant,Dérogation,2023-07-18
+QEV-AGR-0000869,STEP-AGR-0009372,ORD-AGR-001172,defect,DLC dépassée,18,109.06,Client,Nettoyage insuffisant,Dérogation,2023-06-28
+QEV-AGR-0000870,STEP-AGR-0009385,ORD-AGR-001174,scrap,Microbiologie NOK,13,871.65,En-ligne,Fournisseur,Mise_au_rebut,2023-07-14
+QEV-AGR-0000871,STEP-AGR-0009393,ORD-AGR-001175,defect,Microbiologie NOK,22,627.0,En-ligne,Fournisseur,Retouche,2023-01-26
+QEV-AGR-0000872,STEP-AGR-0009406,ORD-AGR-001176,scrap,DLC dépassée,12,741.79,Post-process,Chaîne du froid,Mise_au_rebut,2023-08-14
+QEV-AGR-0000873,STEP-AGR-0009412,ORD-AGR-001177,scrap,Température rupture,4,283.36,Client,Fournisseur,Mise_au_rebut,2023-09-28
+QEV-AGR-0000874,STEP-AGR-0009434,ORD-AGR-001180,scrap,Corps étranger,14,306.65,En-ligne,Fournisseur,Mise_au_rebut,2023-09-26
+QEV-AGR-0000875,STEP-AGR-0009436,ORD-AGR-001180,defect,Microbiologie NOK,1,24.13,En-ligne,Nettoyage insuffisant,Dérogation,2023-12-09
+QEV-AGR-0000876,STEP-AGR-0009438,ORD-AGR-001180,defect,Corps étranger,39,546.84,QC_Final,Fournisseur,Réanalyse,2023-09-13
+QEV-AGR-0000877,STEP-AGR-0009442,ORD-AGR-001181,defect,Microbiologie NOK,14,562.04,En-ligne,Opérateur,Réanalyse,2023-03-17
+QEV-AGR-0000878,STEP-AGR-0009445,ORD-AGR-001181,scrap,Poids non-conforme,7,718.64,QC_Final,Nettoyage insuffisant,Mise_au_rebut,2023-03-17
+QEV-AGR-0000879,STEP-AGR-0009466,ORD-AGR-001184,defect,Poids non-conforme,22,577.83,Client,Opérateur,Mise_au_rebut,2023-03-20
+QEV-AGR-0000880,STEP-AGR-0009481,ORD-AGR-001186,scrap,DLC dépassée,1,26.78,Post-process,Procédé,Mise_au_rebut,2023-05-11
+QEV-AGR-0000881,STEP-AGR-0009493,ORD-AGR-001187,defect,Microbiologie NOK,3,13.71,QC_Final,Fournisseur,Dérogation,2023-02-10
+QEV-AGR-0000882,STEP-AGR-0009499,ORD-AGR-001188,defect,Microbiologie NOK,30,84.94,QC_Final,Nettoyage insuffisant,Réanalyse,2023-07-17
+QEV-AGR-0000883,STEP-AGR-0009511,ORD-AGR-001189,defect,DLC dépassée,41,1539.76,Post-process,Procédé,Dérogation,2023-02-13
+QEV-AGR-0000884,STEP-AGR-0009513,ORD-AGR-001190,defect,Température rupture,9,169.39,En-ligne,Nettoyage insuffisant,Retouche,2023-09-01
+QEV-AGR-0000885,STEP-AGR-0009520,ORD-AGR-001190,defect,Corps étranger,13,402.12,Client,Nettoyage insuffisant,Réanalyse,2023-12-23
+QEV-AGR-0000886,STEP-AGR-0009523,ORD-AGR-001191,defect,Corps étranger,2,11.33,Client,Chaîne du froid,Mise_au_rebut,2023-07-28
+QEV-AGR-0000887,STEP-AGR-0009540,ORD-AGR-001193,defect,Poids non-conforme,38,1521.04,En-ligne,Chaîne du froid,Réanalyse,2023-12-21
+QEV-AGR-0000888,STEP-AGR-0009546,ORD-AGR-001194,defect,Microbiologie NOK,11,265.32,Client,Chaîne du froid,Dérogation,2023-05-12
+QEV-AGR-0000889,STEP-AGR-0009560,ORD-AGR-001195,defect,Température rupture,42,377.96,En-ligne,Fournisseur,Réanalyse,2023-04-25
+QEV-AGR-0000890,STEP-AGR-0009591,ORD-AGR-001199,defect,Température rupture,4,31.47,Client,Procédé,Dérogation,2023-07-24
+QEV-AGR-0000891,STEP-AGR-0009616,ORD-AGR-001202,defect,DLC dépassée,68,2600.83,Client,Nettoyage insuffisant,Réanalyse,2023-01-31
+QEV-AGR-0000892,STEP-AGR-0009624,ORD-AGR-001203,scrap,Poids non-conforme,4,72.74,Client,Opérateur,Mise_au_rebut,2023-07-08
+QEV-AGR-0000893,STEP-AGR-0009639,ORD-AGR-001205,defect,DLC dépassée,3,45.53,QC_Final,Procédé,Dérogation,2023-02-15
+QEV-AGR-0000894,STEP-AGR-0009642,ORD-AGR-001206,defect,Corps étranger,17,44.54,Client,Nettoyage insuffisant,Dérogation,2023-10-15
+QEV-AGR-0000895,STEP-AGR-0009657,ORD-AGR-001208,defect,Corps étranger,40,746.53,QC_Final,Procédé,Retouche,2023-11-05
+QEV-AGR-0000896,STEP-AGR-0009686,ORD-AGR-001211,defect,Poids non-conforme,3,9.23,En-ligne,Chaîne du froid,Dérogation,2023-04-03
+QEV-AGR-0000897,STEP-AGR-0009687,ORD-AGR-001211,scrap,Température rupture,2,39.35,Client,Fournisseur,Mise_au_rebut,2023-06-26
+QEV-AGR-0000898,STEP-AGR-0009705,ORD-AGR-001214,defect,Microbiologie NOK,20,641.86,Post-process,Opérateur,Retouche,2023-02-10
+QEV-AGR-0000899,STEP-AGR-0009706,ORD-AGR-001214,scrap,Poids non-conforme,19,1860.99,Post-process,Procédé,Mise_au_rebut,2023-08-08
+QEV-AGR-0000900,STEP-AGR-0009713,ORD-AGR-001215,defect,Poids non-conforme,2,85.31,QC_Final,Procédé,Retouche,2023-04-24
+QEV-AGR-0000901,STEP-AGR-0009713,ORD-AGR-001215,scrap,DLC dépassée,14,416.56,Post-process,Opérateur,Mise_au_rebut,2023-04-24
+QEV-AGR-0000902,STEP-AGR-0009723,ORD-AGR-001216,scrap,Microbiologie NOK,28,2386.31,Client,Procédé,Mise_au_rebut,2023-10-03
+QEV-AGR-0000903,STEP-AGR-0009726,ORD-AGR-001216,defect,Température rupture,21,199.2,Client,Procédé,Mise_au_rebut,2023-08-20
+QEV-AGR-0000904,STEP-AGR-0009743,ORD-AGR-001218,scrap,Microbiologie NOK,34,3121.04,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-07-22
+QEV-AGR-0000905,STEP-AGR-0009757,ORD-AGR-001220,defect,Poids non-conforme,22,120.51,En-ligne,Chaîne du froid,Réanalyse,2023-01-09
+QEV-AGR-0000906,STEP-AGR-0009763,ORD-AGR-001221,defect,Température rupture,36,484.05,Post-process,Fournisseur,Dérogation,2023-03-25
+QEV-AGR-0000907,STEP-AGR-0009785,ORD-AGR-001224,defect,Température rupture,27,896.64,QC_Final,Nettoyage insuffisant,Réanalyse,2023-08-08
+QEV-AGR-0000908,STEP-AGR-0009802,ORD-AGR-001226,scrap,Poids non-conforme,5,360.47,QC_Final,Fournisseur,Mise_au_rebut,2023-06-19
+QEV-AGR-0000909,STEP-AGR-0009805,ORD-AGR-001226,scrap,Microbiologie NOK,15,361.37,Post-process,Opérateur,Mise_au_rebut,2023-04-11
+QEV-AGR-0000910,STEP-AGR-0009824,ORD-AGR-001228,scrap,Température rupture,1,66.39,En-ligne,Fournisseur,Mise_au_rebut,2023-05-29
+QEV-AGR-0000911,STEP-AGR-0009850,ORD-AGR-001232,defect,Poids non-conforme,11,392.72,QC_Final,Nettoyage insuffisant,Retouche,2023-09-13
+QEV-AGR-0000912,STEP-AGR-0009852,ORD-AGR-001232,scrap,Microbiologie NOK,3,142.38,En-ligne,Nettoyage insuffisant,Mise_au_rebut,2023-07-29
+QEV-AGR-0000913,STEP-AGR-0009877,ORD-AGR-001235,defect,Poids non-conforme,9,133.53,Post-process,Nettoyage insuffisant,Réanalyse,2023-03-07
+QEV-AGR-0000914,STEP-AGR-0009877,ORD-AGR-001235,scrap,Poids non-conforme,14,873.18,QC_Final,Chaîne du froid,Mise_au_rebut,2023-03-07
+QEV-AGR-0000915,STEP-AGR-0009890,ORD-AGR-001237,defect,Température rupture,29,236.28,QC_Final,Opérateur,Mise_au_rebut,2023-05-11
+QEV-AGR-0000916,STEP-AGR-0009925,ORD-AGR-001241,scrap,DLC dépassée,14,289.0,Post-process,Fournisseur,Mise_au_rebut,2023-12-05
+QEV-AGR-0000917,STEP-AGR-0009926,ORD-AGR-001241,defect,Température rupture,7,44.35,Client,Procédé,Mise_au_rebut,2023-03-06
+QEV-AGR-0000918,STEP-AGR-0009933,ORD-AGR-001242,defect,Poids non-conforme,46,1101.03,En-ligne,Chaîne du froid,Retouche,2023-03-01
+QEV-AGR-0000919,STEP-AGR-0009935,ORD-AGR-001242,defect,Microbiologie NOK,84,1562.45,En-ligne,Procédé,Réanalyse,2023-04-05
+QEV-AGR-0000920,STEP-AGR-0009940,ORD-AGR-001243,scrap,Corps étranger,14,209.01,Post-process,Nettoyage insuffisant,Mise_au_rebut,2023-04-20
+QEV-AGR-0000921,STEP-AGR-0009944,ORD-AGR-001243,scrap,Température rupture,18,705.94,QC_Final,Chaîne du froid,Mise_au_rebut,2023-11-23
+QEV-AGR-0000922,STEP-AGR-0009945,ORD-AGR-001244,defect,Température rupture,50,1094.79,Client,Nettoyage insuffisant,Réanalyse,2023-02-26
+QEV-AGR-0000923,STEP-AGR-0009945,ORD-AGR-001244,scrap,Température rupture,1,113.85,Post-process,Fournisseur,Mise_au_rebut,2023-02-26
+QEV-AGR-0000924,STEP-AGR-0009955,ORD-AGR-001245,defect,Microbiologie NOK,20,461.48,QC_Final,Nettoyage insuffisant,Réanalyse,2023-05-07
+QEV-AGR-0000925,STEP-AGR-0009959,ORD-AGR-001245,defect,Microbiologie NOK,24,119.64,Post-process,Opérateur,Retouche,2023-07-02

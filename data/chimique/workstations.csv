@@ -1,0 +1,7 @@
+workstation_id,plant_id,name,sector,capacity_shifts,available_time_min,oee_rate,takt_time_target_min,nb_operators,machine_age_years,maintenance_score,bottleneck_flag
+WS-CHI-000001,PLANT-CHI-001,Réacteur_R1,Chimique,3,1275.6,0.737,600.0,7,10,7,False
+WS-CHI-000002,PLANT-CHI-001,Filtration_F1,Chimique,2,841.3,0.616,309.65,7,19,4,True
+WS-CHI-000003,PLANT-CHI-001,Distillation_D1,Chimique,3,1282.5,0.778,569.31,9,15,5,False
+WS-CHI-000004,PLANT-CHI-001,Conditionnement_C1,Chimique,2,849.4,0.795,388.66,7,17,4,False
+WS-CHI-000005,PLANT-CHI-001,Contrôle_QC1,Chimique,3,1242.8,0.885,600.0,4,17,5,False
+WS-CHI-000006,PLANT-CHI-001,Expédition_EX1,Chimique,2,847.4,0.867,293.31,9,5,8,False

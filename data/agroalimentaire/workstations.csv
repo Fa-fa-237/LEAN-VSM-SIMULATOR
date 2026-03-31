@@ -1,0 +1,9 @@
+workstation_id,plant_id,name,sector,capacity_shifts,available_time_min,oee_rate,takt_time_target_min,nb_operators,machine_age_years,maintenance_score,bottleneck_flag
+WS-AGR-000001,PLANT-AGR-001,Réception_MP,Agroalimentaire,2,821.0,0.544,160.42,6,8,8,True
+WS-AGR-000002,PLANT-AGR-001,Préparation_P1,Agroalimentaire,2,804.4,0.737,155.69,5,7,8,False
+WS-AGR-000003,PLANT-AGR-001,Cuisson_C1,Agroalimentaire,2,844.4,0.668,153.38,9,12,5,False
+WS-AGR-000004,PLANT-AGR-001,Refroidissement_RF1,Agroalimentaire,2,829.1,0.577,143.79,7,14,5,True
+WS-AGR-000005,PLANT-AGR-001,Conditionnement_K1,Agroalimentaire,3,1261.7,0.672,307.46,3,15,6,False
+WS-AGR-000006,PLANT-AGR-001,Conditionnement_K2,Agroalimentaire,3,1242.4,0.74,224.3,6,11,6,False
+WS-AGR-000007,PLANT-AGR-001,Contrôle_QC1,Agroalimentaire,3,1262.8,0.8,240.8,6,11,6,False
+WS-AGR-000008,PLANT-AGR-001,Expédition_EX1,Agroalimentaire,2,869.7,0.813,167.79,6,5,9,False

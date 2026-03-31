@@ -1,0 +1,288 @@
+event_id,step_id,order_id,event_type,defect_category,qty_affected,cost_impact_eur,detection_stage,root_cause_code,corrective_action,event_date
+QEV-CHI-0000001,STEP-CHI-0000014,ORD-CHI-000003,scrap,Concentration écart,31,2931.46,En-ligne,Équipement,Mise_au_rebut,2023-12-23
+QEV-CHI-0000002,STEP-CHI-0000024,ORD-CHI-000004,defect,Viscosité NOK,66,1392.31,QC_Final,Matière première,Réanalyse,2023-01-20
+QEV-CHI-0000003,STEP-CHI-0000046,ORD-CHI-000008,defect,Contamination,42,1542.19,QC_Final,Équipement,Réanalyse,2023-05-26
+QEV-CHI-0000004,STEP-CHI-0000054,ORD-CHI-000009,defect,Viscosité NOK,65,2181.78,En-ligne,Environnement,Mise_au_rebut,2023-11-18
+QEV-CHI-0000005,STEP-CHI-0000055,ORD-CHI-000010,defect,Concentration écart,53,864.58,QC_Final,Opérateur,Réanalyse,2023-12-29
+QEV-CHI-0000006,STEP-CHI-0000074,ORD-CHI-000013,defect,Contamination,8,166.92,Client,Environnement,Mise_au_rebut,2023-03-22
+QEV-CHI-0000007,STEP-CHI-0000085,ORD-CHI-000015,defect,Viscosité NOK,24,367.49,QC_Final,Matière première,Retouche,2023-06-16
+QEV-CHI-0000008,STEP-CHI-0000086,ORD-CHI-000015,defect,Contamination,54,653.5,Client,Matière première,Mise_au_rebut,2023-09-03
+QEV-CHI-0000009,STEP-CHI-0000106,ORD-CHI-000018,defect,Particules,116,2006.02,Post-process,Environnement,Retouche,2023-08-31
+QEV-CHI-0000010,STEP-CHI-0000107,ORD-CHI-000018,scrap,Concentration écart,175,8044.83,En-ligne,Opérateur,Mise_au_rebut,2023-03-30
+QEV-CHI-0000011,STEP-CHI-0000108,ORD-CHI-000018,scrap,Contamination,177,10146.49,Post-process,Opérateur,Mise_au_rebut,2023-01-07
+QEV-CHI-0000012,STEP-CHI-0000109,ORD-CHI-000019,scrap,Viscosité NOK,80,4960.27,QC_Final,Opérateur,Mise_au_rebut,2023-01-20
+QEV-CHI-0000013,STEP-CHI-0000112,ORD-CHI-000019,scrap,Contamination,47,4820.13,Post-process,Opérateur,Mise_au_rebut,2024-02-05
+QEV-CHI-0000014,STEP-CHI-0000121,ORD-CHI-000021,defect,Concentration écart,34,607.1,Client,Paramètre procédé,Réanalyse,2023-06-11
+QEV-CHI-0000015,STEP-CHI-0000150,ORD-CHI-000025,defect,Concentration écart,82,603.41,Client,Opérateur,Retouche,2023-11-04
+QEV-CHI-0000016,STEP-CHI-0000152,ORD-CHI-000026,defect,Concentration écart,113,4900.45,QC_Final,Paramètre procédé,Dérogation,2023-09-14
+QEV-CHI-0000017,STEP-CHI-0000183,ORD-CHI-000031,defect,Concentration écart,120,4688.49,En-ligne,Matière première,Dérogation,2023-05-15
+QEV-CHI-0000018,STEP-CHI-0000223,ORD-CHI-000038,defect,Particules,89,849.49,En-ligne,Paramètre procédé,Dérogation,2023-01-19
+QEV-CHI-0000019,STEP-CHI-0000246,ORD-CHI-000041,defect,Viscosité NOK,105,879.62,En-ligne,Opérateur,Réanalyse,2023-12-12
+QEV-CHI-0000020,STEP-CHI-0000259,ORD-CHI-000044,defect,Viscosité NOK,114,4059.21,Post-process,Environnement,Mise_au_rebut,2024-04-13
+QEV-CHI-0000021,STEP-CHI-0000270,ORD-CHI-000045,scrap,Viscosité NOK,63,5559.1,En-ligne,Matière première,Mise_au_rebut,2023-01-02
+QEV-CHI-0000022,STEP-CHI-0000278,ORD-CHI-000047,defect,Viscosité NOK,91,660.27,Client,Équipement,Retouche,2023-12-27
+QEV-CHI-0000023,STEP-CHI-0000328,ORD-CHI-000055,defect,Particules,2,76.8,QC_Final,Opérateur,Mise_au_rebut,2023-09-02
+QEV-CHI-0000024,STEP-CHI-0000348,ORD-CHI-000058,defect,Particules,74,2905.4,Post-process,Environnement,Retouche,2024-02-10
+QEV-CHI-0000025,STEP-CHI-0000353,ORD-CHI-000059,scrap,Viscosité NOK,50,3782.67,Post-process,Paramètre procédé,Mise_au_rebut,2023-05-12
+QEV-CHI-0000026,STEP-CHI-0000356,ORD-CHI-000060,defect,Concentration écart,65,350.78,Client,Équipement,Mise_au_rebut,2024-05-28
+QEV-CHI-0000027,STEP-CHI-0000389,ORD-CHI-000065,scrap,Contamination,25,2376.11,En-ligne,Opérateur,Mise_au_rebut,2023-07-08
+QEV-CHI-0000028,STEP-CHI-0000399,ORD-CHI-000067,defect,Viscosité NOK,226,8507.87,QC_Final,Équipement,Dérogation,2023-06-26
+QEV-CHI-0000029,STEP-CHI-0000407,ORD-CHI-000068,defect,Hors-spec pH,21,410.31,En-ligne,Paramètre procédé,Mise_au_rebut,2023-12-27
+QEV-CHI-0000030,STEP-CHI-0000408,ORD-CHI-000068,defect,Contamination,152,4177.62,Post-process,Opérateur,Dérogation,2023-06-26
+QEV-CHI-0000031,STEP-CHI-0000418,ORD-CHI-000070,defect,Particules,107,4404.82,En-ligne,Environnement,Dérogation,2023-03-06
+QEV-CHI-0000032,STEP-CHI-0000422,ORD-CHI-000071,scrap,Particules,96,7679.55,Client,Opérateur,Mise_au_rebut,2023-11-18
+QEV-CHI-0000033,STEP-CHI-0000459,ORD-CHI-000077,defect,Contamination,70,1817.91,QC_Final,Équipement,Retouche,2023-10-15
+QEV-CHI-0000034,STEP-CHI-0000467,ORD-CHI-000078,defect,Viscosité NOK,152,6093.65,En-ligne,Environnement,Retouche,2024-03-06
+QEV-CHI-0000035,STEP-CHI-0000494,ORD-CHI-000083,defect,Hors-spec pH,153,6260.99,QC_Final,Équipement,Dérogation,2023-11-12
+QEV-CHI-0000036,STEP-CHI-0000497,ORD-CHI-000083,defect,Hors-spec pH,168,3007.58,Client,Matière première,Réanalyse,2024-04-06
+QEV-CHI-0000037,STEP-CHI-0000522,ORD-CHI-000087,scrap,Viscosité NOK,26,898.03,Client,Paramètre procédé,Mise_au_rebut,2023-11-29
+QEV-CHI-0000038,STEP-CHI-0000528,ORD-CHI-000088,defect,Particules,84,2003.89,QC_Final,Équipement,Retouche,2023-07-23
+QEV-CHI-0000039,STEP-CHI-0000538,ORD-CHI-000090,defect,Concentration écart,79,1851.33,QC_Final,Opérateur,Réanalyse,2024-05-16
+QEV-CHI-0000040,STEP-CHI-0000542,ORD-CHI-000091,defect,Concentration écart,14,128.08,Post-process,Opérateur,Retouche,2023-11-24
+QEV-CHI-0000041,STEP-CHI-0000556,ORD-CHI-000093,scrap,Viscosité NOK,64,4685.24,En-ligne,Équipement,Mise_au_rebut,2023-07-20
+QEV-CHI-0000042,STEP-CHI-0000585,ORD-CHI-000098,defect,Particules,118,3096.61,Client,Opérateur,Dérogation,2023-05-13
+QEV-CHI-0000043,STEP-CHI-0000592,ORD-CHI-000099,defect,Contamination,70,1428.63,Client,Paramètre procédé,Retouche,2023-12-24
+QEV-CHI-0000044,STEP-CHI-0000598,ORD-CHI-000100,defect,Viscosité NOK,41,1787.48,Post-process,Opérateur,Dérogation,2023-12-11
+QEV-CHI-0000045,STEP-CHI-0000620,ORD-CHI-000104,scrap,Hors-spec pH,28,2979.7,Post-process,Opérateur,Mise_au_rebut,2023-10-18
+QEV-CHI-0000046,STEP-CHI-0000629,ORD-CHI-000105,scrap,Contamination,69,4998.19,Post-process,Paramètre procédé,Mise_au_rebut,2024-05-28
+QEV-CHI-0000047,STEP-CHI-0000655,ORD-CHI-000110,defect,Contamination,137,1782.8,Client,Équipement,Retouche,2024-02-16
+QEV-CHI-0000048,STEP-CHI-0000655,ORD-CHI-000110,scrap,Particules,50,5232.94,Post-process,Équipement,Mise_au_rebut,2024-02-16
+QEV-CHI-0000049,STEP-CHI-0000656,ORD-CHI-000110,defect,Viscosité NOK,33,1228.01,Client,Paramètre procédé,Mise_au_rebut,2023-02-12
+QEV-CHI-0000050,STEP-CHI-0000690,ORD-CHI-000115,defect,Contamination,43,323.06,QC_Final,Environnement,Réanalyse,2023-03-29
+QEV-CHI-0000051,STEP-CHI-0000737,ORD-CHI-000123,defect,Contamination,166,890.98,Client,Matière première,Dérogation,2023-08-08
+QEV-CHI-0000052,STEP-CHI-0000749,ORD-CHI-000125,defect,Hors-spec pH,168,6364.33,Client,Matière première,Dérogation,2023-05-04
+QEV-CHI-0000053,STEP-CHI-0000789,ORD-CHI-000132,scrap,Hors-spec pH,28,3091.98,Client,Opérateur,Mise_au_rebut,2023-11-07
+QEV-CHI-0000054,STEP-CHI-0000790,ORD-CHI-000132,defect,Viscosité NOK,133,2400.68,Post-process,Environnement,Mise_au_rebut,2023-01-01
+QEV-CHI-0000055,STEP-CHI-0000819,ORD-CHI-000137,scrap,Viscosité NOK,15,1011.12,Post-process,Paramètre procédé,Mise_au_rebut,2023-06-10
+QEV-CHI-0000056,STEP-CHI-0000868,ORD-CHI-000145,defect,Concentration écart,26,738.25,QC_Final,Opérateur,Mise_au_rebut,2023-11-08
+QEV-CHI-0000057,STEP-CHI-0000886,ORD-CHI-000148,defect,Viscosité NOK,104,406.85,Client,Environnement,Dérogation,2023-03-29
+QEV-CHI-0000058,STEP-CHI-0000902,ORD-CHI-000151,defect,Hors-spec pH,147,1797.33,En-ligne,Environnement,Réanalyse,2024-02-24
+QEV-CHI-0000059,STEP-CHI-0000903,ORD-CHI-000151,defect,Particules,140,5272.21,QC_Final,Environnement,Réanalyse,2024-02-29
+QEV-CHI-0000060,STEP-CHI-0000909,ORD-CHI-000152,scrap,Concentration écart,102,6747.05,Post-process,Environnement,Mise_au_rebut,2024-01-01
+QEV-CHI-0000061,STEP-CHI-0000911,ORD-CHI-000152,scrap,Concentration écart,32,3051.56,QC_Final,Paramètre procédé,Mise_au_rebut,2024-05-30
+QEV-CHI-0000062,STEP-CHI-0000939,ORD-CHI-000157,defect,Concentration écart,127,352.11,Post-process,Équipement,Dérogation,2023-12-07
+QEV-CHI-0000063,STEP-CHI-0000958,ORD-CHI-000160,defect,Concentration écart,15,535.7,Post-process,Matière première,Mise_au_rebut,2024-04-02
+QEV-CHI-0000064,STEP-CHI-0000959,ORD-CHI-000160,scrap,Contamination,83,8807.49,En-ligne,Opérateur,Mise_au_rebut,2023-11-13
+QEV-CHI-0000065,STEP-CHI-0000965,ORD-CHI-000161,defect,Hors-spec pH,18,355.22,En-ligne,Matière première,Retouche,2023-12-26
+QEV-CHI-0000066,STEP-CHI-0000975,ORD-CHI-000163,defect,Concentration écart,188,3280.95,Post-process,Opérateur,Réanalyse,2024-02-10
+QEV-CHI-0000067,STEP-CHI-0000986,ORD-CHI-000165,scrap,Contamination,62,7118.67,En-ligne,Matière première,Mise_au_rebut,2023-11-20
+QEV-CHI-0000068,STEP-CHI-0001028,ORD-CHI-000172,defect,Viscosité NOK,114,2804.35,Client,Paramètre procédé,Réanalyse,2023-01-03
+QEV-CHI-0000069,STEP-CHI-0001057,ORD-CHI-000177,defect,Viscosité NOK,137,3447.43,Post-process,Matière première,Dérogation,2024-04-24
+QEV-CHI-0000070,STEP-CHI-0001064,ORD-CHI-000178,scrap,Hors-spec pH,118,12599.82,Client,Opérateur,Mise_au_rebut,2023-07-30
+QEV-CHI-0000071,STEP-CHI-0001074,ORD-CHI-000179,defect,Contamination,11,451.23,En-ligne,Environnement,Mise_au_rebut,2023-01-07
+QEV-CHI-0000072,STEP-CHI-0001081,ORD-CHI-000181,scrap,Contamination,2,44.13,QC_Final,Opérateur,Mise_au_rebut,2023-01-27
+QEV-CHI-0000073,STEP-CHI-0001099,ORD-CHI-000184,defect,Particules,94,1287.89,QC_Final,Environnement,Dérogation,2023-07-23
+QEV-CHI-0000074,STEP-CHI-0001116,ORD-CHI-000186,scrap,Concentration écart,50,5815.88,Client,Environnement,Mise_au_rebut,2023-02-18
+QEV-CHI-0000075,STEP-CHI-0001170,ORD-CHI-000195,scrap,Contamination,61,7172.13,QC_Final,Paramètre procédé,Mise_au_rebut,2024-02-26
+QEV-CHI-0000076,STEP-CHI-0001197,ORD-CHI-000200,defect,Contamination,132,3039.74,Client,Opérateur,Dérogation,2024-02-26
+QEV-CHI-0000077,STEP-CHI-0001235,ORD-CHI-000206,defect,Concentration écart,16,621.31,En-ligne,Paramètre procédé,Mise_au_rebut,2024-01-11
+QEV-CHI-0000078,STEP-CHI-0001236,ORD-CHI-000206,defect,Contamination,113,1646.37,QC_Final,Paramètre procédé,Dérogation,2024-01-19
+QEV-CHI-0000079,STEP-CHI-0001259,ORD-CHI-000210,scrap,Hors-spec pH,46,1004.79,Post-process,Équipement,Mise_au_rebut,2024-04-14
+QEV-CHI-0000080,STEP-CHI-0001274,ORD-CHI-000213,defect,Particules,24,595.68,Post-process,Opérateur,Réanalyse,2024-03-08
+QEV-CHI-0000081,STEP-CHI-0001280,ORD-CHI-000214,defect,Contamination,51,501.25,Post-process,Paramètre procédé,Dérogation,2023-03-23
+QEV-CHI-0000082,STEP-CHI-0001334,ORD-CHI-000223,defect,Concentration écart,104,1426.18,QC_Final,Équipement,Dérogation,2023-10-03
+QEV-CHI-0000083,STEP-CHI-0001345,ORD-CHI-000225,defect,Concentration écart,21,581.27,QC_Final,Équipement,Retouche,2023-10-17
+QEV-CHI-0000084,STEP-CHI-0001354,ORD-CHI-000226,defect,Viscosité NOK,132,451.12,QC_Final,Équipement,Retouche,2024-02-15
+QEV-CHI-0000085,STEP-CHI-0001374,ORD-CHI-000229,scrap,Particules,27,2955.78,En-ligne,Paramètre procédé,Mise_au_rebut,2023-11-17
+QEV-CHI-0000086,STEP-CHI-0001387,ORD-CHI-000232,defect,Hors-spec pH,50,258.27,Post-process,Environnement,Dérogation,2023-09-08
+QEV-CHI-0000087,STEP-CHI-0001396,ORD-CHI-000233,scrap,Concentration écart,10,712.13,Client,Opérateur,Mise_au_rebut,2024-01-16
+QEV-CHI-0000088,STEP-CHI-0001404,ORD-CHI-000234,defect,Concentration écart,156,3962.73,En-ligne,Opérateur,Dérogation,2023-05-25
+QEV-CHI-0000089,STEP-CHI-0001417,ORD-CHI-000237,defect,Particules,144,4766.95,Post-process,Matière première,Dérogation,2023-01-19
+QEV-CHI-0000090,STEP-CHI-0001425,ORD-CHI-000238,defect,Viscosité NOK,41,787.04,En-ligne,Matière première,Dérogation,2023-08-08
+QEV-CHI-0000091,STEP-CHI-0001441,ORD-CHI-000241,defect,Viscosité NOK,215,9405.65,QC_Final,Matière première,Retouche,2023-10-20
+QEV-CHI-0000092,STEP-CHI-0001449,ORD-CHI-000242,defect,Particules,24,282.12,QC_Final,Équipement,Retouche,2023-08-14
+QEV-CHI-0000093,STEP-CHI-0001524,ORD-CHI-000254,defect,Particules,98,1541.41,Post-process,Matière première,Retouche,2023-11-08
+QEV-CHI-0000094,STEP-CHI-0001524,ORD-CHI-000254,scrap,Contamination,10,1114.84,Client,Opérateur,Mise_au_rebut,2023-11-08
+QEV-CHI-0000095,STEP-CHI-0001543,ORD-CHI-000258,defect,Hors-spec pH,67,2047.07,En-ligne,Équipement,Mise_au_rebut,2024-01-02
+QEV-CHI-0000096,STEP-CHI-0001545,ORD-CHI-000258,defect,Hors-spec pH,13,217.82,Client,Matière première,Retouche,2023-12-17
+QEV-CHI-0000097,STEP-CHI-0001550,ORD-CHI-000259,defect,Particules,9,326.42,Client,Opérateur,Mise_au_rebut,2023-04-02
+QEV-CHI-0000098,STEP-CHI-0001571,ORD-CHI-000262,defect,Hors-spec pH,103,3075.19,QC_Final,Matière première,Dérogation,2023-05-26
+QEV-CHI-0000099,STEP-CHI-0001576,ORD-CHI-000263,defect,Concentration écart,32,243.65,Post-process,Matière première,Retouche,2023-09-28
+QEV-CHI-0000100,STEP-CHI-0001577,ORD-CHI-000263,defect,Concentration écart,6,151.99,Post-process,Matière première,Réanalyse,2023-06-30
+QEV-CHI-0000101,STEP-CHI-0001626,ORD-CHI-000271,scrap,Contamination,30,1111.13,Client,Équipement,Mise_au_rebut,2023-08-05
+QEV-CHI-0000102,STEP-CHI-0001642,ORD-CHI-000274,scrap,Contamination,94,2022.76,QC_Final,Paramètre procédé,Mise_au_rebut,2023-01-26
+QEV-CHI-0000103,STEP-CHI-0001655,ORD-CHI-000276,defect,Contamination,149,6650.41,Post-process,Paramètre procédé,Réanalyse,2023-03-13
+QEV-CHI-0000104,STEP-CHI-0001661,ORD-CHI-000277,defect,Contamination,87,594.08,Client,Paramètre procédé,Dérogation,2024-06-05
+QEV-CHI-0000105,STEP-CHI-0001686,ORD-CHI-000281,scrap,Viscosité NOK,9,734.38,En-ligne,Environnement,Mise_au_rebut,2023-12-20
+QEV-CHI-0000106,STEP-CHI-0001696,ORD-CHI-000283,scrap,Contamination,18,1374.25,En-ligne,Paramètre procédé,Mise_au_rebut,2023-12-15
+QEV-CHI-0000107,STEP-CHI-0001706,ORD-CHI-000285,defect,Particules,60,2534.21,QC_Final,Équipement,Réanalyse,2024-01-23
+QEV-CHI-0000108,STEP-CHI-0001710,ORD-CHI-000285,defect,Hors-spec pH,22,692.13,En-ligne,Équipement,Retouche,2023-02-11
+QEV-CHI-0000109,STEP-CHI-0001730,ORD-CHI-000289,defect,Hors-spec pH,227,2826.65,Client,Paramètre procédé,Dérogation,2023-02-11
+QEV-CHI-0000110,STEP-CHI-0001752,ORD-CHI-000292,scrap,Concentration écart,6,555.19,En-ligne,Opérateur,Mise_au_rebut,2023-11-17
+QEV-CHI-0000111,STEP-CHI-0001753,ORD-CHI-000293,defect,Hors-spec pH,107,3410.92,Client,Environnement,Retouche,2023-02-09
+QEV-CHI-0000112,STEP-CHI-0001757,ORD-CHI-000293,defect,Viscosité NOK,94,3717.19,QC_Final,Environnement,Dérogation,2023-08-17
+QEV-CHI-0000113,STEP-CHI-0001775,ORD-CHI-000296,defect,Contamination,60,1670.38,Post-process,Environnement,Réanalyse,2023-07-29
+QEV-CHI-0000114,STEP-CHI-0001777,ORD-CHI-000297,scrap,Particules,2,91.38,Client,Environnement,Mise_au_rebut,2023-09-09
+QEV-CHI-0000115,STEP-CHI-0001804,ORD-CHI-000301,scrap,Hors-spec pH,100,3918.06,QC_Final,Opérateur,Mise_au_rebut,2023-02-17
+QEV-CHI-0000116,STEP-CHI-0001868,ORD-CHI-000312,defect,Contamination,29,715.97,En-ligne,Environnement,Retouche,2024-04-26
+QEV-CHI-0000117,STEP-CHI-0001877,ORD-CHI-000313,defect,Viscosité NOK,256,3243.08,Client,Matière première,Dérogation,2024-03-12
+QEV-CHI-0000118,STEP-CHI-0001896,ORD-CHI-000316,scrap,Hors-spec pH,32,1231.38,Post-process,Équipement,Mise_au_rebut,2023-08-25
+QEV-CHI-0000119,STEP-CHI-0001916,ORD-CHI-000320,defect,Hors-spec pH,105,1807.72,Client,Opérateur,Réanalyse,2024-05-17
+QEV-CHI-0000120,STEP-CHI-0001933,ORD-CHI-000323,defect,Concentration écart,130,3185.65,Client,Équipement,Dérogation,2023-01-02
+QEV-CHI-0000121,STEP-CHI-0001934,ORD-CHI-000323,scrap,Hors-spec pH,102,3520.1,QC_Final,Paramètre procédé,Mise_au_rebut,2024-02-12
+QEV-CHI-0000122,STEP-CHI-0002004,ORD-CHI-000334,scrap,Particules,81,1690.34,En-ligne,Équipement,Mise_au_rebut,2024-02-16
+QEV-CHI-0000123,STEP-CHI-0002006,ORD-CHI-000335,defect,Concentration écart,165,5512.49,Client,Environnement,Réanalyse,2023-12-18
+QEV-CHI-0000124,STEP-CHI-0002031,ORD-CHI-000339,defect,Viscosité NOK,32,937.78,Post-process,Opérateur,Retouche,2024-05-28
+QEV-CHI-0000125,STEP-CHI-0002040,ORD-CHI-000340,defect,Hors-spec pH,110,1020.33,QC_Final,Paramètre procédé,Réanalyse,2024-02-28
+QEV-CHI-0000126,STEP-CHI-0002058,ORD-CHI-000343,defect,Concentration écart,223,9151.04,Client,Matière première,Dérogation,2023-07-23
+QEV-CHI-0000127,STEP-CHI-0002077,ORD-CHI-000347,defect,Concentration écart,235,7819.72,QC_Final,Matière première,Retouche,2023-03-23
+QEV-CHI-0000128,STEP-CHI-0002082,ORD-CHI-000347,scrap,Viscosité NOK,69,7926.07,Client,Équipement,Mise_au_rebut,2023-06-08
+QEV-CHI-0000129,STEP-CHI-0002089,ORD-CHI-000349,defect,Concentration écart,30,637.76,Client,Paramètre procédé,Retouche,2023-08-05
+QEV-CHI-0000130,STEP-CHI-0002090,ORD-CHI-000349,scrap,Hors-spec pH,46,4518.68,QC_Final,Matière première,Mise_au_rebut,2023-06-30
+QEV-CHI-0000131,STEP-CHI-0002134,ORD-CHI-000356,scrap,Concentration écart,25,1341.45,Client,Équipement,Mise_au_rebut,2023-03-03
+QEV-CHI-0000132,STEP-CHI-0002145,ORD-CHI-000358,defect,Viscosité NOK,29,1250.15,Post-process,Environnement,Mise_au_rebut,2023-08-07
+QEV-CHI-0000133,STEP-CHI-0002172,ORD-CHI-000362,defect,Viscosité NOK,28,623.56,En-ligne,Équipement,Réanalyse,2023-01-09
+QEV-CHI-0000134,STEP-CHI-0002197,ORD-CHI-000367,scrap,Particules,95,7430.24,QC_Final,Paramètre procédé,Mise_au_rebut,2023-04-09
+QEV-CHI-0000135,STEP-CHI-0002199,ORD-CHI-000367,defect,Contamination,175,5429.9,QC_Final,Opérateur,Retouche,2023-12-13
+QEV-CHI-0000136,STEP-CHI-0002243,ORD-CHI-000374,defect,Hors-spec pH,61,1580.09,En-ligne,Opérateur,Retouche,2023-08-12
+QEV-CHI-0000137,STEP-CHI-0002290,ORD-CHI-000382,defect,Concentration écart,200,1518.99,Client,Paramètre procédé,Retouche,2023-04-23
+QEV-CHI-0000138,STEP-CHI-0002293,ORD-CHI-000383,scrap,Hors-spec pH,2,205.88,En-ligne,Paramètre procédé,Mise_au_rebut,2023-03-13
+QEV-CHI-0000139,STEP-CHI-0002297,ORD-CHI-000383,defect,Particules,69,1789.71,Post-process,Opérateur,Réanalyse,2023-12-23
+QEV-CHI-0000140,STEP-CHI-0002302,ORD-CHI-000384,defect,Concentration écart,111,900.35,QC_Final,Environnement,Réanalyse,2024-02-25
+QEV-CHI-0000141,STEP-CHI-0002307,ORD-CHI-000385,defect,Viscosité NOK,99,1245.48,En-ligne,Matière première,Retouche,2023-06-18
+QEV-CHI-0000142,STEP-CHI-0002311,ORD-CHI-000386,defect,Viscosité NOK,87,1151.71,En-ligne,Équipement,Mise_au_rebut,2023-05-04
+QEV-CHI-0000143,STEP-CHI-0002314,ORD-CHI-000386,scrap,Particules,64,7163.43,Post-process,Opérateur,Mise_au_rebut,2023-12-03
+QEV-CHI-0000144,STEP-CHI-0002352,ORD-CHI-000392,defect,Viscosité NOK,165,6526.78,Post-process,Environnement,Dérogation,2023-10-11
+QEV-CHI-0000145,STEP-CHI-0002358,ORD-CHI-000393,defect,Contamination,115,425.81,Post-process,Environnement,Retouche,2024-06-08
+QEV-CHI-0000146,STEP-CHI-0002392,ORD-CHI-000399,scrap,Contamination,34,4052.13,QC_Final,Paramètre procédé,Mise_au_rebut,2023-11-16
+QEV-CHI-0000147,STEP-CHI-0002419,ORD-CHI-000404,defect,Concentration écart,160,3831.7,Client,Paramètre procédé,Réanalyse,2023-10-19
+QEV-CHI-0000148,STEP-CHI-0002420,ORD-CHI-000404,defect,Particules,144,3831.2,Client,Équipement,Réanalyse,2024-05-05
+QEV-CHI-0000149,STEP-CHI-0002430,ORD-CHI-000405,defect,Hors-spec pH,76,616.87,Post-process,Matière première,Réanalyse,2023-08-30
+QEV-CHI-0000150,STEP-CHI-0002445,ORD-CHI-000408,defect,Concentration écart,36,842.01,En-ligne,Matière première,Mise_au_rebut,2024-03-10
+QEV-CHI-0000151,STEP-CHI-0002466,ORD-CHI-000411,defect,Concentration écart,145,3677.42,Post-process,Environnement,Retouche,2023-09-30
+QEV-CHI-0000152,STEP-CHI-0002470,ORD-CHI-000412,defect,Contamination,112,1922.9,Client,Matière première,Dérogation,2023-08-31
+QEV-CHI-0000153,STEP-CHI-0002494,ORD-CHI-000416,defect,Hors-spec pH,26,957.85,En-ligne,Paramètre procédé,Dérogation,2023-06-28
+QEV-CHI-0000154,STEP-CHI-0002507,ORD-CHI-000418,defect,Hors-spec pH,70,3090.59,Client,Matière première,Réanalyse,2023-04-21
+QEV-CHI-0000155,STEP-CHI-0002549,ORD-CHI-000425,defect,Particules,11,86.56,Post-process,Environnement,Réanalyse,2024-01-13
+QEV-CHI-0000156,STEP-CHI-0002565,ORD-CHI-000428,defect,Hors-spec pH,72,904.92,QC_Final,Environnement,Retouche,2023-10-03
+QEV-CHI-0000157,STEP-CHI-0002587,ORD-CHI-000432,scrap,Hors-spec pH,3,298.53,Client,Équipement,Mise_au_rebut,2024-03-15
+QEV-CHI-0000158,STEP-CHI-0002589,ORD-CHI-000432,defect,Viscosité NOK,45,1240.47,QC_Final,Équipement,Mise_au_rebut,2023-06-13
+QEV-CHI-0000159,STEP-CHI-0002601,ORD-CHI-000434,defect,Viscosité NOK,93,2645.18,Post-process,Environnement,Retouche,2023-07-27
+QEV-CHI-0000160,STEP-CHI-0002627,ORD-CHI-000438,defect,Particules,194,6389.43,QC_Final,Opérateur,Réanalyse,2023-05-24
+QEV-CHI-0000161,STEP-CHI-0002638,ORD-CHI-000440,scrap,Hors-spec pH,78,3280.66,En-ligne,Environnement,Mise_au_rebut,2023-06-05
+QEV-CHI-0000162,STEP-CHI-0002646,ORD-CHI-000441,scrap,Viscosité NOK,24,1171.02,Client,Paramètre procédé,Mise_au_rebut,2023-02-04
+QEV-CHI-0000163,STEP-CHI-0002653,ORD-CHI-000443,defect,Concentration écart,67,2868.4,En-ligne,Environnement,Mise_au_rebut,2023-07-20
+QEV-CHI-0000164,STEP-CHI-0002668,ORD-CHI-000445,defect,Hors-spec pH,150,4351.99,QC_Final,Paramètre procédé,Retouche,2023-08-14
+QEV-CHI-0000165,STEP-CHI-0002684,ORD-CHI-000448,scrap,Viscosité NOK,39,1476.69,Client,Paramètre procédé,Mise_au_rebut,2023-08-26
+QEV-CHI-0000166,STEP-CHI-0002711,ORD-CHI-000452,defect,Viscosité NOK,212,856.33,Client,Équipement,Mise_au_rebut,2023-12-01
+QEV-CHI-0000167,STEP-CHI-0002711,ORD-CHI-000452,scrap,Concentration écart,67,4383.34,Client,Matière première,Mise_au_rebut,2023-12-01
+QEV-CHI-0000168,STEP-CHI-0002722,ORD-CHI-000454,defect,Particules,106,2412.01,QC_Final,Paramètre procédé,Retouche,2024-04-23
+QEV-CHI-0000169,STEP-CHI-0002772,ORD-CHI-000462,scrap,Particules,40,3718.45,Post-process,Paramètre procédé,Mise_au_rebut,2024-01-20
+QEV-CHI-0000170,STEP-CHI-0002778,ORD-CHI-000463,scrap,Hors-spec pH,36,3452.9,QC_Final,Opérateur,Mise_au_rebut,2023-05-28
+QEV-CHI-0000171,STEP-CHI-0002809,ORD-CHI-000469,defect,Contamination,106,3329.69,Client,Paramètre procédé,Mise_au_rebut,2024-01-26
+QEV-CHI-0000172,STEP-CHI-0002816,ORD-CHI-000470,defect,Contamination,8,175.02,Post-process,Matière première,Retouche,2023-04-27
+QEV-CHI-0000173,STEP-CHI-0002822,ORD-CHI-000471,scrap,Concentration écart,4,177.81,Post-process,Paramètre procédé,Mise_au_rebut,2023-03-30
+QEV-CHI-0000174,STEP-CHI-0002831,ORD-CHI-000472,scrap,Particules,34,2263.6,Client,Matière première,Mise_au_rebut,2023-04-19
+QEV-CHI-0000175,STEP-CHI-0002837,ORD-CHI-000473,scrap,Particules,90,3397.81,QC_Final,Paramètre procédé,Mise_au_rebut,2023-10-09
+QEV-CHI-0000176,STEP-CHI-0002846,ORD-CHI-000475,defect,Contamination,163,2772.89,Client,Environnement,Mise_au_rebut,2024-04-19
+QEV-CHI-0000177,STEP-CHI-0002868,ORD-CHI-000478,defect,Concentration écart,62,2755.54,Post-process,Matière première,Mise_au_rebut,2024-03-23
+QEV-CHI-0000178,STEP-CHI-0002893,ORD-CHI-000483,defect,Concentration écart,61,1706.29,Client,Équipement,Réanalyse,2023-10-16
+QEV-CHI-0000179,STEP-CHI-0002920,ORD-CHI-000487,defect,Contamination,170,455.72,Post-process,Paramètre procédé,Retouche,2023-01-29
+QEV-CHI-0000180,STEP-CHI-0002953,ORD-CHI-000493,defect,Viscosité NOK,37,830.06,En-ligne,Équipement,Dérogation,2023-08-05
+QEV-CHI-0000181,STEP-CHI-0002958,ORD-CHI-000493,defect,Concentration écart,1,14.31,Post-process,Matière première,Dérogation,2023-03-05
+QEV-CHI-0000182,STEP-CHI-0002988,ORD-CHI-000498,defect,Hors-spec pH,139,5513.06,QC_Final,Matière première,Mise_au_rebut,2023-03-07
+QEV-CHI-0000183,STEP-CHI-0003005,ORD-CHI-000501,defect,Concentration écart,2,7.3,Post-process,Équipement,Mise_au_rebut,2023-09-29
+QEV-CHI-0000184,STEP-CHI-0003024,ORD-CHI-000504,defect,Particules,160,5857.9,En-ligne,Équipement,Réanalyse,2024-06-07
+QEV-CHI-0000185,STEP-CHI-0003031,ORD-CHI-000506,scrap,Particules,33,1249.64,QC_Final,Environnement,Mise_au_rebut,2023-02-16
+QEV-CHI-0000186,STEP-CHI-0003039,ORD-CHI-000507,defect,Particules,127,1308.74,QC_Final,Environnement,Retouche,2023-09-20
+QEV-CHI-0000187,STEP-CHI-0003046,ORD-CHI-000508,scrap,Concentration écart,138,8554.65,QC_Final,Opérateur,Mise_au_rebut,2024-02-26
+QEV-CHI-0000188,STEP-CHI-0003091,ORD-CHI-000516,defect,Viscosité NOK,35,475.8,En-ligne,Opérateur,Mise_au_rebut,2023-12-25
+QEV-CHI-0000189,STEP-CHI-0003102,ORD-CHI-000517,defect,Hors-spec pH,132,2255.81,QC_Final,Matière première,Dérogation,2023-06-22
+QEV-CHI-0000190,STEP-CHI-0003115,ORD-CHI-000520,defect,Viscosité NOK,155,3997.44,Post-process,Matière première,Retouche,2023-06-09
+QEV-CHI-0000191,STEP-CHI-0003145,ORD-CHI-000525,defect,Concentration écart,131,1715.93,Post-process,Opérateur,Mise_au_rebut,2024-04-26
+QEV-CHI-0000192,STEP-CHI-0003182,ORD-CHI-000531,defect,Contamination,211,4516.98,En-ligne,Matière première,Mise_au_rebut,2023-06-13
+QEV-CHI-0000193,STEP-CHI-0003194,ORD-CHI-000533,scrap,Contamination,38,2683.43,Post-process,Environnement,Mise_au_rebut,2023-01-24
+QEV-CHI-0000194,STEP-CHI-0003269,ORD-CHI-000545,defect,Concentration écart,87,2047.77,Client,Matière première,Dérogation,2024-03-29
+QEV-CHI-0000195,STEP-CHI-0003272,ORD-CHI-000546,defect,Viscosité NOK,78,1558.03,Post-process,Environnement,Mise_au_rebut,2024-05-02
+QEV-CHI-0000196,STEP-CHI-0003342,ORD-CHI-000557,defect,Particules,31,235.14,En-ligne,Paramètre procédé,Réanalyse,2023-01-31
+QEV-CHI-0000197,STEP-CHI-0003403,ORD-CHI-000568,defect,Contamination,111,4863.69,Client,Opérateur,Réanalyse,2023-05-20
+QEV-CHI-0000198,STEP-CHI-0003430,ORD-CHI-000572,defect,Particules,112,2826.1,Post-process,Opérateur,Dérogation,2023-11-30
+QEV-CHI-0000199,STEP-CHI-0003446,ORD-CHI-000575,defect,Contamination,158,3135.22,En-ligne,Équipement,Mise_au_rebut,2023-05-24
+QEV-CHI-0000200,STEP-CHI-0003476,ORD-CHI-000580,scrap,Concentration écart,46,3676.38,Client,Équipement,Mise_au_rebut,2024-04-19
+QEV-CHI-0000201,STEP-CHI-0003494,ORD-CHI-000583,scrap,Contamination,60,6071.81,Post-process,Environnement,Mise_au_rebut,2023-10-05
+QEV-CHI-0000202,STEP-CHI-0003501,ORD-CHI-000584,defect,Contamination,26,1040.34,Client,Opérateur,Dérogation,2024-02-15
+QEV-CHI-0000203,STEP-CHI-0003513,ORD-CHI-000586,defect,Particules,40,886.82,Client,Opérateur,Dérogation,2024-02-15
+QEV-CHI-0000204,STEP-CHI-0003562,ORD-CHI-000594,scrap,Viscosité NOK,83,3458.64,Client,Environnement,Mise_au_rebut,2023-11-05
+QEV-CHI-0000205,STEP-CHI-0003580,ORD-CHI-000597,defect,Hors-spec pH,194,5852.05,QC_Final,Opérateur,Dérogation,2023-04-03
+QEV-CHI-0000206,STEP-CHI-0003619,ORD-CHI-000604,defect,Concentration écart,81,1687.77,Client,Équipement,Réanalyse,2023-05-17
+QEV-CHI-0000207,STEP-CHI-0003622,ORD-CHI-000604,defect,Viscosité NOK,68,2355.31,En-ligne,Opérateur,Retouche,2023-11-24
+QEV-CHI-0000208,STEP-CHI-0003628,ORD-CHI-000605,scrap,Hors-spec pH,22,1689.5,Post-process,Matière première,Mise_au_rebut,2024-06-08
+QEV-CHI-0000209,STEP-CHI-0003638,ORD-CHI-000607,defect,Viscosité NOK,78,2593.59,Client,Équipement,Dérogation,2023-02-17
+QEV-CHI-0000210,STEP-CHI-0003654,ORD-CHI-000609,scrap,Hors-spec pH,41,3214.65,En-ligne,Environnement,Mise_au_rebut,2024-01-03
+QEV-CHI-0000211,STEP-CHI-0003655,ORD-CHI-000610,defect,Contamination,39,978.42,En-ligne,Paramètre procédé,Réanalyse,2023-12-20
+QEV-CHI-0000212,STEP-CHI-0003658,ORD-CHI-000610,defect,Viscosité NOK,53,251.37,En-ligne,Équipement,Mise_au_rebut,2024-03-16
+QEV-CHI-0000213,STEP-CHI-0003691,ORD-CHI-000616,defect,Particules,92,3959.41,QC_Final,Opérateur,Mise_au_rebut,2023-12-08
+QEV-CHI-0000214,STEP-CHI-0003698,ORD-CHI-000617,defect,Contamination,50,706.5,Client,Paramètre procédé,Dérogation,2024-04-24
+QEV-CHI-0000215,STEP-CHI-0003705,ORD-CHI-000618,defect,Particules,60,2321.11,Client,Environnement,Réanalyse,2023-09-05
+QEV-CHI-0000216,STEP-CHI-0003710,ORD-CHI-000619,defect,Contamination,124,2790.61,Post-process,Équipement,Réanalyse,2023-07-15
+QEV-CHI-0000217,STEP-CHI-0003720,ORD-CHI-000620,defect,Viscosité NOK,91,1648.09,Post-process,Paramètre procédé,Dérogation,2024-03-28
+QEV-CHI-0000218,STEP-CHI-0003722,ORD-CHI-000621,defect,Hors-spec pH,146,4212.81,En-ligne,Opérateur,Réanalyse,2023-04-04
+QEV-CHI-0000219,STEP-CHI-0003757,ORD-CHI-000627,defect,Viscosité NOK,68,1558.21,En-ligne,Équipement,Dérogation,2023-04-11
+QEV-CHI-0000220,STEP-CHI-0003790,ORD-CHI-000632,scrap,Concentration écart,86,8798.87,En-ligne,Matière première,Mise_au_rebut,2023-02-01
+QEV-CHI-0000221,STEP-CHI-0003798,ORD-CHI-000633,scrap,Hors-spec pH,36,1009.85,En-ligne,Matière première,Mise_au_rebut,2023-02-23
+QEV-CHI-0000222,STEP-CHI-0003803,ORD-CHI-000634,defect,Hors-spec pH,195,1980.38,Post-process,Matière première,Retouche,2024-05-14
+QEV-CHI-0000223,STEP-CHI-0003931,ORD-CHI-000656,defect,Particules,67,897.89,Post-process,Environnement,Réanalyse,2023-06-03
+QEV-CHI-0000224,STEP-CHI-0003943,ORD-CHI-000658,defect,Hors-spec pH,83,1923.17,En-ligne,Paramètre procédé,Mise_au_rebut,2023-12-02
+QEV-CHI-0000225,STEP-CHI-0003944,ORD-CHI-000658,scrap,Concentration écart,68,2483.89,QC_Final,Matière première,Mise_au_rebut,2023-08-12
+QEV-CHI-0000226,STEP-CHI-0003955,ORD-CHI-000660,defect,Contamination,196,3052.17,Post-process,Matière première,Dérogation,2023-09-17
+QEV-CHI-0000227,STEP-CHI-0003960,ORD-CHI-000660,defect,Concentration écart,91,3600.01,Post-process,Matière première,Mise_au_rebut,2023-10-29
+QEV-CHI-0000228,STEP-CHI-0003970,ORD-CHI-000662,defect,Concentration écart,178,6815.45,QC_Final,Paramètre procédé,Réanalyse,2024-02-02
+QEV-CHI-0000229,STEP-CHI-0004012,ORD-CHI-000669,scrap,Contamination,112,8168.4,Post-process,Équipement,Mise_au_rebut,2023-03-22
+QEV-CHI-0000230,STEP-CHI-0004043,ORD-CHI-000674,scrap,Particules,78,2860.57,Client,Environnement,Mise_au_rebut,2023-04-06
+QEV-CHI-0000231,STEP-CHI-0004079,ORD-CHI-000680,defect,Particules,77,1373.98,Post-process,Paramètre procédé,Retouche,2024-06-17
+QEV-CHI-0000232,STEP-CHI-0004083,ORD-CHI-000681,defect,Particules,102,272.93,En-ligne,Équipement,Retouche,2023-09-22
+QEV-CHI-0000233,STEP-CHI-0004098,ORD-CHI-000683,defect,Hors-spec pH,103,2140.27,QC_Final,Opérateur,Retouche,2023-03-17
+QEV-CHI-0000234,STEP-CHI-0004108,ORD-CHI-000685,scrap,Viscosité NOK,49,4243.44,QC_Final,Environnement,Mise_au_rebut,2023-10-17
+QEV-CHI-0000235,STEP-CHI-0004152,ORD-CHI-000692,defect,Contamination,31,629.55,Post-process,Paramètre procédé,Dérogation,2023-01-14
+QEV-CHI-0000236,STEP-CHI-0004180,ORD-CHI-000697,defect,Concentration écart,84,341.71,Client,Équipement,Réanalyse,2024-02-05
+QEV-CHI-0000237,STEP-CHI-0004189,ORD-CHI-000699,defect,Concentration écart,56,1087.83,En-ligne,Environnement,Retouche,2023-03-27
+QEV-CHI-0000238,STEP-CHI-0004191,ORD-CHI-000699,defect,Concentration écart,32,176.06,Client,Environnement,Mise_au_rebut,2023-06-12
+QEV-CHI-0000239,STEP-CHI-0004193,ORD-CHI-000699,defect,Viscosité NOK,78,3226.13,Client,Équipement,Réanalyse,2023-01-12
+QEV-CHI-0000240,STEP-CHI-0004194,ORD-CHI-000699,defect,Particules,55,1794.23,Post-process,Équipement,Mise_au_rebut,2023-12-09
+QEV-CHI-0000241,STEP-CHI-0004208,ORD-CHI-000702,scrap,Hors-spec pH,64,4997.49,Post-process,Opérateur,Mise_au_rebut,2023-02-23
+QEV-CHI-0000242,STEP-CHI-0004214,ORD-CHI-000703,defect,Contamination,47,413.56,QC_Final,Matière première,Réanalyse,2024-02-07
+QEV-CHI-0000243,STEP-CHI-0004262,ORD-CHI-000711,defect,Contamination,81,462.5,En-ligne,Paramètre procédé,Mise_au_rebut,2024-06-18
+QEV-CHI-0000244,STEP-CHI-0004295,ORD-CHI-000716,defect,Hors-spec pH,43,533.39,En-ligne,Environnement,Réanalyse,2023-04-29
+QEV-CHI-0000245,STEP-CHI-0004298,ORD-CHI-000717,scrap,Particules,2,121.37,Post-process,Environnement,Mise_au_rebut,2024-03-19
+QEV-CHI-0000246,STEP-CHI-0004320,ORD-CHI-000720,defect,Concentration écart,234,4343.51,Client,Équipement,Retouche,2023-10-21
+QEV-CHI-0000247,STEP-CHI-0004348,ORD-CHI-000725,scrap,Viscosité NOK,62,1352.31,En-ligne,Opérateur,Mise_au_rebut,2023-10-15
+QEV-CHI-0000248,STEP-CHI-0004366,ORD-CHI-000728,defect,Hors-spec pH,234,7013.6,Post-process,Paramètre procédé,Retouche,2024-04-04
+QEV-CHI-0000249,STEP-CHI-0004367,ORD-CHI-000728,scrap,Viscosité NOK,41,907.24,Client,Paramètre procédé,Mise_au_rebut,2023-05-06
+QEV-CHI-0000250,STEP-CHI-0004391,ORD-CHI-000732,defect,Hors-spec pH,184,2407.81,En-ligne,Matière première,Retouche,2023-01-27
+QEV-CHI-0000251,STEP-CHI-0004399,ORD-CHI-000734,defect,Particules,171,3516.93,Post-process,Matière première,Retouche,2023-01-09
+QEV-CHI-0000252,STEP-CHI-0004407,ORD-CHI-000735,defect,Viscosité NOK,121,4873.73,Post-process,Opérateur,Retouche,2023-02-10
+QEV-CHI-0000253,STEP-CHI-0004411,ORD-CHI-000736,defect,Concentration écart,72,437.26,Client,Environnement,Retouche,2023-01-21
+QEV-CHI-0000254,STEP-CHI-0004422,ORD-CHI-000737,defect,Hors-spec pH,96,3840.95,QC_Final,Paramètre procédé,Dérogation,2023-05-03
+QEV-CHI-0000255,STEP-CHI-0004435,ORD-CHI-000740,defect,Contamination,33,900.22,En-ligne,Paramètre procédé,Réanalyse,2023-08-27
+QEV-CHI-0000256,STEP-CHI-0004468,ORD-CHI-000745,defect,Hors-spec pH,262,3157.15,Post-process,Équipement,Retouche,2024-02-17
+QEV-CHI-0000257,STEP-CHI-0004475,ORD-CHI-000746,defect,Hors-spec pH,75,2019.24,Client,Environnement,Mise_au_rebut,2023-07-02
+QEV-CHI-0000258,STEP-CHI-0004477,ORD-CHI-000747,scrap,Concentration écart,84,2061.94,Client,Matière première,Mise_au_rebut,2024-06-15
+QEV-CHI-0000259,STEP-CHI-0004490,ORD-CHI-000749,defect,Particules,53,2267.9,Client,Équipement,Retouche,2024-05-21
+QEV-CHI-0000260,STEP-CHI-0004496,ORD-CHI-000750,defect,Concentration écart,25,881.5,En-ligne,Environnement,Mise_au_rebut,2024-05-06
+QEV-CHI-0000261,STEP-CHI-0004502,ORD-CHI-000751,scrap,Hors-spec pH,35,2242.41,QC_Final,Environnement,Mise_au_rebut,2024-01-27
+QEV-CHI-0000262,STEP-CHI-0004513,ORD-CHI-000753,defect,Contamination,41,995.89,Client,Environnement,Mise_au_rebut,2023-01-31
+QEV-CHI-0000263,STEP-CHI-0004536,ORD-CHI-000756,defect,Contamination,140,5817.52,QC_Final,Équipement,Réanalyse,2023-02-10
+QEV-CHI-0000264,STEP-CHI-0004565,ORD-CHI-000761,defect,Contamination,70,1644.71,Client,Opérateur,Réanalyse,2023-05-05
+QEV-CHI-0000265,STEP-CHI-0004568,ORD-CHI-000762,defect,Particules,13,190.18,En-ligne,Opérateur,Mise_au_rebut,2024-01-26
+QEV-CHI-0000266,STEP-CHI-0004575,ORD-CHI-000763,scrap,Contamination,51,1178.07,Post-process,Paramètre procédé,Mise_au_rebut,2023-10-20
+QEV-CHI-0000267,STEP-CHI-0004577,ORD-CHI-000763,scrap,Viscosité NOK,21,1053.49,En-ligne,Environnement,Mise_au_rebut,2023-06-03
+QEV-CHI-0000268,STEP-CHI-0004594,ORD-CHI-000766,defect,Particules,22,294.02,En-ligne,Opérateur,Réanalyse,2023-08-09
+QEV-CHI-0000269,STEP-CHI-0004613,ORD-CHI-000769,defect,Contamination,23,909.61,Post-process,Équipement,Dérogation,2024-02-27
+QEV-CHI-0000270,STEP-CHI-0004631,ORD-CHI-000772,defect,Contamination,22,908.93,En-ligne,Environnement,Retouche,2024-03-10
+QEV-CHI-0000271,STEP-CHI-0004644,ORD-CHI-000774,defect,Contamination,97,3635.26,Client,Matière première,Retouche,2024-01-04
+QEV-CHI-0000272,STEP-CHI-0004651,ORD-CHI-000776,defect,Hors-spec pH,132,2404.96,QC_Final,Équipement,Mise_au_rebut,2023-05-28
+QEV-CHI-0000273,STEP-CHI-0004656,ORD-CHI-000776,defect,Contamination,150,2257.97,Client,Opérateur,Retouche,2024-04-02
+QEV-CHI-0000274,STEP-CHI-0004678,ORD-CHI-000780,defect,Contamination,157,507.48,QC_Final,Équipement,Dérogation,2023-04-08
+QEV-CHI-0000275,STEP-CHI-0004683,ORD-CHI-000781,defect,Concentration écart,234,6202.28,Client,Matière première,Dérogation,2023-08-30
+QEV-CHI-0000276,STEP-CHI-0004683,ORD-CHI-000781,scrap,Concentration écart,60,2822.65,Post-process,Matière première,Mise_au_rebut,2023-08-30
+QEV-CHI-0000277,STEP-CHI-0004698,ORD-CHI-000783,defect,Viscosité NOK,135,4438.89,Client,Paramètre procédé,Réanalyse,2023-08-14
+QEV-CHI-0000278,STEP-CHI-0004703,ORD-CHI-000784,scrap,Contamination,16,1369.32,En-ligne,Opérateur,Mise_au_rebut,2023-08-14
+QEV-CHI-0000279,STEP-CHI-0004718,ORD-CHI-000787,defect,Viscosité NOK,52,1165.99,Post-process,Paramètre procédé,Mise_au_rebut,2023-10-07
+QEV-CHI-0000280,STEP-CHI-0004733,ORD-CHI-000789,defect,Contamination,90,1770.85,Post-process,Matière première,Réanalyse,2024-03-10
+QEV-CHI-0000281,STEP-CHI-0004751,ORD-CHI-000792,scrap,Particules,16,280.19,En-ligne,Matière première,Mise_au_rebut,2024-02-24
+QEV-CHI-0000282,STEP-CHI-0004759,ORD-CHI-000794,scrap,Hors-spec pH,42,4073.81,QC_Final,Opérateur,Mise_au_rebut,2023-10-22
+QEV-CHI-0000283,STEP-CHI-0004767,ORD-CHI-000795,defect,Contamination,113,1391.48,QC_Final,Environnement,Dérogation,2023-03-02
+QEV-CHI-0000284,STEP-CHI-0004814,ORD-CHI-000803,defect,Particules,13,486.93,Post-process,Paramètre procédé,Mise_au_rebut,2023-06-27
+QEV-CHI-0000285,STEP-CHI-0004832,ORD-CHI-000806,defect,Contamination,139,792.48,En-ligne,Opérateur,Retouche,2023-05-19
+QEV-CHI-0000286,STEP-CHI-0004852,ORD-CHI-000809,defect,Hors-spec pH,40,475.73,Client,Opérateur,Mise_au_rebut,2023-02-14
+QEV-CHI-0000287,STEP-CHI-0004870,ORD-CHI-000812,defect,Concentration écart,132,1052.71,QC_Final,Paramètre procédé,Mise_au_rebut,2023-12-09

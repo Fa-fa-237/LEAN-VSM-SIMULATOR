@@ -1,0 +1,684 @@
+event_id,step_id,order_id,event_type,defect_category,qty_affected,cost_impact_eur,detection_stage,root_cause_code,corrective_action,event_date
+QEV-FMC-0000001,STEP-FMC-0000082,ORD-FMC-000009,defect,Couleur hors-spec,26,200.9,QC_Final,Étalonnage,Réanalyse,2023-02-17
+QEV-FMC-0000002,STEP-FMC-0000103,ORD-FMC-000011,scrap,Étiquette NOK,8,146.6,Client,Réglage machine,Mise_au_rebut,2023-06-15
+QEV-FMC-0000003,STEP-FMC-0000181,ORD-FMC-000019,defect,Sous-remplissage,6,167.57,Client,Étalonnage,Réanalyse,2023-10-19
+QEV-FMC-0000004,STEP-FMC-0000242,ORD-FMC-000025,defect,Sur-remplissage,29,644.11,QC_Final,Réglage machine,Dérogation,2023-08-29
+QEV-FMC-0000005,STEP-FMC-0000271,ORD-FMC-000028,scrap,Couleur hors-spec,6,220.12,QC_Final,Matière première,Mise_au_rebut,2023-06-27
+QEV-FMC-0000006,STEP-FMC-0000290,ORD-FMC-000029,defect,Étiquette NOK,9,368.62,QC_Final,Matière première,Réanalyse,2023-09-21
+QEV-FMC-0000007,STEP-FMC-0000428,ORD-FMC-000043,defect,Sur-remplissage,15,142.58,QC_Final,Humidité,Mise_au_rebut,2023-08-27
+QEV-FMC-0000008,STEP-FMC-0000494,ORD-FMC-000050,defect,Couleur hors-spec,9,189.36,En-ligne,Étalonnage,Dérogation,2023-05-06
+QEV-FMC-0000009,STEP-FMC-0000535,ORD-FMC-000054,defect,Couleur hors-spec,1,7.43,QC_Final,Humidité,Réanalyse,2023-04-10
+QEV-FMC-0000010,STEP-FMC-0000570,ORD-FMC-000057,defect,Couleur hors-spec,6,267.71,QC_Final,Humidité,Réanalyse,2023-08-30
+QEV-FMC-0000011,STEP-FMC-0000577,ORD-FMC-000058,scrap,Sur-remplissage,4,364.07,Post-process,Matière première,Mise_au_rebut,2023-10-31
+QEV-FMC-0000012,STEP-FMC-0000634,ORD-FMC-000064,defect,Fuite bouchon,13,292.27,En-ligne,Matière première,Mise_au_rebut,2023-04-04
+QEV-FMC-0000013,STEP-FMC-0000638,ORD-FMC-000064,scrap,Sous-remplissage,6,374.75,QC_Final,Matière première,Mise_au_rebut,2023-10-27
+QEV-FMC-0000014,STEP-FMC-0000680,ORD-FMC-000068,defect,Étiquette NOK,12,36.76,QC_Final,Réglage machine,Dérogation,2023-06-03
+QEV-FMC-0000015,STEP-FMC-0000689,ORD-FMC-000069,scrap,Sous-remplissage,5,377.88,Client,Humidité,Mise_au_rebut,2023-08-03
+QEV-FMC-0000016,STEP-FMC-0000715,ORD-FMC-000072,defect,Sous-remplissage,11,171.69,En-ligne,Usure outillage,Dérogation,2023-04-22
+QEV-FMC-0000017,STEP-FMC-0000725,ORD-FMC-000073,defect,Fuite bouchon,1,12.23,Post-process,Matière première,Retouche,2023-02-12
+QEV-FMC-0000018,STEP-FMC-0000779,ORD-FMC-000078,defect,Couleur hors-spec,12,249.19,Post-process,Réglage machine,Réanalyse,2023-01-21
+QEV-FMC-0000019,STEP-FMC-0000789,ORD-FMC-000079,defect,Étiquette NOK,10,63.58,Post-process,Matière première,Mise_au_rebut,2023-03-06
+QEV-FMC-0000020,STEP-FMC-0000837,ORD-FMC-000084,defect,Fuite bouchon,18,677.31,Client,Matière première,Réanalyse,2023-10-28
+QEV-FMC-0000021,STEP-FMC-0000878,ORD-FMC-000088,defect,Fuite bouchon,8,298.38,QC_Final,Humidité,Retouche,2023-10-15
+QEV-FMC-0000022,STEP-FMC-0000959,ORD-FMC-000096,defect,Fuite bouchon,12,479.37,En-ligne,Réglage machine,Mise_au_rebut,2023-12-16
+QEV-FMC-0000023,STEP-FMC-0001034,ORD-FMC-000104,defect,Sous-remplissage,4,142.23,Client,Matière première,Mise_au_rebut,2023-05-05
+QEV-FMC-0000024,STEP-FMC-0001039,ORD-FMC-000104,scrap,Fuite bouchon,4,175.69,En-ligne,Réglage machine,Mise_au_rebut,2023-05-19
+QEV-FMC-0000025,STEP-FMC-0001155,ORD-FMC-000116,defect,Étiquette NOK,27,664.09,Post-process,Matière première,Mise_au_rebut,2023-04-25
+QEV-FMC-0000026,STEP-FMC-0001177,ORD-FMC-000118,defect,Étiquette NOK,15,263.33,Post-process,Usure outillage,Retouche,2023-01-30
+QEV-FMC-0000027,STEP-FMC-0001303,ORD-FMC-000131,defect,Sur-remplissage,27,107.37,En-ligne,Matière première,Retouche,2023-11-29
+QEV-FMC-0000028,STEP-FMC-0001316,ORD-FMC-000132,defect,Sur-remplissage,20,675.63,Post-process,Matière première,Retouche,2023-09-12
+QEV-FMC-0000029,STEP-FMC-0001321,ORD-FMC-000133,defect,Sous-remplissage,9,42.36,Client,Humidité,Dérogation,2023-11-04
+QEV-FMC-0000030,STEP-FMC-0001352,ORD-FMC-000136,scrap,Fuite bouchon,13,768.57,QC_Final,Humidité,Mise_au_rebut,2023-10-31
+QEV-FMC-0000031,STEP-FMC-0001388,ORD-FMC-000139,defect,Sous-remplissage,33,1099.2,En-ligne,Réglage machine,Réanalyse,2023-11-18
+QEV-FMC-0000032,STEP-FMC-0001410,ORD-FMC-000141,defect,Fuite bouchon,3,41.18,QC_Final,Étalonnage,Retouche,2023-10-19
+QEV-FMC-0000033,STEP-FMC-0001424,ORD-FMC-000143,defect,Étiquette NOK,11,84.62,En-ligne,Humidité,Dérogation,2023-11-09
+QEV-FMC-0000034,STEP-FMC-0001437,ORD-FMC-000144,defect,Étiquette NOK,15,87.64,QC_Final,Matière première,Mise_au_rebut,2023-09-08
+QEV-FMC-0000035,STEP-FMC-0001455,ORD-FMC-000146,scrap,Sur-remplissage,2,39.09,QC_Final,Réglage machine,Mise_au_rebut,2023-06-12
+QEV-FMC-0000036,STEP-FMC-0001543,ORD-FMC-000155,defect,Fuite bouchon,20,565.19,QC_Final,Humidité,Dérogation,2023-12-06
+QEV-FMC-0000037,STEP-FMC-0001552,ORD-FMC-000156,scrap,Étiquette NOK,2,107.39,Client,Usure outillage,Mise_au_rebut,2023-11-12
+QEV-FMC-0000038,STEP-FMC-0001565,ORD-FMC-000157,scrap,Sur-remplissage,9,894.91,En-ligne,Matière première,Mise_au_rebut,2023-02-08
+QEV-FMC-0000039,STEP-FMC-0001573,ORD-FMC-000158,defect,Sur-remplissage,1,14.88,Client,Étalonnage,Réanalyse,2023-10-09
+QEV-FMC-0000040,STEP-FMC-0001613,ORD-FMC-000162,defect,Sur-remplissage,27,784.57,Client,Réglage machine,Réanalyse,2023-05-28
+QEV-FMC-0000041,STEP-FMC-0001662,ORD-FMC-000167,defect,Sous-remplissage,3,98.03,QC_Final,Réglage machine,Dérogation,2023-10-18
+QEV-FMC-0000042,STEP-FMC-0001678,ORD-FMC-000168,scrap,Sous-remplissage,1,100.5,En-ligne,Usure outillage,Mise_au_rebut,2023-01-23
+QEV-FMC-0000043,STEP-FMC-0001689,ORD-FMC-000169,defect,Sur-remplissage,24,929.55,QC_Final,Usure outillage,Réanalyse,2023-04-27
+QEV-FMC-0000044,STEP-FMC-0001695,ORD-FMC-000170,defect,Fuite bouchon,8,54.99,Client,Étalonnage,Retouche,2023-02-17
+QEV-FMC-0000045,STEP-FMC-0001720,ORD-FMC-000172,defect,Sous-remplissage,30,1129.46,En-ligne,Étalonnage,Dérogation,2023-12-05
+QEV-FMC-0000046,STEP-FMC-0001750,ORD-FMC-000175,defect,Sur-remplissage,21,107.14,Post-process,Étalonnage,Mise_au_rebut,2023-05-05
+QEV-FMC-0000047,STEP-FMC-0001768,ORD-FMC-000177,defect,Couleur hors-spec,20,712.11,Client,Usure outillage,Retouche,2023-06-20
+QEV-FMC-0000048,STEP-FMC-0001781,ORD-FMC-000179,defect,Couleur hors-spec,10,409.73,En-ligne,Matière première,Retouche,2023-03-18
+QEV-FMC-0000049,STEP-FMC-0001817,ORD-FMC-000182,scrap,Fuite bouchon,3,270.33,QC_Final,Humidité,Mise_au_rebut,2023-08-18
+QEV-FMC-0000050,STEP-FMC-0001852,ORD-FMC-000186,defect,Fuite bouchon,9,210.26,Client,Étalonnage,Réanalyse,2023-01-19
+QEV-FMC-0000051,STEP-FMC-0001893,ORD-FMC-000190,scrap,Sous-remplissage,3,287.3,QC_Final,Matière première,Mise_au_rebut,2023-05-25
+QEV-FMC-0000052,STEP-FMC-0001938,ORD-FMC-000194,scrap,Couleur hors-spec,9,521.18,Client,Étalonnage,Mise_au_rebut,2023-04-01
+QEV-FMC-0000053,STEP-FMC-0001946,ORD-FMC-000195,defect,Sur-remplissage,14,355.48,En-ligne,Matière première,Retouche,2023-07-13
+QEV-FMC-0000054,STEP-FMC-0001960,ORD-FMC-000196,defect,Sur-remplissage,13,234.49,En-ligne,Matière première,Dérogation,2023-04-04
+QEV-FMC-0000055,STEP-FMC-0002022,ORD-FMC-000203,defect,Couleur hors-spec,19,450.71,Post-process,Réglage machine,Dérogation,2023-04-25
+QEV-FMC-0000056,STEP-FMC-0002088,ORD-FMC-000209,defect,Fuite bouchon,12,468.96,Client,Humidité,Dérogation,2023-08-06
+QEV-FMC-0000057,STEP-FMC-0002103,ORD-FMC-000211,defect,Étiquette NOK,19,82.19,Client,Matière première,Dérogation,2023-04-09
+QEV-FMC-0000058,STEP-FMC-0002106,ORD-FMC-000211,defect,Sur-remplissage,11,396.91,QC_Final,Étalonnage,Retouche,2023-03-29
+QEV-FMC-0000059,STEP-FMC-0002106,ORD-FMC-000211,scrap,Étiquette NOK,3,294.66,En-ligne,Usure outillage,Mise_au_rebut,2023-03-29
+QEV-FMC-0000060,STEP-FMC-0002121,ORD-FMC-000213,defect,Étiquette NOK,10,63.29,QC_Final,Humidité,Réanalyse,2023-11-23
+QEV-FMC-0000061,STEP-FMC-0002141,ORD-FMC-000215,defect,Sur-remplissage,2,68.41,Post-process,Réglage machine,Dérogation,2023-09-19
+QEV-FMC-0000062,STEP-FMC-0002194,ORD-FMC-000220,defect,Sur-remplissage,21,441.3,Post-process,Réglage machine,Dérogation,2023-07-15
+QEV-FMC-0000063,STEP-FMC-0002219,ORD-FMC-000222,defect,Couleur hors-spec,9,31.96,QC_Final,Matière première,Retouche,2023-03-23
+QEV-FMC-0000064,STEP-FMC-0002222,ORD-FMC-000223,defect,Étiquette NOK,18,512.91,Client,Étalonnage,Dérogation,2023-02-12
+QEV-FMC-0000065,STEP-FMC-0002277,ORD-FMC-000228,scrap,Couleur hors-spec,1,46.48,QC_Final,Usure outillage,Mise_au_rebut,2023-09-13
+QEV-FMC-0000066,STEP-FMC-0002307,ORD-FMC-000231,defect,Sous-remplissage,4,109.96,QC_Final,Matière première,Dérogation,2023-07-09
+QEV-FMC-0000067,STEP-FMC-0002320,ORD-FMC-000232,defect,Fuite bouchon,19,593.51,Client,Matière première,Retouche,2023-08-01
+QEV-FMC-0000068,STEP-FMC-0002322,ORD-FMC-000233,defect,Étiquette NOK,9,88.94,Post-process,Étalonnage,Réanalyse,2023-10-20
+QEV-FMC-0000069,STEP-FMC-0002326,ORD-FMC-000233,defect,Fuite bouchon,14,538.08,QC_Final,Usure outillage,Réanalyse,2023-08-15
+QEV-FMC-0000070,STEP-FMC-0002356,ORD-FMC-000236,defect,Sous-remplissage,20,301.26,Client,Étalonnage,Réanalyse,2023-05-22
+QEV-FMC-0000071,STEP-FMC-0002368,ORD-FMC-000237,defect,Couleur hors-spec,8,281.63,En-ligne,Étalonnage,Retouche,2023-11-18
+QEV-FMC-0000072,STEP-FMC-0002449,ORD-FMC-000245,defect,Étiquette NOK,8,117.03,Post-process,Humidité,Mise_au_rebut,2023-02-21
+QEV-FMC-0000073,STEP-FMC-0002455,ORD-FMC-000246,defect,Sous-remplissage,25,426.91,Post-process,Usure outillage,Mise_au_rebut,2023-10-06
+QEV-FMC-0000074,STEP-FMC-0002470,ORD-FMC-000247,defect,Couleur hors-spec,15,441.55,Post-process,Étalonnage,Dérogation,2023-10-09
+QEV-FMC-0000075,STEP-FMC-0002477,ORD-FMC-000248,defect,Sur-remplissage,17,651.55,QC_Final,Étalonnage,Mise_au_rebut,2023-03-08
+QEV-FMC-0000076,STEP-FMC-0002506,ORD-FMC-000251,defect,Couleur hors-spec,4,172.61,Post-process,Humidité,Réanalyse,2023-01-31
+QEV-FMC-0000077,STEP-FMC-0002515,ORD-FMC-000252,defect,Couleur hors-spec,4,84.28,QC_Final,Réglage machine,Réanalyse,2023-12-22
+QEV-FMC-0000078,STEP-FMC-0002563,ORD-FMC-000257,defect,Sur-remplissage,12,430.5,Client,Humidité,Retouche,2023-06-28
+QEV-FMC-0000079,STEP-FMC-0002577,ORD-FMC-000258,defect,Couleur hors-spec,12,368.58,En-ligne,Matière première,Dérogation,2023-01-21
+QEV-FMC-0000080,STEP-FMC-0002580,ORD-FMC-000258,scrap,Fuite bouchon,2,23.94,Post-process,Étalonnage,Mise_au_rebut,2023-04-03
+QEV-FMC-0000081,STEP-FMC-0002581,ORD-FMC-000259,scrap,Couleur hors-spec,3,205.78,Client,Étalonnage,Mise_au_rebut,2023-11-30
+QEV-FMC-0000082,STEP-FMC-0002719,ORD-FMC-000272,defect,Couleur hors-spec,3,128.33,Client,Étalonnage,Retouche,2023-08-03
+QEV-FMC-0000083,STEP-FMC-0002777,ORD-FMC-000278,defect,Couleur hors-spec,13,578.67,En-ligne,Réglage machine,Mise_au_rebut,2023-02-26
+QEV-FMC-0000084,STEP-FMC-0002798,ORD-FMC-000280,defect,Sous-remplissage,16,616.31,Client,Usure outillage,Dérogation,2023-10-24
+QEV-FMC-0000085,STEP-FMC-0002891,ORD-FMC-000290,scrap,Sous-remplissage,10,981.22,Client,Matière première,Mise_au_rebut,2023-03-20
+QEV-FMC-0000086,STEP-FMC-0002906,ORD-FMC-000291,defect,Étiquette NOK,37,881.46,En-ligne,Étalonnage,Réanalyse,2023-11-15
+QEV-FMC-0000087,STEP-FMC-0002917,ORD-FMC-000292,scrap,Couleur hors-spec,8,938.13,QC_Final,Étalonnage,Mise_au_rebut,2023-05-28
+QEV-FMC-0000088,STEP-FMC-0002920,ORD-FMC-000292,scrap,Sur-remplissage,5,293.38,QC_Final,Matière première,Mise_au_rebut,2023-09-07
+QEV-FMC-0000089,STEP-FMC-0002943,ORD-FMC-000295,defect,Étiquette NOK,12,423.97,Client,Réglage machine,Réanalyse,2023-07-17
+QEV-FMC-0000090,STEP-FMC-0002969,ORD-FMC-000297,scrap,Fuite bouchon,3,343.56,Client,Étalonnage,Mise_au_rebut,2023-07-10
+QEV-FMC-0000091,STEP-FMC-0003058,ORD-FMC-000306,scrap,Fuite bouchon,6,227.5,Post-process,Réglage machine,Mise_au_rebut,2023-05-19
+QEV-FMC-0000092,STEP-FMC-0003124,ORD-FMC-000313,defect,Couleur hors-spec,22,592.97,Client,Étalonnage,Mise_au_rebut,2023-08-05
+QEV-FMC-0000093,STEP-FMC-0003163,ORD-FMC-000317,defect,Sous-remplissage,24,964.1,En-ligne,Usure outillage,Retouche,2023-08-25
+QEV-FMC-0000094,STEP-FMC-0003186,ORD-FMC-000319,defect,Sous-remplissage,27,921.4,Client,Étalonnage,Dérogation,2023-06-09
+QEV-FMC-0000095,STEP-FMC-0003305,ORD-FMC-000331,scrap,Étiquette NOK,10,887.71,En-ligne,Réglage machine,Mise_au_rebut,2023-09-05
+QEV-FMC-0000096,STEP-FMC-0003345,ORD-FMC-000335,defect,Fuite bouchon,18,287.54,En-ligne,Humidité,Mise_au_rebut,2023-03-31
+QEV-FMC-0000097,STEP-FMC-0003402,ORD-FMC-000341,scrap,Sur-remplissage,10,1182.74,Client,Humidité,Mise_au_rebut,2023-11-10
+QEV-FMC-0000098,STEP-FMC-0003462,ORD-FMC-000347,defect,Étiquette NOK,14,449.75,Client,Réglage machine,Mise_au_rebut,2023-10-27
+QEV-FMC-0000099,STEP-FMC-0003476,ORD-FMC-000348,scrap,Sur-remplissage,8,83.18,Post-process,Usure outillage,Mise_au_rebut,2023-06-26
+QEV-FMC-0000100,STEP-FMC-0003491,ORD-FMC-000350,scrap,Sur-remplissage,11,966.92,Client,Humidité,Mise_au_rebut,2023-12-09
+QEV-FMC-0000101,STEP-FMC-0003555,ORD-FMC-000356,defect,Couleur hors-spec,31,172.94,QC_Final,Usure outillage,Réanalyse,2023-09-18
+QEV-FMC-0000102,STEP-FMC-0003594,ORD-FMC-000360,scrap,Sur-remplissage,6,164.17,En-ligne,Réglage machine,Mise_au_rebut,2023-04-29
+QEV-FMC-0000103,STEP-FMC-0003716,ORD-FMC-000372,defect,Étiquette NOK,6,158.36,En-ligne,Étalonnage,Dérogation,2023-06-23
+QEV-FMC-0000104,STEP-FMC-0003720,ORD-FMC-000372,defect,Sur-remplissage,2,57.39,QC_Final,Usure outillage,Dérogation,2023-08-19
+QEV-FMC-0000105,STEP-FMC-0003735,ORD-FMC-000374,defect,Fuite bouchon,19,701.63,En-ligne,Étalonnage,Retouche,2023-11-22
+QEV-FMC-0000106,STEP-FMC-0003765,ORD-FMC-000377,defect,Couleur hors-spec,30,235.88,QC_Final,Matière première,Mise_au_rebut,2023-02-24
+QEV-FMC-0000107,STEP-FMC-0003811,ORD-FMC-000382,defect,Couleur hors-spec,16,600.88,Client,Matière première,Retouche,2023-04-10
+QEV-FMC-0000108,STEP-FMC-0003856,ORD-FMC-000386,defect,Étiquette NOK,27,86.44,Client,Usure outillage,Réanalyse,2023-01-31
+QEV-FMC-0000109,STEP-FMC-0003876,ORD-FMC-000388,defect,Couleur hors-spec,9,231.17,QC_Final,Matière première,Retouche,2023-03-11
+QEV-FMC-0000110,STEP-FMC-0003906,ORD-FMC-000391,defect,Sur-remplissage,5,205.35,En-ligne,Matière première,Retouche,2023-09-15
+QEV-FMC-0000111,STEP-FMC-0003925,ORD-FMC-000393,defect,Sous-remplissage,17,86.18,QC_Final,Étalonnage,Dérogation,2023-11-25
+QEV-FMC-0000112,STEP-FMC-0003989,ORD-FMC-000399,defect,Sur-remplissage,9,279.49,En-ligne,Humidité,Dérogation,2023-10-26
+QEV-FMC-0000113,STEP-FMC-0003996,ORD-FMC-000400,defect,Couleur hors-spec,3,122.12,Post-process,Étalonnage,Mise_au_rebut,2023-02-14
+QEV-FMC-0000114,STEP-FMC-0004008,ORD-FMC-000401,scrap,Sous-remplissage,2,81.07,QC_Final,Usure outillage,Mise_au_rebut,2023-01-16
+QEV-FMC-0000115,STEP-FMC-0004009,ORD-FMC-000401,scrap,Sous-remplissage,6,597.99,Client,Étalonnage,Mise_au_rebut,2023-08-04
+QEV-FMC-0000116,STEP-FMC-0004077,ORD-FMC-000408,defect,Sur-remplissage,23,313.63,Post-process,Humidité,Mise_au_rebut,2023-08-29
+QEV-FMC-0000117,STEP-FMC-0004130,ORD-FMC-000413,defect,Étiquette NOK,30,1123.57,Client,Réglage machine,Réanalyse,2023-04-02
+QEV-FMC-0000118,STEP-FMC-0004218,ORD-FMC-000422,scrap,Couleur hors-spec,7,681.26,Client,Usure outillage,Mise_au_rebut,2023-08-24
+QEV-FMC-0000119,STEP-FMC-0004246,ORD-FMC-000425,scrap,Couleur hors-spec,12,589.98,En-ligne,Usure outillage,Mise_au_rebut,2023-06-02
+QEV-FMC-0000120,STEP-FMC-0004269,ORD-FMC-000427,defect,Fuite bouchon,1,35.0,Client,Usure outillage,Dérogation,2023-08-15
+QEV-FMC-0000121,STEP-FMC-0004290,ORD-FMC-000429,defect,Étiquette NOK,8,321.53,Client,Réglage machine,Mise_au_rebut,2023-02-18
+QEV-FMC-0000122,STEP-FMC-0004306,ORD-FMC-000431,defect,Sur-remplissage,27,119.87,Client,Usure outillage,Réanalyse,2023-11-16
+QEV-FMC-0000123,STEP-FMC-0004358,ORD-FMC-000436,defect,Fuite bouchon,17,403.9,En-ligne,Usure outillage,Mise_au_rebut,2023-11-28
+QEV-FMC-0000124,STEP-FMC-0004377,ORD-FMC-000438,defect,Couleur hors-spec,1,18.0,QC_Final,Étalonnage,Dérogation,2023-09-29
+QEV-FMC-0000125,STEP-FMC-0004388,ORD-FMC-000439,scrap,Fuite bouchon,14,1475.74,En-ligne,Réglage machine,Mise_au_rebut,2023-09-28
+QEV-FMC-0000126,STEP-FMC-0004408,ORD-FMC-000441,defect,Étiquette NOK,4,110.95,En-ligne,Réglage machine,Retouche,2023-11-21
+QEV-FMC-0000127,STEP-FMC-0004471,ORD-FMC-000448,defect,Couleur hors-spec,22,524.8,QC_Final,Matière première,Réanalyse,2023-05-16
+QEV-FMC-0000128,STEP-FMC-0004503,ORD-FMC-000451,defect,Fuite bouchon,3,81.24,Client,Étalonnage,Réanalyse,2023-04-04
+QEV-FMC-0000129,STEP-FMC-0004598,ORD-FMC-000460,defect,Sur-remplissage,7,243.66,Post-process,Étalonnage,Retouche,2023-06-23
+QEV-FMC-0000130,STEP-FMC-0004687,ORD-FMC-000469,scrap,Fuite bouchon,5,348.67,QC_Final,Matière première,Mise_au_rebut,2023-07-09
+QEV-FMC-0000131,STEP-FMC-0004742,ORD-FMC-000475,defect,Sous-remplissage,13,339.68,Post-process,Étalonnage,Réanalyse,2023-09-15
+QEV-FMC-0000132,STEP-FMC-0004754,ORD-FMC-000476,defect,Sous-remplissage,23,225.26,QC_Final,Matière première,Dérogation,2023-05-29
+QEV-FMC-0000133,STEP-FMC-0004808,ORD-FMC-000481,defect,Sous-remplissage,12,357.33,QC_Final,Étalonnage,Mise_au_rebut,2023-06-20
+QEV-FMC-0000134,STEP-FMC-0004830,ORD-FMC-000483,defect,Sous-remplissage,13,141.37,En-ligne,Humidité,Réanalyse,2023-07-16
+QEV-FMC-0000135,STEP-FMC-0004855,ORD-FMC-000486,defect,Étiquette NOK,25,407.12,Client,Usure outillage,Dérogation,2023-11-29
+QEV-FMC-0000136,STEP-FMC-0004893,ORD-FMC-000490,scrap,Sur-remplissage,3,333.75,En-ligne,Humidité,Mise_au_rebut,2023-06-06
+QEV-FMC-0000137,STEP-FMC-0004933,ORD-FMC-000494,scrap,Étiquette NOK,7,264.7,QC_Final,Usure outillage,Mise_au_rebut,2023-03-16
+QEV-FMC-0000138,STEP-FMC-0004958,ORD-FMC-000496,defect,Couleur hors-spec,14,262.5,Client,Réglage machine,Mise_au_rebut,2023-06-13
+QEV-FMC-0000139,STEP-FMC-0004971,ORD-FMC-000498,defect,Sous-remplissage,14,475.23,Post-process,Matière première,Mise_au_rebut,2023-06-01
+QEV-FMC-0000140,STEP-FMC-0004986,ORD-FMC-000499,defect,Fuite bouchon,7,246.12,Post-process,Matière première,Retouche,2023-05-21
+QEV-FMC-0000141,STEP-FMC-0004989,ORD-FMC-000499,defect,Sur-remplissage,11,336.1,En-ligne,Réglage machine,Mise_au_rebut,2023-09-27
+QEV-FMC-0000142,STEP-FMC-0005014,ORD-FMC-000502,defect,Couleur hors-spec,13,536.09,En-ligne,Humidité,Réanalyse,2023-07-05
+QEV-FMC-0000143,STEP-FMC-0005016,ORD-FMC-000502,scrap,Sur-remplissage,3,252.19,En-ligne,Étalonnage,Mise_au_rebut,2023-11-18
+QEV-FMC-0000144,STEP-FMC-0005030,ORD-FMC-000503,scrap,Couleur hors-spec,6,506.98,Client,Réglage machine,Mise_au_rebut,2023-11-18
+QEV-FMC-0000145,STEP-FMC-0005045,ORD-FMC-000505,scrap,Sur-remplissage,6,250.81,Post-process,Humidité,Mise_au_rebut,2023-02-11
+QEV-FMC-0000146,STEP-FMC-0005054,ORD-FMC-000506,defect,Fuite bouchon,18,200.98,Client,Réglage machine,Réanalyse,2023-01-15
+QEV-FMC-0000147,STEP-FMC-0005098,ORD-FMC-000510,defect,Couleur hors-spec,24,184.9,Client,Humidité,Mise_au_rebut,2023-02-14
+QEV-FMC-0000148,STEP-FMC-0005146,ORD-FMC-000515,defect,Sous-remplissage,9,173.7,QC_Final,Humidité,Mise_au_rebut,2023-03-23
+QEV-FMC-0000149,STEP-FMC-0005169,ORD-FMC-000517,defect,Fuite bouchon,16,553.2,QC_Final,Matière première,Retouche,2023-01-17
+QEV-FMC-0000150,STEP-FMC-0005200,ORD-FMC-000520,defect,Fuite bouchon,2,60.91,QC_Final,Usure outillage,Retouche,2023-08-13
+QEV-FMC-0000151,STEP-FMC-0005209,ORD-FMC-000521,defect,Sur-remplissage,4,14.35,En-ligne,Réglage machine,Mise_au_rebut,2023-02-03
+QEV-FMC-0000152,STEP-FMC-0005228,ORD-FMC-000523,defect,Sous-remplissage,2,48.38,En-ligne,Humidité,Mise_au_rebut,2023-04-16
+QEV-FMC-0000153,STEP-FMC-0005231,ORD-FMC-000524,defect,Étiquette NOK,4,172.99,QC_Final,Réglage machine,Dérogation,2023-08-02
+QEV-FMC-0000154,STEP-FMC-0005263,ORD-FMC-000527,defect,Sous-remplissage,16,130.33,En-ligne,Humidité,Dérogation,2023-05-23
+QEV-FMC-0000155,STEP-FMC-0005275,ORD-FMC-000528,scrap,Fuite bouchon,2,172.63,Client,Réglage machine,Mise_au_rebut,2023-10-02
+QEV-FMC-0000156,STEP-FMC-0005320,ORD-FMC-000532,defect,Sous-remplissage,2,44.22,QC_Final,Humidité,Retouche,2023-10-25
+QEV-FMC-0000157,STEP-FMC-0005390,ORD-FMC-000539,defect,Fuite bouchon,19,657.47,Post-process,Humidité,Réanalyse,2023-03-19
+QEV-FMC-0000158,STEP-FMC-0005398,ORD-FMC-000540,scrap,Couleur hors-spec,7,676.18,QC_Final,Humidité,Mise_au_rebut,2023-12-23
+QEV-FMC-0000159,STEP-FMC-0005452,ORD-FMC-000546,defect,Sur-remplissage,1,8.76,Post-process,Matière première,Dérogation,2023-09-25
+QEV-FMC-0000160,STEP-FMC-0005473,ORD-FMC-000548,defect,Sur-remplissage,5,197.45,En-ligne,Étalonnage,Réanalyse,2023-07-14
+QEV-FMC-0000161,STEP-FMC-0005525,ORD-FMC-000553,defect,Étiquette NOK,15,288.26,Client,Réglage machine,Dérogation,2023-02-05
+QEV-FMC-0000162,STEP-FMC-0005590,ORD-FMC-000559,defect,Fuite bouchon,20,211.46,Post-process,Humidité,Retouche,2023-05-10
+QEV-FMC-0000163,STEP-FMC-0005621,ORD-FMC-000563,defect,Fuite bouchon,4,58.21,QC_Final,Étalonnage,Retouche,2023-03-21
+QEV-FMC-0000164,STEP-FMC-0005641,ORD-FMC-000565,defect,Étiquette NOK,11,270.89,En-ligne,Réglage machine,Mise_au_rebut,2023-08-01
+QEV-FMC-0000165,STEP-FMC-0005645,ORD-FMC-000565,defect,Couleur hors-spec,7,273.13,En-ligne,Humidité,Mise_au_rebut,2023-02-16
+QEV-FMC-0000166,STEP-FMC-0005665,ORD-FMC-000567,defect,Sous-remplissage,19,705.06,QC_Final,Réglage machine,Dérogation,2023-11-04
+QEV-FMC-0000167,STEP-FMC-0005679,ORD-FMC-000568,defect,Fuite bouchon,4,68.59,Post-process,Matière première,Dérogation,2023-03-23
+QEV-FMC-0000168,STEP-FMC-0005684,ORD-FMC-000569,defect,Sur-remplissage,5,51.73,Post-process,Étalonnage,Réanalyse,2023-04-11
+QEV-FMC-0000169,STEP-FMC-0005700,ORD-FMC-000570,defect,Sous-remplissage,1,14.54,Client,Réglage machine,Retouche,2023-04-19
+QEV-FMC-0000170,STEP-FMC-0005746,ORD-FMC-000575,scrap,Fuite bouchon,5,475.53,Post-process,Matière première,Mise_au_rebut,2023-02-06
+QEV-FMC-0000171,STEP-FMC-0005761,ORD-FMC-000577,defect,Fuite bouchon,6,205.56,QC_Final,Matière première,Retouche,2023-06-27
+QEV-FMC-0000172,STEP-FMC-0005765,ORD-FMC-000577,scrap,Sur-remplissage,2,107.57,Post-process,Humidité,Mise_au_rebut,2023-02-11
+QEV-FMC-0000173,STEP-FMC-0005781,ORD-FMC-000579,defect,Sur-remplissage,24,404.99,QC_Final,Humidité,Dérogation,2023-11-23
+QEV-FMC-0000174,STEP-FMC-0005813,ORD-FMC-000582,scrap,Fuite bouchon,11,1180.69,Client,Humidité,Mise_au_rebut,2023-11-30
+QEV-FMC-0000175,STEP-FMC-0005818,ORD-FMC-000582,defect,Fuite bouchon,16,568.18,QC_Final,Réglage machine,Réanalyse,2023-07-25
+QEV-FMC-0000176,STEP-FMC-0005866,ORD-FMC-000587,defect,Sous-remplissage,4,41.74,En-ligne,Usure outillage,Réanalyse,2023-07-27
+QEV-FMC-0000177,STEP-FMC-0005937,ORD-FMC-000594,defect,Couleur hors-spec,1,9.66,Client,Usure outillage,Dérogation,2023-07-13
+QEV-FMC-0000178,STEP-FMC-0006005,ORD-FMC-000601,defect,Étiquette NOK,8,263.83,En-ligne,Matière première,Réanalyse,2023-02-09
+QEV-FMC-0000179,STEP-FMC-0006020,ORD-FMC-000602,defect,Sur-remplissage,15,567.74,Post-process,Usure outillage,Dérogation,2023-10-21
+QEV-FMC-0000180,STEP-FMC-0006042,ORD-FMC-000605,defect,Sur-remplissage,6,83.15,Post-process,Humidité,Mise_au_rebut,2023-06-14
+QEV-FMC-0000181,STEP-FMC-0006118,ORD-FMC-000612,defect,Sous-remplissage,8,46.98,Client,Humidité,Retouche,2023-05-02
+QEV-FMC-0000182,STEP-FMC-0006125,ORD-FMC-000613,defect,Couleur hors-spec,11,453.67,En-ligne,Matière première,Retouche,2023-09-12
+QEV-FMC-0000183,STEP-FMC-0006134,ORD-FMC-000614,defect,Sur-remplissage,20,614.97,Client,Réglage machine,Retouche,2023-11-02
+QEV-FMC-0000184,STEP-FMC-0006205,ORD-FMC-000621,defect,Étiquette NOK,3,64.58,Client,Humidité,Réanalyse,2023-01-09
+QEV-FMC-0000185,STEP-FMC-0006231,ORD-FMC-000624,defect,Étiquette NOK,9,236.54,QC_Final,Réglage machine,Retouche,2023-02-28
+QEV-FMC-0000186,STEP-FMC-0006320,ORD-FMC-000632,defect,Étiquette NOK,4,72.07,Client,Matière première,Réanalyse,2023-12-02
+QEV-FMC-0000187,STEP-FMC-0006351,ORD-FMC-000636,defect,Fuite bouchon,12,399.16,QC_Final,Matière première,Mise_au_rebut,2023-01-31
+QEV-FMC-0000188,STEP-FMC-0006356,ORD-FMC-000636,defect,Sous-remplissage,11,208.36,En-ligne,Réglage machine,Mise_au_rebut,2023-01-09
+QEV-FMC-0000189,STEP-FMC-0006362,ORD-FMC-000637,scrap,Sous-remplissage,6,183.71,En-ligne,Humidité,Mise_au_rebut,2023-01-16
+QEV-FMC-0000190,STEP-FMC-0006373,ORD-FMC-000638,scrap,Fuite bouchon,18,1117.9,QC_Final,Usure outillage,Mise_au_rebut,2023-10-31
+QEV-FMC-0000191,STEP-FMC-0006415,ORD-FMC-000642,defect,Couleur hors-spec,10,183.03,En-ligne,Réglage machine,Réanalyse,2023-04-03
+QEV-FMC-0000192,STEP-FMC-0006428,ORD-FMC-000643,defect,Sur-remplissage,11,215.36,En-ligne,Humidité,Réanalyse,2023-04-29
+QEV-FMC-0000193,STEP-FMC-0006442,ORD-FMC-000645,defect,Sur-remplissage,5,89.85,Post-process,Réglage machine,Mise_au_rebut,2023-04-21
+QEV-FMC-0000194,STEP-FMC-0006451,ORD-FMC-000646,defect,Couleur hors-spec,33,700.24,Post-process,Humidité,Mise_au_rebut,2023-11-16
+QEV-FMC-0000195,STEP-FMC-0006470,ORD-FMC-000647,defect,Fuite bouchon,19,515.22,Client,Humidité,Dérogation,2023-06-23
+QEV-FMC-0000196,STEP-FMC-0006508,ORD-FMC-000651,defect,Sur-remplissage,10,313.61,Client,Matière première,Dérogation,2023-03-19
+QEV-FMC-0000197,STEP-FMC-0006534,ORD-FMC-000654,scrap,Fuite bouchon,3,176.06,QC_Final,Humidité,Mise_au_rebut,2023-07-23
+QEV-FMC-0000198,STEP-FMC-0006671,ORD-FMC-000668,defect,Fuite bouchon,21,142.7,En-ligne,Étalonnage,Mise_au_rebut,2023-10-19
+QEV-FMC-0000199,STEP-FMC-0006685,ORD-FMC-000669,scrap,Sur-remplissage,1,64.89,QC_Final,Humidité,Mise_au_rebut,2023-10-12
+QEV-FMC-0000200,STEP-FMC-0006693,ORD-FMC-000670,defect,Sur-remplissage,24,399.35,Post-process,Étalonnage,Mise_au_rebut,2023-05-29
+QEV-FMC-0000201,STEP-FMC-0006758,ORD-FMC-000676,defect,Fuite bouchon,16,562.85,QC_Final,Réglage machine,Retouche,2023-03-27
+QEV-FMC-0000202,STEP-FMC-0006810,ORD-FMC-000681,defect,Sur-remplissage,39,1156.58,En-ligne,Matière première,Dérogation,2023-05-24
+QEV-FMC-0000203,STEP-FMC-0006847,ORD-FMC-000685,scrap,Étiquette NOK,1,117.0,En-ligne,Étalonnage,Mise_au_rebut,2023-04-30
+QEV-FMC-0000204,STEP-FMC-0006852,ORD-FMC-000686,defect,Couleur hors-spec,13,158.44,Post-process,Matière première,Mise_au_rebut,2023-12-24
+QEV-FMC-0000205,STEP-FMC-0006853,ORD-FMC-000686,scrap,Étiquette NOK,15,681.74,Client,Réglage machine,Mise_au_rebut,2023-04-05
+QEV-FMC-0000206,STEP-FMC-0006913,ORD-FMC-000692,defect,Sur-remplissage,2,60.98,En-ligne,Matière première,Réanalyse,2023-01-09
+QEV-FMC-0000207,STEP-FMC-0006988,ORD-FMC-000699,scrap,Étiquette NOK,6,515.26,Client,Usure outillage,Mise_au_rebut,2023-08-11
+QEV-FMC-0000208,STEP-FMC-0006997,ORD-FMC-000700,defect,Fuite bouchon,17,735.6,En-ligne,Étalonnage,Dérogation,2023-08-30
+QEV-FMC-0000209,STEP-FMC-0007000,ORD-FMC-000700,defect,Sous-remplissage,5,180.98,Post-process,Humidité,Réanalyse,2023-04-05
+QEV-FMC-0000210,STEP-FMC-0007014,ORD-FMC-000702,scrap,Étiquette NOK,2,221.71,Client,Étalonnage,Mise_au_rebut,2023-11-20
+QEV-FMC-0000211,STEP-FMC-0007016,ORD-FMC-000702,defect,Fuite bouchon,12,412.45,En-ligne,Réglage machine,Retouche,2023-05-24
+QEV-FMC-0000212,STEP-FMC-0007050,ORD-FMC-000705,defect,Étiquette NOK,3,119.49,Client,Réglage machine,Mise_au_rebut,2023-04-13
+QEV-FMC-0000213,STEP-FMC-0007112,ORD-FMC-000712,scrap,Couleur hors-spec,16,1765.01,QC_Final,Humidité,Mise_au_rebut,2023-09-24
+QEV-FMC-0000214,STEP-FMC-0007118,ORD-FMC-000712,defect,Étiquette NOK,12,388.98,Post-process,Humidité,Retouche,2023-06-04
+QEV-FMC-0000215,STEP-FMC-0007145,ORD-FMC-000715,defect,Sous-remplissage,17,304.88,QC_Final,Étalonnage,Retouche,2023-08-31
+QEV-FMC-0000216,STEP-FMC-0007159,ORD-FMC-000716,defect,Sur-remplissage,7,25.56,Post-process,Réglage machine,Mise_au_rebut,2023-04-05
+QEV-FMC-0000217,STEP-FMC-0007161,ORD-FMC-000717,defect,Sur-remplissage,5,113.51,Post-process,Étalonnage,Réanalyse,2023-02-16
+QEV-FMC-0000218,STEP-FMC-0007164,ORD-FMC-000717,defect,Étiquette NOK,39,1564.07,Post-process,Matière première,Mise_au_rebut,2023-04-08
+QEV-FMC-0000219,STEP-FMC-0007242,ORD-FMC-000725,scrap,Sous-remplissage,4,60.15,Post-process,Étalonnage,Mise_au_rebut,2023-06-03
+QEV-FMC-0000220,STEP-FMC-0007257,ORD-FMC-000726,defect,Sous-remplissage,22,837.81,Post-process,Matière première,Dérogation,2023-07-08
+QEV-FMC-0000221,STEP-FMC-0007259,ORD-FMC-000726,defect,Fuite bouchon,8,283.09,Client,Matière première,Dérogation,2023-04-09
+QEV-FMC-0000222,STEP-FMC-0007281,ORD-FMC-000729,defect,Couleur hors-spec,1,37.68,Client,Réglage machine,Retouche,2023-03-14
+QEV-FMC-0000223,STEP-FMC-0007302,ORD-FMC-000731,defect,Étiquette NOK,9,268.78,En-ligne,Humidité,Dérogation,2023-06-18
+QEV-FMC-0000224,STEP-FMC-0007321,ORD-FMC-000733,defect,Sous-remplissage,12,58.57,QC_Final,Étalonnage,Réanalyse,2023-09-14
+QEV-FMC-0000225,STEP-FMC-0007355,ORD-FMC-000736,defect,Sous-remplissage,11,261.78,En-ligne,Humidité,Réanalyse,2023-06-18
+QEV-FMC-0000226,STEP-FMC-0007382,ORD-FMC-000739,defect,Sous-remplissage,4,16.12,QC_Final,Matière première,Dérogation,2023-01-11
+QEV-FMC-0000227,STEP-FMC-0007455,ORD-FMC-000746,defect,Étiquette NOK,10,242.48,En-ligne,Usure outillage,Réanalyse,2023-06-27
+QEV-FMC-0000228,STEP-FMC-0007466,ORD-FMC-000747,defect,Sous-remplissage,16,336.67,En-ligne,Étalonnage,Réanalyse,2023-02-20
+QEV-FMC-0000229,STEP-FMC-0007491,ORD-FMC-000750,defect,Sur-remplissage,24,304.14,Client,Réglage machine,Dérogation,2023-03-24
+QEV-FMC-0000230,STEP-FMC-0007522,ORD-FMC-000753,defect,Fuite bouchon,13,210.71,QC_Final,Étalonnage,Dérogation,2023-12-25
+QEV-FMC-0000231,STEP-FMC-0007535,ORD-FMC-000754,scrap,Fuite bouchon,1,119.72,Post-process,Réglage machine,Mise_au_rebut,2023-05-06
+QEV-FMC-0000232,STEP-FMC-0007538,ORD-FMC-000754,defect,Couleur hors-spec,18,597.55,QC_Final,Usure outillage,Réanalyse,2023-05-21
+QEV-FMC-0000233,STEP-FMC-0007541,ORD-FMC-000755,defect,Étiquette NOK,6,198.38,En-ligne,Étalonnage,Dérogation,2023-08-26
+QEV-FMC-0000234,STEP-FMC-0007583,ORD-FMC-000759,scrap,Étiquette NOK,7,430.35,QC_Final,Usure outillage,Mise_au_rebut,2023-07-11
+QEV-FMC-0000235,STEP-FMC-0007626,ORD-FMC-000763,scrap,Sur-remplissage,13,1300.4,En-ligne,Matière première,Mise_au_rebut,2023-11-18
+QEV-FMC-0000236,STEP-FMC-0007644,ORD-FMC-000765,defect,Fuite bouchon,23,358.38,Client,Humidité,Réanalyse,2023-02-08
+QEV-FMC-0000237,STEP-FMC-0007674,ORD-FMC-000768,scrap,Fuite bouchon,8,827.01,Post-process,Étalonnage,Mise_au_rebut,2023-07-20
+QEV-FMC-0000238,STEP-FMC-0007698,ORD-FMC-000770,defect,Étiquette NOK,16,307.45,QC_Final,Réglage machine,Réanalyse,2023-10-27
+QEV-FMC-0000239,STEP-FMC-0007705,ORD-FMC-000771,defect,Fuite bouchon,5,118.49,QC_Final,Réglage machine,Dérogation,2023-04-10
+QEV-FMC-0000240,STEP-FMC-0007814,ORD-FMC-000782,defect,Étiquette NOK,6,227.72,QC_Final,Usure outillage,Retouche,2023-12-03
+QEV-FMC-0000241,STEP-FMC-0007889,ORD-FMC-000789,defect,Fuite bouchon,15,515.28,En-ligne,Réglage machine,Réanalyse,2023-11-04
+QEV-FMC-0000242,STEP-FMC-0007948,ORD-FMC-000795,scrap,Fuite bouchon,4,313.96,En-ligne,Humidité,Mise_au_rebut,2023-10-22
+QEV-FMC-0000243,STEP-FMC-0007994,ORD-FMC-000800,defect,Étiquette NOK,4,139.19,En-ligne,Étalonnage,Dérogation,2023-04-19
+QEV-FMC-0000244,STEP-FMC-0008001,ORD-FMC-000801,defect,Étiquette NOK,12,323.66,En-ligne,Étalonnage,Mise_au_rebut,2023-09-28
+QEV-FMC-0000245,STEP-FMC-0008066,ORD-FMC-000807,scrap,Étiquette NOK,5,521.0,En-ligne,Usure outillage,Mise_au_rebut,2023-10-12
+QEV-FMC-0000246,STEP-FMC-0008132,ORD-FMC-000814,scrap,Couleur hors-spec,9,527.15,QC_Final,Humidité,Mise_au_rebut,2023-05-04
+QEV-FMC-0000247,STEP-FMC-0008214,ORD-FMC-000822,defect,Étiquette NOK,2,41.65,Post-process,Matière première,Dérogation,2023-09-01
+QEV-FMC-0000248,STEP-FMC-0008219,ORD-FMC-000822,defect,Sous-remplissage,10,285.21,QC_Final,Humidité,Réanalyse,2023-06-01
+QEV-FMC-0000249,STEP-FMC-0008227,ORD-FMC-000823,defect,Sur-remplissage,8,246.64,Client,Usure outillage,Dérogation,2023-02-11
+QEV-FMC-0000250,STEP-FMC-0008240,ORD-FMC-000824,scrap,Sous-remplissage,2,36.29,Client,Humidité,Mise_au_rebut,2023-09-20
+QEV-FMC-0000251,STEP-FMC-0008271,ORD-FMC-000828,defect,Étiquette NOK,29,853.5,Client,Humidité,Retouche,2023-11-14
+QEV-FMC-0000252,STEP-FMC-0008283,ORD-FMC-000829,defect,Sous-remplissage,12,257.92,En-ligne,Réglage machine,Dérogation,2023-10-05
+QEV-FMC-0000253,STEP-FMC-0008383,ORD-FMC-000839,defect,Étiquette NOK,1,42.29,Post-process,Étalonnage,Réanalyse,2023-04-04
+QEV-FMC-0000254,STEP-FMC-0008385,ORD-FMC-000839,scrap,Sous-remplissage,1,32.09,Post-process,Étalonnage,Mise_au_rebut,2023-08-12
+QEV-FMC-0000255,STEP-FMC-0008388,ORD-FMC-000839,scrap,Couleur hors-spec,4,380.8,Client,Usure outillage,Mise_au_rebut,2023-11-17
+QEV-FMC-0000256,STEP-FMC-0008390,ORD-FMC-000839,defect,Sous-remplissage,26,586.27,En-ligne,Étalonnage,Retouche,2023-02-12
+QEV-FMC-0000257,STEP-FMC-0008416,ORD-FMC-000842,scrap,Étiquette NOK,1,85.79,En-ligne,Étalonnage,Mise_au_rebut,2023-12-12
+QEV-FMC-0000258,STEP-FMC-0008417,ORD-FMC-000842,defect,Étiquette NOK,2,20.12,QC_Final,Matière première,Retouche,2023-12-12
+QEV-FMC-0000259,STEP-FMC-0008430,ORD-FMC-000843,defect,Sous-remplissage,27,676.47,Post-process,Étalonnage,Retouche,2023-08-09
+QEV-FMC-0000260,STEP-FMC-0008451,ORD-FMC-000846,scrap,Fuite bouchon,2,73.41,Client,Usure outillage,Mise_au_rebut,2023-06-07
+QEV-FMC-0000261,STEP-FMC-0008462,ORD-FMC-000847,defect,Fuite bouchon,32,240.87,Client,Usure outillage,Mise_au_rebut,2023-04-20
+QEV-FMC-0000262,STEP-FMC-0008553,ORD-FMC-000856,defect,Sur-remplissage,9,234.9,Client,Humidité,Réanalyse,2023-02-23
+QEV-FMC-0000263,STEP-FMC-0008555,ORD-FMC-000856,defect,Étiquette NOK,6,79.36,Client,Humidité,Réanalyse,2023-02-13
+QEV-FMC-0000264,STEP-FMC-0008574,ORD-FMC-000858,defect,Fuite bouchon,30,732.31,En-ligne,Humidité,Retouche,2023-12-10
+QEV-FMC-0000265,STEP-FMC-0008630,ORD-FMC-000863,defect,Étiquette NOK,12,334.91,Post-process,Étalonnage,Mise_au_rebut,2023-10-14
+QEV-FMC-0000266,STEP-FMC-0008640,ORD-FMC-000864,defect,Étiquette NOK,17,274.34,Post-process,Réglage machine,Retouche,2023-07-27
+QEV-FMC-0000267,STEP-FMC-0008647,ORD-FMC-000865,defect,Étiquette NOK,32,188.12,Client,Usure outillage,Retouche,2023-04-03
+QEV-FMC-0000268,STEP-FMC-0008673,ORD-FMC-000868,defect,Fuite bouchon,8,149.57,Client,Matière première,Mise_au_rebut,2023-08-13
+QEV-FMC-0000269,STEP-FMC-0008694,ORD-FMC-000870,defect,Fuite bouchon,2,45.13,Client,Humidité,Retouche,2023-07-28
+QEV-FMC-0000270,STEP-FMC-0008705,ORD-FMC-000871,defect,Couleur hors-spec,8,167.43,En-ligne,Matière première,Mise_au_rebut,2023-01-28
+QEV-FMC-0000271,STEP-FMC-0008708,ORD-FMC-000871,scrap,Étiquette NOK,8,854.48,QC_Final,Humidité,Mise_au_rebut,2023-07-30
+QEV-FMC-0000272,STEP-FMC-0008714,ORD-FMC-000872,defect,Fuite bouchon,31,337.44,En-ligne,Étalonnage,Retouche,2023-08-16
+QEV-FMC-0000273,STEP-FMC-0008753,ORD-FMC-000876,defect,Étiquette NOK,14,242.09,En-ligne,Humidité,Mise_au_rebut,2023-05-15
+QEV-FMC-0000274,STEP-FMC-0008923,ORD-FMC-000893,scrap,Sur-remplissage,2,37.52,QC_Final,Usure outillage,Mise_au_rebut,2023-02-06
+QEV-FMC-0000275,STEP-FMC-0008967,ORD-FMC-000897,defect,Sur-remplissage,2,70.37,Post-process,Réglage machine,Réanalyse,2023-10-04
+QEV-FMC-0000276,STEP-FMC-0008987,ORD-FMC-000899,defect,Étiquette NOK,1,19.48,Client,Usure outillage,Réanalyse,2023-10-07
+QEV-FMC-0000277,STEP-FMC-0008990,ORD-FMC-000899,defect,Fuite bouchon,6,140.03,QC_Final,Réglage machine,Mise_au_rebut,2023-10-05
+QEV-FMC-0000278,STEP-FMC-0008990,ORD-FMC-000899,scrap,Sous-remplissage,3,343.71,QC_Final,Réglage machine,Mise_au_rebut,2023-10-05
+QEV-FMC-0000279,STEP-FMC-0009024,ORD-FMC-000903,defect,Sur-remplissage,16,556.98,QC_Final,Matière première,Réanalyse,2023-01-24
+QEV-FMC-0000280,STEP-FMC-0009049,ORD-FMC-000905,scrap,Sur-remplissage,14,260.03,Client,Réglage machine,Mise_au_rebut,2023-04-14
+QEV-FMC-0000281,STEP-FMC-0009146,ORD-FMC-000915,scrap,Sur-remplissage,2,218.99,Post-process,Réglage machine,Mise_au_rebut,2023-12-22
+QEV-FMC-0000282,STEP-FMC-0009156,ORD-FMC-000916,defect,Étiquette NOK,15,502.13,Post-process,Réglage machine,Réanalyse,2023-12-07
+QEV-FMC-0000283,STEP-FMC-0009164,ORD-FMC-000917,scrap,Sur-remplissage,4,69.99,En-ligne,Réglage machine,Mise_au_rebut,2023-03-10
+QEV-FMC-0000284,STEP-FMC-0009169,ORD-FMC-000917,defect,Étiquette NOK,15,325.37,Post-process,Réglage machine,Mise_au_rebut,2023-08-25
+QEV-FMC-0000285,STEP-FMC-0009173,ORD-FMC-000918,defect,Couleur hors-spec,11,45.35,QC_Final,Réglage machine,Retouche,2023-01-17
+QEV-FMC-0000286,STEP-FMC-0009176,ORD-FMC-000918,defect,Fuite bouchon,15,492.15,En-ligne,Usure outillage,Réanalyse,2023-12-14
+QEV-FMC-0000287,STEP-FMC-0009191,ORD-FMC-000920,defect,Couleur hors-spec,13,512.23,Client,Humidité,Retouche,2023-11-05
+QEV-FMC-0000288,STEP-FMC-0009199,ORD-FMC-000920,defect,Fuite bouchon,4,31.47,QC_Final,Humidité,Dérogation,2023-10-08
+QEV-FMC-0000289,STEP-FMC-0009206,ORD-FMC-000921,defect,Couleur hors-spec,22,439.1,En-ligne,Étalonnage,Retouche,2023-01-09
+QEV-FMC-0000290,STEP-FMC-0009209,ORD-FMC-000921,scrap,Fuite bouchon,5,447.53,QC_Final,Usure outillage,Mise_au_rebut,2023-11-16
+QEV-FMC-0000291,STEP-FMC-0009222,ORD-FMC-000923,scrap,Fuite bouchon,4,245.88,QC_Final,Réglage machine,Mise_au_rebut,2023-06-22
+QEV-FMC-0000292,STEP-FMC-0009280,ORD-FMC-000928,defect,Sur-remplissage,25,712.33,En-ligne,Usure outillage,Dérogation,2023-06-03
+QEV-FMC-0000293,STEP-FMC-0009352,ORD-FMC-000936,defect,Étiquette NOK,28,554.58,Client,Humidité,Réanalyse,2023-01-23
+QEV-FMC-0000294,STEP-FMC-0009388,ORD-FMC-000939,defect,Couleur hors-spec,10,269.66,QC_Final,Matière première,Dérogation,2023-06-03
+QEV-FMC-0000295,STEP-FMC-0009404,ORD-FMC-000941,defect,Sur-remplissage,6,75.4,Client,Réglage machine,Retouche,2023-11-16
+QEV-FMC-0000296,STEP-FMC-0009451,ORD-FMC-000946,defect,Fuite bouchon,15,391.91,Post-process,Humidité,Retouche,2023-11-05
+QEV-FMC-0000297,STEP-FMC-0009465,ORD-FMC-000947,scrap,Couleur hors-spec,4,415.28,QC_Final,Usure outillage,Mise_au_rebut,2023-06-23
+QEV-FMC-0000298,STEP-FMC-0009492,ORD-FMC-000950,defect,Couleur hors-spec,8,38.51,Client,Matière première,Retouche,2023-02-04
+QEV-FMC-0000299,STEP-FMC-0009503,ORD-FMC-000951,scrap,Sous-remplissage,5,67.84,QC_Final,Humidité,Mise_au_rebut,2023-07-14
+QEV-FMC-0000300,STEP-FMC-0009508,ORD-FMC-000951,scrap,Fuite bouchon,5,122.84,En-ligne,Étalonnage,Mise_au_rebut,2023-05-09
+QEV-FMC-0000301,STEP-FMC-0009562,ORD-FMC-000957,defect,Étiquette NOK,6,174.8,QC_Final,Matière première,Réanalyse,2023-10-21
+QEV-FMC-0000302,STEP-FMC-0009580,ORD-FMC-000958,defect,Sous-remplissage,13,557.03,En-ligne,Matière première,Retouche,2023-08-04
+QEV-FMC-0000303,STEP-FMC-0009615,ORD-FMC-000962,defect,Sur-remplissage,8,195.63,En-ligne,Matière première,Retouche,2023-05-26
+QEV-FMC-0000304,STEP-FMC-0009659,ORD-FMC-000966,defect,Sur-remplissage,5,118.22,QC_Final,Humidité,Réanalyse,2023-10-28
+QEV-FMC-0000305,STEP-FMC-0009690,ORD-FMC-000969,scrap,Sur-remplissage,7,311.89,Client,Matière première,Mise_au_rebut,2023-04-04
+QEV-FMC-0000306,STEP-FMC-0009726,ORD-FMC-000973,defect,Sur-remplissage,7,155.78,QC_Final,Matière première,Dérogation,2023-08-24
+QEV-FMC-0000307,STEP-FMC-0009745,ORD-FMC-000975,scrap,Couleur hors-spec,1,106.28,Post-process,Réglage machine,Mise_au_rebut,2023-01-11
+QEV-FMC-0000308,STEP-FMC-0009756,ORD-FMC-000976,defect,Fuite bouchon,16,319.87,QC_Final,Réglage machine,Réanalyse,2023-01-11
+QEV-FMC-0000309,STEP-FMC-0009767,ORD-FMC-000977,scrap,Couleur hors-spec,7,94.03,QC_Final,Usure outillage,Mise_au_rebut,2023-12-24
+QEV-FMC-0000310,STEP-FMC-0009774,ORD-FMC-000978,scrap,Couleur hors-spec,5,339.54,Client,Humidité,Mise_au_rebut,2023-09-13
+QEV-FMC-0000311,STEP-FMC-0009824,ORD-FMC-000983,defect,Sous-remplissage,14,480.47,Post-process,Matière première,Réanalyse,2023-07-26
+QEV-FMC-0000312,STEP-FMC-0009828,ORD-FMC-000983,defect,Sous-remplissage,15,446.71,En-ligne,Réglage machine,Dérogation,2023-01-15
+QEV-FMC-0000313,STEP-FMC-0009863,ORD-FMC-000987,defect,Couleur hors-spec,13,162.88,En-ligne,Matière première,Dérogation,2023-07-11
+QEV-FMC-0000314,STEP-FMC-0009880,ORD-FMC-000988,defect,Sur-remplissage,10,252.24,En-ligne,Humidité,Réanalyse,2023-07-19
+QEV-FMC-0000315,STEP-FMC-0009894,ORD-FMC-000990,defect,Sur-remplissage,7,291.87,En-ligne,Étalonnage,Dérogation,2023-02-19
+QEV-FMC-0000316,STEP-FMC-0009916,ORD-FMC-000992,defect,Sur-remplissage,18,406.67,Post-process,Étalonnage,Mise_au_rebut,2023-08-25
+QEV-FMC-0000317,STEP-FMC-0009925,ORD-FMC-000993,defect,Étiquette NOK,5,203.06,Client,Matière première,Réanalyse,2023-11-25
+QEV-FMC-0000318,STEP-FMC-0009926,ORD-FMC-000993,defect,Sur-remplissage,8,199.53,QC_Final,Matière première,Dérogation,2023-07-18
+QEV-FMC-0000319,STEP-FMC-0009970,ORD-FMC-000997,defect,Fuite bouchon,2,15.0,Client,Humidité,Mise_au_rebut,2023-09-27
+QEV-FMC-0000320,STEP-FMC-0010023,ORD-FMC-001003,defect,Fuite bouchon,17,181.21,En-ligne,Humidité,Mise_au_rebut,2023-12-10
+QEV-FMC-0000321,STEP-FMC-0010034,ORD-FMC-001004,defect,Fuite bouchon,13,398.09,En-ligne,Usure outillage,Réanalyse,2023-04-27
+QEV-FMC-0000322,STEP-FMC-0010126,ORD-FMC-001013,defect,Couleur hors-spec,22,686.06,Client,Usure outillage,Mise_au_rebut,2023-05-18
+QEV-FMC-0000323,STEP-FMC-0010128,ORD-FMC-001013,defect,Sous-remplissage,34,180.25,Post-process,Réglage machine,Mise_au_rebut,2023-03-15
+QEV-FMC-0000324,STEP-FMC-0010182,ORD-FMC-001019,scrap,Couleur hors-spec,9,138.91,QC_Final,Usure outillage,Mise_au_rebut,2023-07-18
+QEV-FMC-0000325,STEP-FMC-0010297,ORD-FMC-001030,defect,Sous-remplissage,17,562.42,Post-process,Humidité,Dérogation,2023-07-10
+QEV-FMC-0000326,STEP-FMC-0010370,ORD-FMC-001037,defect,Sous-remplissage,39,1522.81,En-ligne,Étalonnage,Dérogation,2023-08-20
+QEV-FMC-0000327,STEP-FMC-0010372,ORD-FMC-001038,defect,Fuite bouchon,3,132.75,Client,Étalonnage,Mise_au_rebut,2023-10-04
+QEV-FMC-0000328,STEP-FMC-0010402,ORD-FMC-001041,defect,Sous-remplissage,7,81.53,En-ligne,Usure outillage,Mise_au_rebut,2023-11-10
+QEV-FMC-0000329,STEP-FMC-0010417,ORD-FMC-001042,defect,Couleur hors-spec,5,53.66,Client,Réglage machine,Mise_au_rebut,2023-06-03
+QEV-FMC-0000330,STEP-FMC-0010448,ORD-FMC-001045,defect,Fuite bouchon,9,352.58,Client,Étalonnage,Réanalyse,2023-11-10
+QEV-FMC-0000331,STEP-FMC-0010461,ORD-FMC-001047,defect,Étiquette NOK,27,437.78,Post-process,Humidité,Mise_au_rebut,2023-10-19
+QEV-FMC-0000332,STEP-FMC-0010466,ORD-FMC-001047,defect,Étiquette NOK,22,225.16,En-ligne,Réglage machine,Dérogation,2023-04-07
+QEV-FMC-0000333,STEP-FMC-0010503,ORD-FMC-001051,scrap,Fuite bouchon,2,202.36,QC_Final,Étalonnage,Mise_au_rebut,2023-05-30
+QEV-FMC-0000334,STEP-FMC-0010530,ORD-FMC-001053,defect,Sur-remplissage,1,36.14,Client,Humidité,Mise_au_rebut,2023-05-20
+QEV-FMC-0000335,STEP-FMC-0010561,ORD-FMC-001057,defect,Fuite bouchon,6,15.15,En-ligne,Réglage machine,Mise_au_rebut,2023-11-21
+QEV-FMC-0000336,STEP-FMC-0010575,ORD-FMC-001058,defect,Fuite bouchon,3,67.84,QC_Final,Réglage machine,Dérogation,2023-06-29
+QEV-FMC-0000337,STEP-FMC-0010589,ORD-FMC-001059,scrap,Sur-remplissage,14,1301.51,En-ligne,Usure outillage,Mise_au_rebut,2023-08-06
+QEV-FMC-0000338,STEP-FMC-0010595,ORD-FMC-001060,defect,Étiquette NOK,3,40.38,Client,Humidité,Dérogation,2023-02-05
+QEV-FMC-0000339,STEP-FMC-0010602,ORD-FMC-001061,scrap,Étiquette NOK,3,295.51,En-ligne,Étalonnage,Mise_au_rebut,2023-06-13
+QEV-FMC-0000340,STEP-FMC-0010607,ORD-FMC-001061,defect,Sur-remplissage,12,523.72,Post-process,Usure outillage,Retouche,2023-03-18
+QEV-FMC-0000341,STEP-FMC-0010673,ORD-FMC-001068,defect,Sur-remplissage,24,741.2,Post-process,Matière première,Mise_au_rebut,2023-02-24
+QEV-FMC-0000342,STEP-FMC-0010730,ORD-FMC-001073,defect,Sur-remplissage,3,118.55,En-ligne,Réglage machine,Retouche,2023-02-25
+QEV-FMC-0000343,STEP-FMC-0010765,ORD-FMC-001077,scrap,Fuite bouchon,2,116.76,Post-process,Matière première,Mise_au_rebut,2023-07-19
+QEV-FMC-0000344,STEP-FMC-0010778,ORD-FMC-001078,defect,Sur-remplissage,11,125.04,Client,Humidité,Retouche,2023-06-03
+QEV-FMC-0000345,STEP-FMC-0010796,ORD-FMC-001080,defect,Étiquette NOK,14,145.51,QC_Final,Humidité,Dérogation,2023-03-24
+QEV-FMC-0000346,STEP-FMC-0010848,ORD-FMC-001085,defect,Étiquette NOK,3,42.41,Post-process,Matière première,Retouche,2023-10-02
+QEV-FMC-0000347,STEP-FMC-0010871,ORD-FMC-001088,defect,Sur-remplissage,27,872.71,QC_Final,Réglage machine,Réanalyse,2023-04-07
+QEV-FMC-0000348,STEP-FMC-0010885,ORD-FMC-001089,defect,Couleur hors-spec,16,81.64,Post-process,Humidité,Réanalyse,2023-01-04
+QEV-FMC-0000349,STEP-FMC-0010913,ORD-FMC-001092,defect,Sous-remplissage,9,280.47,Client,Étalonnage,Mise_au_rebut,2023-04-15
+QEV-FMC-0000350,STEP-FMC-0010957,ORD-FMC-001096,defect,Sur-remplissage,2,63.02,QC_Final,Matière première,Mise_au_rebut,2023-07-27
+QEV-FMC-0000351,STEP-FMC-0010958,ORD-FMC-001096,defect,Sur-remplissage,8,168.5,En-ligne,Matière première,Réanalyse,2023-03-02
+QEV-FMC-0000352,STEP-FMC-0011090,ORD-FMC-001109,defect,Couleur hors-spec,19,522.45,Client,Humidité,Réanalyse,2023-01-12
+QEV-FMC-0000353,STEP-FMC-0011103,ORD-FMC-001111,defect,Fuite bouchon,25,189.83,Client,Étalonnage,Retouche,2023-08-17
+QEV-FMC-0000354,STEP-FMC-0011115,ORD-FMC-001112,defect,Sous-remplissage,9,237.15,QC_Final,Humidité,Retouche,2023-11-25
+QEV-FMC-0000355,STEP-FMC-0011191,ORD-FMC-001120,defect,Sur-remplissage,14,283.59,Post-process,Usure outillage,Retouche,2023-02-27
+QEV-FMC-0000356,STEP-FMC-0011191,ORD-FMC-001120,scrap,Fuite bouchon,14,1652.41,QC_Final,Humidité,Mise_au_rebut,2023-02-27
+QEV-FMC-0000357,STEP-FMC-0011226,ORD-FMC-001123,defect,Étiquette NOK,17,451.84,En-ligne,Matière première,Retouche,2023-07-25
+QEV-FMC-0000358,STEP-FMC-0011234,ORD-FMC-001124,defect,Sous-remplissage,26,161.65,Post-process,Humidité,Retouche,2023-08-30
+QEV-FMC-0000359,STEP-FMC-0011256,ORD-FMC-001126,defect,Étiquette NOK,1,12.49,En-ligne,Étalonnage,Mise_au_rebut,2023-12-26
+QEV-FMC-0000360,STEP-FMC-0011261,ORD-FMC-001127,defect,Sur-remplissage,30,1086.02,QC_Final,Matière première,Réanalyse,2023-02-07
+QEV-FMC-0000361,STEP-FMC-0011278,ORD-FMC-001128,defect,Étiquette NOK,16,263.44,Client,Humidité,Mise_au_rebut,2023-10-24
+QEV-FMC-0000362,STEP-FMC-0011384,ORD-FMC-001139,defect,Étiquette NOK,19,795.31,En-ligne,Matière première,Dérogation,2023-07-18
+QEV-FMC-0000363,STEP-FMC-0011387,ORD-FMC-001139,defect,Fuite bouchon,17,143.23,Client,Réglage machine,Mise_au_rebut,2023-06-05
+QEV-FMC-0000364,STEP-FMC-0011391,ORD-FMC-001140,defect,Étiquette NOK,21,839.36,QC_Final,Étalonnage,Retouche,2023-08-03
+QEV-FMC-0000365,STEP-FMC-0011403,ORD-FMC-001141,defect,Sur-remplissage,19,550.75,Post-process,Matière première,Dérogation,2023-06-06
+QEV-FMC-0000366,STEP-FMC-0011415,ORD-FMC-001142,defect,Sur-remplissage,15,152.27,QC_Final,Usure outillage,Mise_au_rebut,2023-05-15
+QEV-FMC-0000367,STEP-FMC-0011420,ORD-FMC-001142,defect,Couleur hors-spec,1,38.94,Post-process,Étalonnage,Dérogation,2023-04-15
+QEV-FMC-0000368,STEP-FMC-0011460,ORD-FMC-001146,scrap,Sur-remplissage,1,93.22,Client,Matière première,Mise_au_rebut,2023-04-15
+QEV-FMC-0000369,STEP-FMC-0011507,ORD-FMC-001151,defect,Étiquette NOK,9,181.21,En-ligne,Matière première,Retouche,2023-01-27
+QEV-FMC-0000370,STEP-FMC-0011544,ORD-FMC-001155,defect,Sous-remplissage,22,259.71,En-ligne,Humidité,Retouche,2023-06-12
+QEV-FMC-0000371,STEP-FMC-0011589,ORD-FMC-001159,defect,Sur-remplissage,9,254.42,QC_Final,Réglage machine,Retouche,2023-07-02
+QEV-FMC-0000372,STEP-FMC-0011597,ORD-FMC-001160,scrap,Étiquette NOK,1,59.75,Client,Humidité,Mise_au_rebut,2023-08-10
+QEV-FMC-0000373,STEP-FMC-0011602,ORD-FMC-001161,scrap,Fuite bouchon,6,493.9,En-ligne,Matière première,Mise_au_rebut,2023-03-09
+QEV-FMC-0000374,STEP-FMC-0011627,ORD-FMC-001163,defect,Fuite bouchon,8,235.3,QC_Final,Matière première,Mise_au_rebut,2023-12-11
+QEV-FMC-0000375,STEP-FMC-0011651,ORD-FMC-001166,defect,Fuite bouchon,14,113.21,En-ligne,Étalonnage,Réanalyse,2023-04-01
+QEV-FMC-0000376,STEP-FMC-0011757,ORD-FMC-001176,scrap,Sur-remplissage,7,461.38,Client,Réglage machine,Mise_au_rebut,2023-02-01
+QEV-FMC-0000377,STEP-FMC-0011768,ORD-FMC-001177,defect,Sous-remplissage,8,209.99,Client,Réglage machine,Retouche,2023-07-10
+QEV-FMC-0000378,STEP-FMC-0011829,ORD-FMC-001183,defect,Étiquette NOK,2,57.26,QC_Final,Matière première,Dérogation,2023-07-20
+QEV-FMC-0000379,STEP-FMC-0011919,ORD-FMC-001192,defect,Couleur hors-spec,11,187.26,Client,Humidité,Mise_au_rebut,2023-06-22
+QEV-FMC-0000380,STEP-FMC-0012082,ORD-FMC-001209,scrap,Couleur hors-spec,6,593.22,QC_Final,Matière première,Mise_au_rebut,2023-12-02
+QEV-FMC-0000381,STEP-FMC-0012129,ORD-FMC-001213,defect,Couleur hors-spec,3,71.23,QC_Final,Usure outillage,Dérogation,2023-06-18
+QEV-FMC-0000382,STEP-FMC-0012166,ORD-FMC-001217,defect,Sur-remplissage,8,70.12,QC_Final,Humidité,Mise_au_rebut,2023-04-16
+QEV-FMC-0000383,STEP-FMC-0012190,ORD-FMC-001219,scrap,Couleur hors-spec,5,112.61,Post-process,Usure outillage,Mise_au_rebut,2023-03-20
+QEV-FMC-0000384,STEP-FMC-0012230,ORD-FMC-001223,defect,Fuite bouchon,11,354.31,Post-process,Matière première,Dérogation,2023-09-22
+QEV-FMC-0000385,STEP-FMC-0012235,ORD-FMC-001224,defect,Fuite bouchon,4,15.64,QC_Final,Réglage machine,Retouche,2023-12-02
+QEV-FMC-0000386,STEP-FMC-0012237,ORD-FMC-001224,defect,Couleur hors-spec,5,87.59,Client,Étalonnage,Dérogation,2023-10-06
+QEV-FMC-0000387,STEP-FMC-0012248,ORD-FMC-001225,defect,Fuite bouchon,2,49.9,QC_Final,Usure outillage,Dérogation,2023-03-28
+QEV-FMC-0000388,STEP-FMC-0012274,ORD-FMC-001228,defect,Fuite bouchon,18,684.79,Client,Humidité,Dérogation,2023-08-02
+QEV-FMC-0000389,STEP-FMC-0012294,ORD-FMC-001230,scrap,Fuite bouchon,14,488.95,En-ligne,Matière première,Mise_au_rebut,2023-11-13
+QEV-FMC-0000390,STEP-FMC-0012369,ORD-FMC-001237,scrap,Sous-remplissage,8,628.22,Client,Matière première,Mise_au_rebut,2023-02-09
+QEV-FMC-0000391,STEP-FMC-0012437,ORD-FMC-001244,scrap,Sur-remplissage,3,30.16,QC_Final,Matière première,Mise_au_rebut,2023-08-27
+QEV-FMC-0000392,STEP-FMC-0012442,ORD-FMC-001245,defect,Couleur hors-spec,8,218.39,En-ligne,Matière première,Retouche,2023-11-04
+QEV-FMC-0000393,STEP-FMC-0012449,ORD-FMC-001245,defect,Étiquette NOK,3,92.72,QC_Final,Étalonnage,Dérogation,2023-03-23
+QEV-FMC-0000394,STEP-FMC-0012492,ORD-FMC-001250,defect,Couleur hors-spec,1,6.72,Client,Étalonnage,Dérogation,2023-11-05
+QEV-FMC-0000395,STEP-FMC-0012504,ORD-FMC-001251,scrap,Étiquette NOK,4,243.32,En-ligne,Matière première,Mise_au_rebut,2023-04-24
+QEV-FMC-0000396,STEP-FMC-0012511,ORD-FMC-001252,defect,Sous-remplissage,22,229.28,Client,Réglage machine,Réanalyse,2023-01-09
+QEV-FMC-0000397,STEP-FMC-0012554,ORD-FMC-001256,defect,Fuite bouchon,6,210.89,Client,Humidité,Dérogation,2023-10-14
+QEV-FMC-0000398,STEP-FMC-0012558,ORD-FMC-001256,defect,Couleur hors-spec,8,248.13,Post-process,Usure outillage,Dérogation,2023-07-02
+QEV-FMC-0000399,STEP-FMC-0012561,ORD-FMC-001257,scrap,Sur-remplissage,2,39.74,En-ligne,Usure outillage,Mise_au_rebut,2023-10-19
+QEV-FMC-0000400,STEP-FMC-0012574,ORD-FMC-001258,defect,Étiquette NOK,10,100.67,Post-process,Réglage machine,Retouche,2023-10-26
+QEV-FMC-0000401,STEP-FMC-0012589,ORD-FMC-001259,defect,Fuite bouchon,12,283.62,QC_Final,Réglage machine,Mise_au_rebut,2023-05-01
+QEV-FMC-0000402,STEP-FMC-0012609,ORD-FMC-001261,defect,Fuite bouchon,12,406.69,Client,Usure outillage,Réanalyse,2023-09-18
+QEV-FMC-0000403,STEP-FMC-0012641,ORD-FMC-001265,defect,Étiquette NOK,10,428.77,Post-process,Humidité,Retouche,2023-01-19
+QEV-FMC-0000404,STEP-FMC-0012649,ORD-FMC-001265,scrap,Sur-remplissage,3,248.84,Client,Réglage machine,Mise_au_rebut,2023-12-21
+QEV-FMC-0000405,STEP-FMC-0012650,ORD-FMC-001265,defect,Couleur hors-spec,7,296.62,Post-process,Étalonnage,Mise_au_rebut,2023-07-18
+QEV-FMC-0000406,STEP-FMC-0012652,ORD-FMC-001266,defect,Fuite bouchon,7,213.49,En-ligne,Usure outillage,Retouche,2023-11-29
+QEV-FMC-0000407,STEP-FMC-0012658,ORD-FMC-001266,defect,Étiquette NOK,11,120.09,Client,Réglage machine,Dérogation,2023-01-17
+QEV-FMC-0000408,STEP-FMC-0012660,ORD-FMC-001266,defect,Sur-remplissage,16,717.16,Post-process,Étalonnage,Réanalyse,2023-10-06
+QEV-FMC-0000409,STEP-FMC-0012711,ORD-FMC-001272,defect,Sous-remplissage,32,1019.07,QC_Final,Humidité,Mise_au_rebut,2023-11-28
+QEV-FMC-0000410,STEP-FMC-0012715,ORD-FMC-001272,scrap,Sous-remplissage,6,373.83,QC_Final,Matière première,Mise_au_rebut,2023-09-22
+QEV-FMC-0000411,STEP-FMC-0012744,ORD-FMC-001275,defect,Fuite bouchon,18,691.29,Client,Matière première,Réanalyse,2023-10-04
+QEV-FMC-0000412,STEP-FMC-0012760,ORD-FMC-001276,scrap,Sur-remplissage,9,396.69,Client,Usure outillage,Mise_au_rebut,2023-06-05
+QEV-FMC-0000413,STEP-FMC-0012778,ORD-FMC-001278,defect,Sous-remplissage,16,716.88,QC_Final,Matière première,Réanalyse,2023-08-09
+QEV-FMC-0000414,STEP-FMC-0012780,ORD-FMC-001278,defect,Étiquette NOK,21,297.69,QC_Final,Usure outillage,Dérogation,2023-10-31
+QEV-FMC-0000415,STEP-FMC-0012787,ORD-FMC-001279,defect,Étiquette NOK,6,212.04,QC_Final,Matière première,Retouche,2023-03-12
+QEV-FMC-0000416,STEP-FMC-0012796,ORD-FMC-001280,defect,Couleur hors-spec,10,172.1,Client,Réglage machine,Dérogation,2023-09-09
+QEV-FMC-0000417,STEP-FMC-0012801,ORD-FMC-001281,defect,Étiquette NOK,23,434.55,QC_Final,Usure outillage,Mise_au_rebut,2023-02-15
+QEV-FMC-0000418,STEP-FMC-0012810,ORD-FMC-001281,defect,Étiquette NOK,20,409.49,QC_Final,Humidité,Mise_au_rebut,2023-08-13
+QEV-FMC-0000419,STEP-FMC-0012816,ORD-FMC-001282,defect,Couleur hors-spec,5,97.76,QC_Final,Matière première,Mise_au_rebut,2023-10-24
+QEV-FMC-0000420,STEP-FMC-0012906,ORD-FMC-001291,defect,Sous-remplissage,23,151.28,Client,Matière première,Retouche,2023-02-27
+QEV-FMC-0000421,STEP-FMC-0012915,ORD-FMC-001292,scrap,Fuite bouchon,6,260.59,Client,Étalonnage,Mise_au_rebut,2023-08-14
+QEV-FMC-0000422,STEP-FMC-0013030,ORD-FMC-001303,scrap,Fuite bouchon,2,89.2,QC_Final,Étalonnage,Mise_au_rebut,2023-12-08
+QEV-FMC-0000423,STEP-FMC-0013044,ORD-FMC-001305,scrap,Fuite bouchon,4,384.66,Post-process,Matière première,Mise_au_rebut,2023-05-01
+QEV-FMC-0000424,STEP-FMC-0013154,ORD-FMC-001316,defect,Sous-remplissage,11,129.44,Post-process,Réglage machine,Dérogation,2023-02-10
+QEV-FMC-0000425,STEP-FMC-0013165,ORD-FMC-001317,scrap,Sous-remplissage,1,60.56,QC_Final,Réglage machine,Mise_au_rebut,2023-01-09
+QEV-FMC-0000426,STEP-FMC-0013205,ORD-FMC-001321,scrap,Sous-remplissage,4,88.74,Post-process,Matière première,Mise_au_rebut,2023-11-26
+QEV-FMC-0000427,STEP-FMC-0013207,ORD-FMC-001321,scrap,Étiquette NOK,11,542.56,Client,Étalonnage,Mise_au_rebut,2023-03-24
+QEV-FMC-0000428,STEP-FMC-0013225,ORD-FMC-001323,scrap,Sous-remplissage,9,638.79,Post-process,Humidité,Mise_au_rebut,2023-02-08
+QEV-FMC-0000429,STEP-FMC-0013257,ORD-FMC-001326,defect,Sur-remplissage,18,791.44,En-ligne,Réglage machine,Mise_au_rebut,2023-11-16
+QEV-FMC-0000430,STEP-FMC-0013262,ORD-FMC-001327,defect,Sous-remplissage,22,452.93,Post-process,Réglage machine,Retouche,2023-07-07
+QEV-FMC-0000431,STEP-FMC-0013292,ORD-FMC-001330,defect,Sur-remplissage,21,658.14,QC_Final,Réglage machine,Mise_au_rebut,2023-02-26
+QEV-FMC-0000432,STEP-FMC-0013325,ORD-FMC-001333,defect,Fuite bouchon,5,201.45,Post-process,Humidité,Dérogation,2023-12-11
+QEV-FMC-0000433,STEP-FMC-0013339,ORD-FMC-001334,defect,Sous-remplissage,8,244.9,QC_Final,Étalonnage,Mise_au_rebut,2023-07-19
+QEV-FMC-0000434,STEP-FMC-0013363,ORD-FMC-001337,scrap,Étiquette NOK,5,263.97,En-ligne,Usure outillage,Mise_au_rebut,2023-01-14
+QEV-FMC-0000435,STEP-FMC-0013395,ORD-FMC-001340,scrap,Sur-remplissage,1,72.05,Post-process,Humidité,Mise_au_rebut,2023-07-29
+QEV-FMC-0000436,STEP-FMC-0013403,ORD-FMC-001341,scrap,Fuite bouchon,6,686.05,QC_Final,Matière première,Mise_au_rebut,2023-09-30
+QEV-FMC-0000437,STEP-FMC-0013447,ORD-FMC-001345,defect,Couleur hors-spec,14,130.68,En-ligne,Réglage machine,Mise_au_rebut,2023-04-03
+QEV-FMC-0000438,STEP-FMC-0013452,ORD-FMC-001346,scrap,Fuite bouchon,8,288.72,Client,Usure outillage,Mise_au_rebut,2023-03-23
+QEV-FMC-0000439,STEP-FMC-0013642,ORD-FMC-001365,defect,Sur-remplissage,5,27.77,Post-process,Usure outillage,Retouche,2023-08-26
+QEV-FMC-0000440,STEP-FMC-0013642,ORD-FMC-001365,scrap,Étiquette NOK,4,130.85,Client,Réglage machine,Mise_au_rebut,2023-08-26
+QEV-FMC-0000441,STEP-FMC-0013662,ORD-FMC-001367,scrap,Étiquette NOK,4,421.72,Post-process,Réglage machine,Mise_au_rebut,2023-09-07
+QEV-FMC-0000442,STEP-FMC-0013678,ORD-FMC-001368,defect,Fuite bouchon,16,266.45,QC_Final,Usure outillage,Réanalyse,2023-06-18
+QEV-FMC-0000443,STEP-FMC-0013698,ORD-FMC-001370,scrap,Sur-remplissage,1,58.14,Post-process,Humidité,Mise_au_rebut,2023-06-28
+QEV-FMC-0000444,STEP-FMC-0013702,ORD-FMC-001371,defect,Couleur hors-spec,17,248.83,QC_Final,Étalonnage,Mise_au_rebut,2023-04-20
+QEV-FMC-0000445,STEP-FMC-0013818,ORD-FMC-001382,scrap,Couleur hors-spec,1,117.98,Client,Usure outillage,Mise_au_rebut,2023-01-16
+QEV-FMC-0000446,STEP-FMC-0013934,ORD-FMC-001394,defect,Étiquette NOK,7,252.3,Post-process,Matière première,Dérogation,2023-02-23
+QEV-FMC-0000447,STEP-FMC-0013935,ORD-FMC-001394,defect,Étiquette NOK,17,673.41,Client,Réglage machine,Mise_au_rebut,2023-06-14
+QEV-FMC-0000448,STEP-FMC-0013940,ORD-FMC-001394,scrap,Fuite bouchon,11,1239.97,Post-process,Étalonnage,Mise_au_rebut,2023-09-10
+QEV-FMC-0000449,STEP-FMC-0013946,ORD-FMC-001395,defect,Étiquette NOK,21,827.64,Post-process,Réglage machine,Réanalyse,2023-10-25
+QEV-FMC-0000450,STEP-FMC-0013975,ORD-FMC-001398,defect,Sous-remplissage,3,31.62,Post-process,Humidité,Retouche,2023-03-27
+QEV-FMC-0000451,STEP-FMC-0013987,ORD-FMC-001399,defect,Couleur hors-spec,3,100.71,Post-process,Réglage machine,Réanalyse,2023-12-05
+QEV-FMC-0000452,STEP-FMC-0014026,ORD-FMC-001403,defect,Couleur hors-spec,32,312.82,Post-process,Réglage machine,Retouche,2023-04-01
+QEV-FMC-0000453,STEP-FMC-0014032,ORD-FMC-001404,scrap,Étiquette NOK,1,46.5,En-ligne,Matière première,Mise_au_rebut,2023-11-04
+QEV-FMC-0000454,STEP-FMC-0014070,ORD-FMC-001407,defect,Étiquette NOK,2,63.37,Client,Réglage machine,Réanalyse,2023-07-24
+QEV-FMC-0000455,STEP-FMC-0014078,ORD-FMC-001408,defect,Étiquette NOK,12,274.57,En-ligne,Matière première,Mise_au_rebut,2023-01-24
+QEV-FMC-0000456,STEP-FMC-0014088,ORD-FMC-001409,defect,Étiquette NOK,13,555.99,En-ligne,Usure outillage,Dérogation,2023-11-08
+QEV-FMC-0000457,STEP-FMC-0014105,ORD-FMC-001411,defect,Couleur hors-spec,27,960.24,En-ligne,Réglage machine,Retouche,2023-05-07
+QEV-FMC-0000458,STEP-FMC-0014119,ORD-FMC-001412,defect,Sous-remplissage,32,1250.0,Client,Usure outillage,Retouche,2023-05-21
+QEV-FMC-0000459,STEP-FMC-0014139,ORD-FMC-001414,defect,Fuite bouchon,7,164.86,En-ligne,Réglage machine,Retouche,2023-05-14
+QEV-FMC-0000460,STEP-FMC-0014143,ORD-FMC-001415,defect,Sur-remplissage,28,571.32,Post-process,Usure outillage,Dérogation,2023-02-16
+QEV-FMC-0000461,STEP-FMC-0014149,ORD-FMC-001415,scrap,Étiquette NOK,2,19.38,En-ligne,Usure outillage,Mise_au_rebut,2023-02-25
+QEV-FMC-0000462,STEP-FMC-0014158,ORD-FMC-001416,defect,Sur-remplissage,27,158.98,QC_Final,Réglage machine,Réanalyse,2023-03-29
+QEV-FMC-0000463,STEP-FMC-0014240,ORD-FMC-001424,defect,Fuite bouchon,13,75.78,En-ligne,Usure outillage,Réanalyse,2023-03-26
+QEV-FMC-0000464,STEP-FMC-0014268,ORD-FMC-001427,scrap,Sous-remplissage,8,203.13,QC_Final,Réglage machine,Mise_au_rebut,2023-06-06
+QEV-FMC-0000465,STEP-FMC-0014269,ORD-FMC-001427,defect,Étiquette NOK,18,226.04,Client,Matière première,Réanalyse,2023-12-08
+QEV-FMC-0000466,STEP-FMC-0014276,ORD-FMC-001428,defect,Étiquette NOK,17,186.9,Post-process,Étalonnage,Mise_au_rebut,2023-03-20
+QEV-FMC-0000467,STEP-FMC-0014295,ORD-FMC-001430,scrap,Fuite bouchon,4,438.91,Client,Matière première,Mise_au_rebut,2023-07-26
+QEV-FMC-0000468,STEP-FMC-0014369,ORD-FMC-001437,scrap,Fuite bouchon,6,237.77,Post-process,Matière première,Mise_au_rebut,2023-10-04
+QEV-FMC-0000469,STEP-FMC-0014387,ORD-FMC-001439,scrap,Étiquette NOK,8,661.91,Post-process,Réglage machine,Mise_au_rebut,2023-11-06
+QEV-FMC-0000470,STEP-FMC-0014388,ORD-FMC-001439,defect,Fuite bouchon,17,760.89,Client,Matière première,Dérogation,2023-02-06
+QEV-FMC-0000471,STEP-FMC-0014495,ORD-FMC-001450,defect,Sous-remplissage,15,583.94,En-ligne,Humidité,Mise_au_rebut,2023-08-28
+QEV-FMC-0000472,STEP-FMC-0014500,ORD-FMC-001450,scrap,Couleur hors-spec,7,424.12,QC_Final,Réglage machine,Mise_au_rebut,2023-04-12
+QEV-FMC-0000473,STEP-FMC-0014510,ORD-FMC-001451,scrap,Étiquette NOK,4,149.55,QC_Final,Réglage machine,Mise_au_rebut,2023-02-14
+QEV-FMC-0000474,STEP-FMC-0014518,ORD-FMC-001452,defect,Étiquette NOK,21,517.78,En-ligne,Réglage machine,Dérogation,2023-06-22
+QEV-FMC-0000475,STEP-FMC-0014536,ORD-FMC-001454,defect,Couleur hors-spec,17,343.42,Client,Usure outillage,Retouche,2023-07-30
+QEV-FMC-0000476,STEP-FMC-0014565,ORD-FMC-001457,defect,Sous-remplissage,8,254.11,Client,Usure outillage,Mise_au_rebut,2023-03-28
+QEV-FMC-0000477,STEP-FMC-0014627,ORD-FMC-001463,scrap,Étiquette NOK,5,544.51,Client,Étalonnage,Mise_au_rebut,2023-10-12
+QEV-FMC-0000478,STEP-FMC-0014648,ORD-FMC-001465,defect,Couleur hors-spec,25,714.27,En-ligne,Humidité,Réanalyse,2023-05-28
+QEV-FMC-0000479,STEP-FMC-0014659,ORD-FMC-001466,defect,Fuite bouchon,19,830.19,Client,Réglage machine,Mise_au_rebut,2023-01-10
+QEV-FMC-0000480,STEP-FMC-0014660,ORD-FMC-001466,defect,Couleur hors-spec,14,60.76,Post-process,Matière première,Retouche,2023-05-07
+QEV-FMC-0000481,STEP-FMC-0014669,ORD-FMC-001467,defect,Fuite bouchon,12,82.64,QC_Final,Humidité,Mise_au_rebut,2023-01-27
+QEV-FMC-0000482,STEP-FMC-0014712,ORD-FMC-001472,defect,Fuite bouchon,16,219.56,QC_Final,Étalonnage,Dérogation,2023-07-10
+QEV-FMC-0000483,STEP-FMC-0014716,ORD-FMC-001472,defect,Sous-remplissage,14,505.43,QC_Final,Matière première,Réanalyse,2023-08-05
+QEV-FMC-0000484,STEP-FMC-0014782,ORD-FMC-001479,defect,Sous-remplissage,14,598.53,QC_Final,Étalonnage,Réanalyse,2023-10-04
+QEV-FMC-0000485,STEP-FMC-0014790,ORD-FMC-001479,scrap,Sous-remplissage,6,519.95,Client,Matière première,Mise_au_rebut,2023-02-10
+QEV-FMC-0000486,STEP-FMC-0014817,ORD-FMC-001482,scrap,Sous-remplissage,9,1028.34,QC_Final,Réglage machine,Mise_au_rebut,2023-04-12
+QEV-FMC-0000487,STEP-FMC-0014818,ORD-FMC-001482,defect,Sur-remplissage,6,159.1,Client,Matière première,Retouche,2023-04-16
+QEV-FMC-0000488,STEP-FMC-0014821,ORD-FMC-001483,defect,Fuite bouchon,8,317.73,Post-process,Usure outillage,Mise_au_rebut,2023-12-05
+QEV-FMC-0000489,STEP-FMC-0014829,ORD-FMC-001483,scrap,Couleur hors-spec,6,708.15,Post-process,Réglage machine,Mise_au_rebut,2023-09-12
+QEV-FMC-0000490,STEP-FMC-0014841,ORD-FMC-001485,scrap,Fuite bouchon,2,95.52,Client,Matière première,Mise_au_rebut,2023-07-08
+QEV-FMC-0000491,STEP-FMC-0014871,ORD-FMC-001488,defect,Sous-remplissage,25,1084.63,En-ligne,Étalonnage,Dérogation,2023-03-05
+QEV-FMC-0000492,STEP-FMC-0014900,ORD-FMC-001490,scrap,Couleur hors-spec,11,1020.14,En-ligne,Usure outillage,Mise_au_rebut,2023-04-02
+QEV-FMC-0000493,STEP-FMC-0014901,ORD-FMC-001491,defect,Sous-remplissage,30,682.27,QC_Final,Matière première,Retouche,2023-01-12
+QEV-FMC-0000494,STEP-FMC-0014906,ORD-FMC-001491,defect,Étiquette NOK,43,1886.39,QC_Final,Étalonnage,Dérogation,2023-02-22
+QEV-FMC-0000495,STEP-FMC-0014908,ORD-FMC-001491,defect,Sur-remplissage,7,214.35,QC_Final,Matière première,Dérogation,2023-03-07
+QEV-FMC-0000496,STEP-FMC-0014917,ORD-FMC-001492,defect,Sous-remplissage,13,69.7,Client,Matière première,Réanalyse,2023-11-06
+QEV-FMC-0000497,STEP-FMC-0014920,ORD-FMC-001492,defect,Étiquette NOK,4,51.86,QC_Final,Étalonnage,Réanalyse,2023-11-16
+QEV-FMC-0000498,STEP-FMC-0014947,ORD-FMC-001495,defect,Couleur hors-spec,8,330.99,En-ligne,Matière première,Mise_au_rebut,2023-08-04
+QEV-FMC-0000499,STEP-FMC-0014973,ORD-FMC-001498,defect,Fuite bouchon,3,76.57,Client,Humidité,Retouche,2023-06-12
+QEV-FMC-0000500,STEP-FMC-0015064,ORD-FMC-001507,defect,Fuite bouchon,19,403.94,Post-process,Humidité,Retouche,2023-10-01
+QEV-FMC-0000501,STEP-FMC-0015070,ORD-FMC-001507,scrap,Couleur hors-spec,2,85.07,QC_Final,Réglage machine,Mise_au_rebut,2023-06-27
+QEV-FMC-0000502,STEP-FMC-0015177,ORD-FMC-001518,scrap,Sur-remplissage,3,221.12,QC_Final,Étalonnage,Mise_au_rebut,2023-10-21
+QEV-FMC-0000503,STEP-FMC-0015204,ORD-FMC-001521,scrap,Sur-remplissage,8,204.92,En-ligne,Réglage machine,Mise_au_rebut,2023-11-20
+QEV-FMC-0000504,STEP-FMC-0015213,ORD-FMC-001522,defect,Sur-remplissage,14,409.71,QC_Final,Usure outillage,Retouche,2023-09-22
+QEV-FMC-0000505,STEP-FMC-0015221,ORD-FMC-001523,defect,Fuite bouchon,1,22.42,Client,Matière première,Dérogation,2023-10-10
+QEV-FMC-0000506,STEP-FMC-0015343,ORD-FMC-001535,defect,Étiquette NOK,11,116.62,En-ligne,Usure outillage,Réanalyse,2023-08-19
+QEV-FMC-0000507,STEP-FMC-0015369,ORD-FMC-001537,defect,Étiquette NOK,21,325.48,Post-process,Humidité,Mise_au_rebut,2023-06-12
+QEV-FMC-0000508,STEP-FMC-0015376,ORD-FMC-001538,scrap,Sous-remplissage,10,752.98,Client,Usure outillage,Mise_au_rebut,2023-06-10
+QEV-FMC-0000509,STEP-FMC-0015424,ORD-FMC-001543,defect,Étiquette NOK,29,433.77,QC_Final,Matière première,Mise_au_rebut,2023-10-21
+QEV-FMC-0000510,STEP-FMC-0015439,ORD-FMC-001544,defect,Fuite bouchon,12,131.95,QC_Final,Usure outillage,Retouche,2023-03-09
+QEV-FMC-0000511,STEP-FMC-0015453,ORD-FMC-001546,scrap,Étiquette NOK,3,28.53,Client,Étalonnage,Mise_au_rebut,2023-07-20
+QEV-FMC-0000512,STEP-FMC-0015457,ORD-FMC-001546,defect,Étiquette NOK,25,876.14,QC_Final,Humidité,Réanalyse,2023-11-01
+QEV-FMC-0000513,STEP-FMC-0015475,ORD-FMC-001548,defect,Sur-remplissage,10,92.68,QC_Final,Humidité,Retouche,2023-11-10
+QEV-FMC-0000514,STEP-FMC-0015477,ORD-FMC-001548,scrap,Fuite bouchon,6,247.26,En-ligne,Humidité,Mise_au_rebut,2023-02-21
+QEV-FMC-0000515,STEP-FMC-0015543,ORD-FMC-001555,scrap,Couleur hors-spec,4,61.15,En-ligne,Humidité,Mise_au_rebut,2023-10-25
+QEV-FMC-0000516,STEP-FMC-0015565,ORD-FMC-001557,defect,Sur-remplissage,13,271.11,Post-process,Matière première,Retouche,2023-12-17
+QEV-FMC-0000517,STEP-FMC-0015583,ORD-FMC-001559,defect,Fuite bouchon,7,25.44,Client,Humidité,Réanalyse,2023-09-23
+QEV-FMC-0000518,STEP-FMC-0015669,ORD-FMC-001567,defect,Couleur hors-spec,2,36.84,Client,Réglage machine,Mise_au_rebut,2023-03-17
+QEV-FMC-0000519,STEP-FMC-0015678,ORD-FMC-001568,scrap,Sur-remplissage,4,251.43,En-ligne,Étalonnage,Mise_au_rebut,2023-02-19
+QEV-FMC-0000520,STEP-FMC-0015703,ORD-FMC-001571,defect,Fuite bouchon,5,121.76,Post-process,Réglage machine,Retouche,2023-03-23
+QEV-FMC-0000521,STEP-FMC-0015713,ORD-FMC-001572,scrap,Sous-remplissage,5,103.38,Post-process,Réglage machine,Mise_au_rebut,2023-02-09
+QEV-FMC-0000522,STEP-FMC-0015724,ORD-FMC-001573,defect,Sous-remplissage,10,218.2,Client,Étalonnage,Dérogation,2023-05-07
+QEV-FMC-0000523,STEP-FMC-0015730,ORD-FMC-001573,defect,Couleur hors-spec,6,35.44,Post-process,Usure outillage,Retouche,2023-05-05
+QEV-FMC-0000524,STEP-FMC-0015754,ORD-FMC-001576,defect,Sur-remplissage,3,19.74,QC_Final,Étalonnage,Retouche,2023-02-19
+QEV-FMC-0000525,STEP-FMC-0015768,ORD-FMC-001577,defect,Fuite bouchon,25,530.75,Client,Étalonnage,Réanalyse,2023-02-09
+QEV-FMC-0000526,STEP-FMC-0015773,ORD-FMC-001578,defect,Étiquette NOK,14,538.36,Client,Humidité,Retouche,2023-09-10
+QEV-FMC-0000527,STEP-FMC-0015814,ORD-FMC-001582,defect,Couleur hors-spec,17,312.53,Post-process,Humidité,Mise_au_rebut,2023-03-14
+QEV-FMC-0000528,STEP-FMC-0015818,ORD-FMC-001582,scrap,Couleur hors-spec,4,197.65,Post-process,Matière première,Mise_au_rebut,2023-09-28
+QEV-FMC-0000529,STEP-FMC-0015829,ORD-FMC-001583,defect,Sur-remplissage,3,10.89,Client,Étalonnage,Réanalyse,2023-06-02
+QEV-FMC-0000530,STEP-FMC-0015974,ORD-FMC-001598,defect,Sur-remplissage,14,453.32,Client,Humidité,Retouche,2023-10-31
+QEV-FMC-0000531,STEP-FMC-0015988,ORD-FMC-001599,defect,Étiquette NOK,8,295.74,QC_Final,Usure outillage,Retouche,2023-06-22
+QEV-FMC-0000532,STEP-FMC-0016010,ORD-FMC-001601,defect,Fuite bouchon,10,123.48,Post-process,Matière première,Réanalyse,2023-02-04
+QEV-FMC-0000533,STEP-FMC-0016077,ORD-FMC-001608,scrap,Couleur hors-spec,3,297.44,En-ligne,Humidité,Mise_au_rebut,2023-10-13
+QEV-FMC-0000534,STEP-FMC-0016079,ORD-FMC-001608,defect,Sous-remplissage,25,827.75,En-ligne,Matière première,Réanalyse,2023-01-06
+QEV-FMC-0000535,STEP-FMC-0016080,ORD-FMC-001608,scrap,Sous-remplissage,1,17.4,Post-process,Humidité,Mise_au_rebut,2023-05-12
+QEV-FMC-0000536,STEP-FMC-0016090,ORD-FMC-001609,scrap,Couleur hors-spec,2,38.39,QC_Final,Humidité,Mise_au_rebut,2023-04-14
+QEV-FMC-0000537,STEP-FMC-0016142,ORD-FMC-001615,scrap,Étiquette NOK,3,274.87,Client,Réglage machine,Mise_au_rebut,2023-04-24
+QEV-FMC-0000538,STEP-FMC-0016160,ORD-FMC-001616,defect,Étiquette NOK,18,795.91,Client,Humidité,Retouche,2023-10-29
+QEV-FMC-0000539,STEP-FMC-0016169,ORD-FMC-001617,defect,Couleur hors-spec,41,1613.37,QC_Final,Étalonnage,Mise_au_rebut,2023-11-06
+QEV-FMC-0000540,STEP-FMC-0016171,ORD-FMC-001618,defect,Sur-remplissage,18,500.54,Post-process,Humidité,Dérogation,2023-03-29
+QEV-FMC-0000541,STEP-FMC-0016182,ORD-FMC-001619,defect,Étiquette NOK,2,54.18,En-ligne,Usure outillage,Dérogation,2023-05-21
+QEV-FMC-0000542,STEP-FMC-0016219,ORD-FMC-001622,scrap,Sous-remplissage,6,578.1,En-ligne,Usure outillage,Mise_au_rebut,2023-10-19
+QEV-FMC-0000543,STEP-FMC-0016264,ORD-FMC-001627,scrap,Étiquette NOK,7,173.19,QC_Final,Matière première,Mise_au_rebut,2023-03-07
+QEV-FMC-0000544,STEP-FMC-0016280,ORD-FMC-001628,defect,Sur-remplissage,13,196.99,Client,Étalonnage,Retouche,2023-09-02
+QEV-FMC-0000545,STEP-FMC-0016372,ORD-FMC-001638,scrap,Sur-remplissage,4,305.87,Post-process,Usure outillage,Mise_au_rebut,2023-05-11
+QEV-FMC-0000546,STEP-FMC-0016395,ORD-FMC-001640,defect,Sur-remplissage,8,352.89,QC_Final,Humidité,Mise_au_rebut,2023-11-12
+QEV-FMC-0000547,STEP-FMC-0016416,ORD-FMC-001642,defect,Sous-remplissage,8,337.76,QC_Final,Humidité,Dérogation,2023-04-13
+QEV-FMC-0000548,STEP-FMC-0016462,ORD-FMC-001647,defect,Couleur hors-spec,16,396.14,QC_Final,Réglage machine,Retouche,2023-06-02
+QEV-FMC-0000549,STEP-FMC-0016470,ORD-FMC-001647,defect,Fuite bouchon,9,376.08,QC_Final,Humidité,Dérogation,2023-05-13
+QEV-FMC-0000550,STEP-FMC-0016474,ORD-FMC-001648,scrap,Étiquette NOK,1,116.82,Post-process,Usure outillage,Mise_au_rebut,2023-09-30
+QEV-FMC-0000551,STEP-FMC-0016484,ORD-FMC-001649,defect,Fuite bouchon,22,745.28,QC_Final,Réglage machine,Mise_au_rebut,2023-08-21
+QEV-FMC-0000552,STEP-FMC-0016499,ORD-FMC-001650,defect,Étiquette NOK,4,62.59,En-ligne,Étalonnage,Mise_au_rebut,2023-12-02
+QEV-FMC-0000553,STEP-FMC-0016517,ORD-FMC-001652,defect,Couleur hors-spec,8,357.7,Post-process,Matière première,Retouche,2023-05-31
+QEV-FMC-0000554,STEP-FMC-0016518,ORD-FMC-001652,defect,Sur-remplissage,23,812.02,Client,Usure outillage,Mise_au_rebut,2023-05-19
+QEV-FMC-0000555,STEP-FMC-0016532,ORD-FMC-001654,defect,Fuite bouchon,3,116.0,QC_Final,Étalonnage,Dérogation,2023-08-23
+QEV-FMC-0000556,STEP-FMC-0016539,ORD-FMC-001654,scrap,Sur-remplissage,6,557.87,Post-process,Matière première,Mise_au_rebut,2023-06-13
+QEV-FMC-0000557,STEP-FMC-0016675,ORD-FMC-001668,scrap,Sur-remplissage,8,825.84,En-ligne,Humidité,Mise_au_rebut,2023-01-11
+QEV-FMC-0000558,STEP-FMC-0016686,ORD-FMC-001669,defect,Sous-remplissage,3,65.33,En-ligne,Étalonnage,Réanalyse,2023-10-26
+QEV-FMC-0000559,STEP-FMC-0016742,ORD-FMC-001675,defect,Sous-remplissage,11,205.16,Client,Matière première,Retouche,2023-09-16
+QEV-FMC-0000560,STEP-FMC-0016807,ORD-FMC-001681,defect,Couleur hors-spec,11,117.22,QC_Final,Étalonnage,Dérogation,2023-05-26
+QEV-FMC-0000561,STEP-FMC-0016827,ORD-FMC-001683,defect,Fuite bouchon,8,339.9,Post-process,Étalonnage,Dérogation,2023-01-23
+QEV-FMC-0000562,STEP-FMC-0016863,ORD-FMC-001687,defect,Sur-remplissage,7,104.03,QC_Final,Matière première,Mise_au_rebut,2023-04-23
+QEV-FMC-0000563,STEP-FMC-0016879,ORD-FMC-001688,scrap,Étiquette NOK,5,74.19,QC_Final,Étalonnage,Mise_au_rebut,2023-12-12
+QEV-FMC-0000564,STEP-FMC-0016916,ORD-FMC-001692,defect,Étiquette NOK,5,101.97,Client,Humidité,Réanalyse,2023-02-01
+QEV-FMC-0000565,STEP-FMC-0016921,ORD-FMC-001693,defect,Sous-remplissage,24,837.09,QC_Final,Étalonnage,Mise_au_rebut,2023-07-12
+QEV-FMC-0000566,STEP-FMC-0016970,ORD-FMC-001697,scrap,Sous-remplissage,16,1151.12,Post-process,Matière première,Mise_au_rebut,2023-02-05
+QEV-FMC-0000567,STEP-FMC-0017013,ORD-FMC-001702,defect,Sur-remplissage,1,29.8,QC_Final,Étalonnage,Mise_au_rebut,2023-11-11
+QEV-FMC-0000568,STEP-FMC-0017069,ORD-FMC-001707,defect,Sous-remplissage,2,18.18,Client,Étalonnage,Réanalyse,2023-10-05
+QEV-FMC-0000569,STEP-FMC-0017089,ORD-FMC-001709,defect,Étiquette NOK,3,47.5,Client,Réglage machine,Dérogation,2023-08-01
+QEV-FMC-0000570,STEP-FMC-0017180,ORD-FMC-001718,defect,Couleur hors-spec,26,1033.31,Client,Étalonnage,Dérogation,2023-11-25
+QEV-FMC-0000571,STEP-FMC-0017196,ORD-FMC-001720,defect,Sur-remplissage,19,408.8,Post-process,Étalonnage,Mise_au_rebut,2023-03-20
+QEV-FMC-0000572,STEP-FMC-0017221,ORD-FMC-001723,defect,Sous-remplissage,19,270.76,QC_Final,Réglage machine,Retouche,2023-01-21
+QEV-FMC-0000573,STEP-FMC-0017302,ORD-FMC-001731,defect,Étiquette NOK,29,779.72,Client,Humidité,Réanalyse,2023-10-31
+QEV-FMC-0000574,STEP-FMC-0017307,ORD-FMC-001731,defect,Étiquette NOK,12,512.94,Post-process,Réglage machine,Mise_au_rebut,2023-10-11
+QEV-FMC-0000575,STEP-FMC-0017340,ORD-FMC-001734,defect,Couleur hors-spec,4,175.86,En-ligne,Matière première,Réanalyse,2023-12-12
+QEV-FMC-0000576,STEP-FMC-0017349,ORD-FMC-001735,defect,Étiquette NOK,5,171.91,Post-process,Réglage machine,Réanalyse,2023-09-30
+QEV-FMC-0000577,STEP-FMC-0017351,ORD-FMC-001736,defect,Étiquette NOK,15,308.4,Client,Étalonnage,Dérogation,2023-05-01
+QEV-FMC-0000578,STEP-FMC-0017362,ORD-FMC-001737,defect,Sur-remplissage,5,21.98,En-ligne,Matière première,Dérogation,2023-03-05
+QEV-FMC-0000579,STEP-FMC-0017400,ORD-FMC-001740,defect,Fuite bouchon,9,326.16,Client,Usure outillage,Retouche,2023-02-09
+QEV-FMC-0000580,STEP-FMC-0017574,ORD-FMC-001758,defect,Sous-remplissage,24,77.04,QC_Final,Étalonnage,Mise_au_rebut,2023-04-30
+QEV-FMC-0000581,STEP-FMC-0017594,ORD-FMC-001760,defect,Fuite bouchon,13,91.93,Post-process,Réglage machine,Réanalyse,2023-05-30
+QEV-FMC-0000582,STEP-FMC-0017803,ORD-FMC-001781,defect,Fuite bouchon,18,614.99,En-ligne,Matière première,Réanalyse,2023-10-23
+QEV-FMC-0000583,STEP-FMC-0017894,ORD-FMC-001790,defect,Sous-remplissage,17,365.38,QC_Final,Étalonnage,Retouche,2023-04-25
+QEV-FMC-0000584,STEP-FMC-0017908,ORD-FMC-001791,defect,Sous-remplissage,6,153.55,Client,Étalonnage,Réanalyse,2023-10-29
+QEV-FMC-0000585,STEP-FMC-0017913,ORD-FMC-001792,scrap,Sous-remplissage,5,449.8,Client,Humidité,Mise_au_rebut,2023-04-25
+QEV-FMC-0000586,STEP-FMC-0017919,ORD-FMC-001792,defect,Sur-remplissage,25,641.17,En-ligne,Usure outillage,Dérogation,2023-02-22
+QEV-FMC-0000587,STEP-FMC-0017930,ORD-FMC-001793,defect,Sur-remplissage,6,193.61,En-ligne,Étalonnage,Retouche,2023-03-30
+QEV-FMC-0000588,STEP-FMC-0017959,ORD-FMC-001796,defect,Fuite bouchon,5,217.5,Post-process,Humidité,Retouche,2023-06-09
+QEV-FMC-0000589,STEP-FMC-0017979,ORD-FMC-001798,defect,Fuite bouchon,15,142.68,Post-process,Usure outillage,Mise_au_rebut,2023-06-07
+QEV-FMC-0000590,STEP-FMC-0018000,ORD-FMC-001800,defect,Étiquette NOK,19,559.69,Client,Usure outillage,Retouche,2023-12-21
+QEV-FMC-0000591,STEP-FMC-0018025,ORD-FMC-001803,defect,Étiquette NOK,15,225.37,En-ligne,Étalonnage,Réanalyse,2023-05-10
+QEV-FMC-0000592,STEP-FMC-0018039,ORD-FMC-001804,defect,Couleur hors-spec,12,73.6,En-ligne,Usure outillage,Réanalyse,2023-10-23
+QEV-FMC-0000593,STEP-FMC-0018091,ORD-FMC-001810,defect,Couleur hors-spec,16,389.6,QC_Final,Matière première,Dérogation,2023-06-12
+QEV-FMC-0000594,STEP-FMC-0018180,ORD-FMC-001818,defect,Sur-remplissage,33,250.56,Client,Usure outillage,Retouche,2023-02-22
+QEV-FMC-0000595,STEP-FMC-0018196,ORD-FMC-001820,scrap,Étiquette NOK,4,291.09,QC_Final,Étalonnage,Mise_au_rebut,2023-06-26
+QEV-FMC-0000596,STEP-FMC-0018202,ORD-FMC-001821,defect,Étiquette NOK,16,580.24,Post-process,Usure outillage,Retouche,2023-10-28
+QEV-FMC-0000597,STEP-FMC-0018218,ORD-FMC-001822,scrap,Couleur hors-spec,8,299.94,Post-process,Étalonnage,Mise_au_rebut,2023-04-14
+QEV-FMC-0000598,STEP-FMC-0018232,ORD-FMC-001824,scrap,Sur-remplissage,6,164.89,Client,Matière première,Mise_au_rebut,2023-05-05
+QEV-FMC-0000599,STEP-FMC-0018233,ORD-FMC-001824,defect,Sur-remplissage,3,131.82,Post-process,Usure outillage,Réanalyse,2023-09-03
+QEV-FMC-0000600,STEP-FMC-0018265,ORD-FMC-001827,defect,Sous-remplissage,1,21.25,Post-process,Matière première,Mise_au_rebut,2023-02-05
+QEV-FMC-0000601,STEP-FMC-0018278,ORD-FMC-001828,defect,Fuite bouchon,11,208.73,Post-process,Étalonnage,Réanalyse,2023-02-07
+QEV-FMC-0000602,STEP-FMC-0018298,ORD-FMC-001830,defect,Étiquette NOK,10,197.9,Post-process,Matière première,Dérogation,2023-05-15
+QEV-FMC-0000603,STEP-FMC-0018348,ORD-FMC-001835,defect,Couleur hors-spec,24,181.39,En-ligne,Matière première,Mise_au_rebut,2023-01-29
+QEV-FMC-0000604,STEP-FMC-0018364,ORD-FMC-001837,defect,Fuite bouchon,8,132.06,Client,Usure outillage,Retouche,2023-03-30
+QEV-FMC-0000605,STEP-FMC-0018394,ORD-FMC-001840,scrap,Fuite bouchon,13,1432.36,En-ligne,Matière première,Mise_au_rebut,2023-09-14
+QEV-FMC-0000606,STEP-FMC-0018398,ORD-FMC-001840,defect,Couleur hors-spec,12,240.34,QC_Final,Étalonnage,Retouche,2023-11-07
+QEV-FMC-0000607,STEP-FMC-0018487,ORD-FMC-001849,defect,Sur-remplissage,13,122.67,QC_Final,Humidité,Réanalyse,2023-08-20
+QEV-FMC-0000608,STEP-FMC-0018562,ORD-FMC-001857,defect,Étiquette NOK,8,177.32,En-ligne,Humidité,Réanalyse,2023-10-21
+QEV-FMC-0000609,STEP-FMC-0018576,ORD-FMC-001858,defect,Sous-remplissage,2,76.49,En-ligne,Usure outillage,Dérogation,2023-10-04
+QEV-FMC-0000610,STEP-FMC-0018631,ORD-FMC-001864,defect,Sur-remplissage,18,655.79,En-ligne,Étalonnage,Mise_au_rebut,2023-08-06
+QEV-FMC-0000611,STEP-FMC-0018645,ORD-FMC-001865,defect,Couleur hors-spec,16,227.06,Post-process,Étalonnage,Retouche,2023-01-19
+QEV-FMC-0000612,STEP-FMC-0018660,ORD-FMC-001866,scrap,Fuite bouchon,9,635.82,Client,Humidité,Mise_au_rebut,2023-05-22
+QEV-FMC-0000613,STEP-FMC-0018680,ORD-FMC-001868,defect,Sous-remplissage,42,1564.45,QC_Final,Étalonnage,Réanalyse,2023-05-22
+QEV-FMC-0000614,STEP-FMC-0018714,ORD-FMC-001872,defect,Couleur hors-spec,9,184.39,Post-process,Matière première,Mise_au_rebut,2023-09-02
+QEV-FMC-0000615,STEP-FMC-0018774,ORD-FMC-001878,defect,Fuite bouchon,36,1115.85,Post-process,Usure outillage,Dérogation,2023-01-02
+QEV-FMC-0000616,STEP-FMC-0018775,ORD-FMC-001878,defect,Fuite bouchon,14,505.08,Client,Humidité,Mise_au_rebut,2023-05-18
+QEV-FMC-0000617,STEP-FMC-0018984,ORD-FMC-001899,defect,Couleur hors-spec,9,81.81,En-ligne,Humidité,Dérogation,2023-05-02
+QEV-FMC-0000618,STEP-FMC-0018988,ORD-FMC-001899,defect,Étiquette NOK,2,36.04,En-ligne,Humidité,Retouche,2023-02-12
+QEV-FMC-0000619,STEP-FMC-0018993,ORD-FMC-001900,defect,Fuite bouchon,13,303.04,En-ligne,Étalonnage,Réanalyse,2023-04-16
+QEV-FMC-0000620,STEP-FMC-0019053,ORD-FMC-001906,scrap,Sur-remplissage,2,30.68,QC_Final,Humidité,Mise_au_rebut,2023-03-13
+QEV-FMC-0000621,STEP-FMC-0019057,ORD-FMC-001906,defect,Étiquette NOK,21,801.02,Post-process,Matière première,Dérogation,2023-04-12
+QEV-FMC-0000622,STEP-FMC-0019091,ORD-FMC-001910,scrap,Sous-remplissage,8,402.25,Post-process,Étalonnage,Mise_au_rebut,2023-10-04
+QEV-FMC-0000623,STEP-FMC-0019127,ORD-FMC-001913,defect,Étiquette NOK,4,82.31,Post-process,Réglage machine,Réanalyse,2023-10-12
+QEV-FMC-0000624,STEP-FMC-0019141,ORD-FMC-001915,defect,Étiquette NOK,15,402.52,En-ligne,Étalonnage,Dérogation,2023-05-20
+QEV-FMC-0000625,STEP-FMC-0019145,ORD-FMC-001915,defect,Étiquette NOK,8,326.38,Client,Humidité,Retouche,2023-12-13
+QEV-FMC-0000626,STEP-FMC-0019200,ORD-FMC-001920,defect,Couleur hors-spec,26,309.26,Post-process,Matière première,Mise_au_rebut,2023-10-27
+QEV-FMC-0000627,STEP-FMC-0019253,ORD-FMC-001926,scrap,Fuite bouchon,17,1691.56,Post-process,Humidité,Mise_au_rebut,2023-01-29
+QEV-FMC-0000628,STEP-FMC-0019297,ORD-FMC-001930,defect,Sur-remplissage,5,92.61,Client,Humidité,Dérogation,2023-05-16
+QEV-FMC-0000629,STEP-FMC-0019305,ORD-FMC-001931,defect,Sous-remplissage,10,85.39,QC_Final,Matière première,Dérogation,2023-05-08
+QEV-FMC-0000630,STEP-FMC-0019310,ORD-FMC-001931,scrap,Étiquette NOK,7,172.05,QC_Final,Étalonnage,Mise_au_rebut,2023-05-09
+QEV-FMC-0000631,STEP-FMC-0019361,ORD-FMC-001937,defect,Fuite bouchon,12,196.85,En-ligne,Étalonnage,Dérogation,2023-12-18
+QEV-FMC-0000632,STEP-FMC-0019367,ORD-FMC-001937,defect,Sur-remplissage,15,140.71,Client,Matière première,Réanalyse,2023-07-10
+QEV-FMC-0000633,STEP-FMC-0019392,ORD-FMC-001940,defect,Sous-remplissage,10,97.62,Client,Usure outillage,Retouche,2023-12-15
+QEV-FMC-0000634,STEP-FMC-0019425,ORD-FMC-001943,defect,Couleur hors-spec,2,46.13,Post-process,Réglage machine,Dérogation,2023-05-16
+QEV-FMC-0000635,STEP-FMC-0019450,ORD-FMC-001945,defect,Sous-remplissage,13,324.02,QC_Final,Usure outillage,Mise_au_rebut,2023-06-05
+QEV-FMC-0000636,STEP-FMC-0019460,ORD-FMC-001946,defect,Étiquette NOK,25,1093.64,QC_Final,Étalonnage,Retouche,2023-05-22
+QEV-FMC-0000637,STEP-FMC-0019483,ORD-FMC-001949,defect,Étiquette NOK,8,218.55,QC_Final,Humidité,Dérogation,2023-12-10
+QEV-FMC-0000638,STEP-FMC-0019514,ORD-FMC-001952,scrap,Sur-remplissage,2,215.09,QC_Final,Réglage machine,Mise_au_rebut,2023-01-20
+QEV-FMC-0000639,STEP-FMC-0019547,ORD-FMC-001955,defect,Couleur hors-spec,15,50.42,QC_Final,Matière première,Retouche,2023-06-24
+QEV-FMC-0000640,STEP-FMC-0019619,ORD-FMC-001962,defect,Sous-remplissage,5,91.15,Client,Réglage machine,Mise_au_rebut,2023-04-09
+QEV-FMC-0000641,STEP-FMC-0019653,ORD-FMC-001966,defect,Étiquette NOK,18,407.13,QC_Final,Réglage machine,Retouche,2023-03-14
+QEV-FMC-0000642,STEP-FMC-0019678,ORD-FMC-001968,defect,Couleur hors-spec,13,481.18,QC_Final,Réglage machine,Mise_au_rebut,2023-02-01
+QEV-FMC-0000643,STEP-FMC-0019723,ORD-FMC-001973,scrap,Sur-remplissage,6,575.94,QC_Final,Humidité,Mise_au_rebut,2023-01-14
+QEV-FMC-0000644,STEP-FMC-0019772,ORD-FMC-001978,scrap,Couleur hors-spec,4,320.38,Client,Réglage machine,Mise_au_rebut,2023-05-22
+QEV-FMC-0000645,STEP-FMC-0019807,ORD-FMC-001981,scrap,Sous-remplissage,9,162.79,En-ligne,Réglage machine,Mise_au_rebut,2023-07-04
+QEV-FMC-0000646,STEP-FMC-0019857,ORD-FMC-001986,scrap,Fuite bouchon,8,95.44,Client,Réglage machine,Mise_au_rebut,2023-03-29
+QEV-FMC-0000647,STEP-FMC-0019912,ORD-FMC-001992,defect,Sous-remplissage,7,249.64,Post-process,Usure outillage,Dérogation,2023-09-22
+QEV-FMC-0000648,STEP-FMC-0019954,ORD-FMC-001996,defect,Sur-remplissage,13,543.63,Post-process,Réglage machine,Réanalyse,2023-01-16
+QEV-FMC-0000649,STEP-FMC-0019979,ORD-FMC-001998,defect,Fuite bouchon,10,429.12,QC_Final,Étalonnage,Retouche,2023-08-29
+QEV-FMC-0000650,STEP-FMC-0019991,ORD-FMC-002000,scrap,Sur-remplissage,7,479.79,Client,Humidité,Mise_au_rebut,2023-06-14
+QEV-FMC-0000651,STEP-FMC-0020025,ORD-FMC-002003,defect,Sous-remplissage,11,367.45,En-ligne,Humidité,Dérogation,2023-01-12
+QEV-FMC-0000652,STEP-FMC-0020084,ORD-FMC-002009,scrap,Étiquette NOK,4,99.87,Post-process,Humidité,Mise_au_rebut,2023-02-24
+QEV-FMC-0000653,STEP-FMC-0020115,ORD-FMC-002012,scrap,Fuite bouchon,3,24.79,Client,Étalonnage,Mise_au_rebut,2023-09-29
+QEV-FMC-0000654,STEP-FMC-0020121,ORD-FMC-002013,scrap,Étiquette NOK,1,106.67,En-ligne,Matière première,Mise_au_rebut,2023-11-28
+QEV-FMC-0000655,STEP-FMC-0020137,ORD-FMC-002014,defect,Couleur hors-spec,23,96.2,Post-process,Usure outillage,Retouche,2023-03-07
+QEV-FMC-0000656,STEP-FMC-0020165,ORD-FMC-002017,defect,Couleur hors-spec,28,565.84,QC_Final,Humidité,Dérogation,2023-01-21
+QEV-FMC-0000657,STEP-FMC-0020230,ORD-FMC-002023,defect,Fuite bouchon,10,369.04,En-ligne,Humidité,Retouche,2023-04-03
+QEV-FMC-0000658,STEP-FMC-0020242,ORD-FMC-002025,defect,Couleur hors-spec,17,321.02,Client,Usure outillage,Dérogation,2023-07-05
+QEV-FMC-0000659,STEP-FMC-0020324,ORD-FMC-002033,defect,Fuite bouchon,19,624.17,Client,Réglage machine,Retouche,2023-09-06
+QEV-FMC-0000660,STEP-FMC-0020350,ORD-FMC-002035,scrap,Sur-remplissage,8,72.33,En-ligne,Matière première,Mise_au_rebut,2023-07-10
+QEV-FMC-0000661,STEP-FMC-0020409,ORD-FMC-002041,scrap,Sous-remplissage,6,427.0,Post-process,Usure outillage,Mise_au_rebut,2023-02-03
+QEV-FMC-0000662,STEP-FMC-0020420,ORD-FMC-002042,scrap,Étiquette NOK,3,49.47,Post-process,Réglage machine,Mise_au_rebut,2023-07-01
+QEV-FMC-0000663,STEP-FMC-0020438,ORD-FMC-002044,defect,Sous-remplissage,16,198.09,Client,Humidité,Réanalyse,2023-10-17
+QEV-FMC-0000664,STEP-FMC-0020475,ORD-FMC-002048,scrap,Étiquette NOK,7,433.0,Post-process,Matière première,Mise_au_rebut,2023-09-27
+QEV-FMC-0000665,STEP-FMC-0020532,ORD-FMC-002054,defect,Étiquette NOK,1,38.37,Client,Humidité,Dérogation,2023-05-02
+QEV-FMC-0000666,STEP-FMC-0020576,ORD-FMC-002058,defect,Fuite bouchon,19,542.96,Client,Matière première,Retouche,2023-08-11
+QEV-FMC-0000667,STEP-FMC-0020586,ORD-FMC-002059,defect,Sous-remplissage,1,9.24,QC_Final,Usure outillage,Réanalyse,2023-01-09
+QEV-FMC-0000668,STEP-FMC-0020588,ORD-FMC-002059,scrap,Fuite bouchon,3,323.26,En-ligne,Usure outillage,Mise_au_rebut,2023-04-24
+QEV-FMC-0000669,STEP-FMC-0020635,ORD-FMC-002064,defect,Fuite bouchon,6,43.99,Client,Humidité,Dérogation,2023-03-17
+QEV-FMC-0000670,STEP-FMC-0020639,ORD-FMC-002064,defect,Couleur hors-spec,12,108.82,Post-process,Usure outillage,Dérogation,2023-09-20
+QEV-FMC-0000671,STEP-FMC-0020647,ORD-FMC-002065,defect,Couleur hors-spec,24,699.79,En-ligne,Étalonnage,Retouche,2023-05-12
+QEV-FMC-0000672,STEP-FMC-0020672,ORD-FMC-002068,defect,Étiquette NOK,14,409.54,Client,Réglage machine,Retouche,2023-05-05
+QEV-FMC-0000673,STEP-FMC-0020708,ORD-FMC-002071,defect,Sous-remplissage,1,40.25,Client,Usure outillage,Réanalyse,2023-06-28
+QEV-FMC-0000674,STEP-FMC-0020770,ORD-FMC-002077,scrap,Couleur hors-spec,2,67.07,Post-process,Matière première,Mise_au_rebut,2023-11-30
+QEV-FMC-0000675,STEP-FMC-0020817,ORD-FMC-002082,defect,Étiquette NOK,16,452.95,En-ligne,Matière première,Mise_au_rebut,2023-04-30
+QEV-FMC-0000676,STEP-FMC-0020838,ORD-FMC-002084,defect,Sur-remplissage,1,20.84,QC_Final,Usure outillage,Mise_au_rebut,2023-07-10
+QEV-FMC-0000677,STEP-FMC-0020864,ORD-FMC-002087,defect,Couleur hors-spec,27,231.48,En-ligne,Humidité,Dérogation,2023-10-10
+QEV-FMC-0000678,STEP-FMC-0020877,ORD-FMC-002088,defect,Fuite bouchon,19,387.72,En-ligne,Usure outillage,Retouche,2023-05-30
+QEV-FMC-0000679,STEP-FMC-0020882,ORD-FMC-002089,defect,Couleur hors-spec,15,581.92,QC_Final,Matière première,Mise_au_rebut,2023-07-07
+QEV-FMC-0000680,STEP-FMC-0020889,ORD-FMC-002089,scrap,Étiquette NOK,1,113.47,En-ligne,Étalonnage,Mise_au_rebut,2023-05-30
+QEV-FMC-0000681,STEP-FMC-0020900,ORD-FMC-002090,defect,Sur-remplissage,9,228.8,En-ligne,Matière première,Dérogation,2023-12-10
+QEV-FMC-0000682,STEP-FMC-0020918,ORD-FMC-002092,defect,Sous-remplissage,7,78.86,Post-process,Usure outillage,Mise_au_rebut,2023-04-08
+QEV-FMC-0000683,STEP-FMC-0020985,ORD-FMC-002099,defect,Couleur hors-spec,11,425.35,QC_Final,Usure outillage,Dérogation,2023-12-14

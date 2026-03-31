@@ -1,0 +1,11 @@
+workstation_id,plant_id,name,sector,capacity_shifts,available_time_min,oee_rate,takt_time_target_min,nb_operators,machine_age_years,maintenance_score,bottleneck_flag
+WS-FMC-000001,PLANT-FMC-001,Mélange_M1,FMCG,3,1260.1,0.881,145.98,8,11,8,False
+WS-FMC-000002,PLANT-FMC-001,Mélange_M2,FMCG,3,1267.6,0.795,144.94,9,16,6,False
+WS-FMC-000003,PLANT-FMC-001,Remplissage_R1,FMCG,3,1280.4,0.615,131.92,2,7,7,True
+WS-FMC-000004,PLANT-FMC-001,Remplissage_R2,FMCG,3,1254.4,0.763,144.05,7,8,8,False
+WS-FMC-000005,PLANT-FMC-001,Étiquetage_E1,FMCG,3,1230.0,0.728,142.72,4,4,8,False
+WS-FMC-000006,PLANT-FMC-001,Étiquetage_E2,FMCG,3,1243.3,0.846,141.78,9,16,6,False
+WS-FMC-000007,PLANT-FMC-001,Emballage_PK1,FMCG,3,1259.6,0.753,149.74,4,19,3,False
+WS-FMC-000008,PLANT-FMC-001,Emballage_PK2,FMCG,3,1284.3,0.659,161.16,5,17,4,False
+WS-FMC-000009,PLANT-FMC-001,Contrôle_QC1,FMCG,3,1260.1,0.8,159.91,4,18,4,False
+WS-FMC-000010,PLANT-FMC-001,Expédition_EX1,FMCG,3,1257.4,0.873,149.92,7,5,10,False
